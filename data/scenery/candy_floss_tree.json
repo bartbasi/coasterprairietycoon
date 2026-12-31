@@ -1,0 +1,16 @@
+{
+	"id": "candy_floss_tree",
+	"name": "Cotton Candy Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 5000,
+	"value": 5,
+	"clearance": 8,
+	"model": "candy_floss_tree",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

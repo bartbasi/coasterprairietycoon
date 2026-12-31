@@ -1,0 +1,16 @@
+{
+	"id": "castle_knight",
+	"name": "Knight Statue",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 9000,
+	"value": 5,
+	"clearance": 3,
+	"model": "castle_knight",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

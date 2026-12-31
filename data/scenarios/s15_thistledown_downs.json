@@ -1,0 +1,461 @@
+{
+	"id": "s15_thistledown_downs",
+	"name": "Thistledown Downs",
+	"blurb": "An old racecourse on rolling downs, deep in debt and easy to get lost in, with old rides that break often: keep about one mechanic for every three. Trained staff work faster. Bring back a good rating, steady crowds and cash in hand, three months running.",
+	"difficulty": 5,
+	"map_size": [96, 96],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": 48, "y": 48, "r": 12, "h": 10},
+			{"x": 34, "y": 40, "r": 6, "h": 5},
+			{"x": 62, "y": 56, "r": 6, "h": 5},
+			{"x": 8, "y": 8, "r": 12, "h": 10},
+			{"x": 88, "y": 10, "r": 12, "h": 9},
+			{"x": 8, "y": 88, "r": 10, "h": 8},
+			{"x": 90, "y": 86, "r": 10, "h": 8},
+			{"x": 48, "y": 10, "r": 10, "h": 7},
+			{"x": 88, "y": 48, "r": 8, "h": 7},
+			{"x": 6, "y": 48, "r": 8, "h": 7},
+			{"x": 96, "y": 22, "r": 18, "h": 12},
+			{"x": 98, "y": 46, "r": 20, "h": 16},
+			{"x": 94, "y": 70, "r": 16, "h": 10}
+		],
+		"owned": [4, 4, 91, 87],
+		"gate": {
+			"x": 48,
+			"y": 87,
+			"dir": 2
+		},
+		"road_from": [48, 95],
+		"trees": [
+			{"def": "tree_oak", "count": 60, "seed": 1501, "inside_owned": false}
+		],
+		"start_path": [
+			[48, 86], [48, 85], [48, 84], [48, 83], [48, 82], [48, 81], [48, 80], [48, 79], [48, 78], [48, 77], [48, 76], [48, 75],
+			[48, 74], [48, 73], [48, 72], [48, 71], [48, 70], [22, 70], [23, 70], [24, 70], [25, 70], [26, 70], [27, 70], [28, 70],
+			[29, 70], [30, 70], [31, 70], [32, 70], [33, 70], [34, 70], [35, 70], [36, 70], [37, 70], [38, 70], [39, 70], [40, 70],
+			[41, 70], [42, 70], [43, 70], [44, 70], [45, 70], [46, 70], [47, 70], [22, 69], [22, 68], [22, 67], [22, 66], [22, 65],
+			[22, 64], [22, 63], [22, 62], [22, 61], [22, 60], [22, 59], [22, 58], [22, 57], [22, 56], [22, 55], [22, 54], [22, 53],
+			[22, 52], [22, 51], [22, 50], [22, 49], [22, 48], [22, 47], [22, 46], [22, 45], [22, 44], [22, 43], [22, 42], [22, 41],
+			[22, 40], [22, 39], [22, 38], [22, 37], [22, 36], [22, 35], [22, 34], [22, 33], [22, 32], [22, 31], [22, 30], [22, 29],
+			[22, 28], [22, 27], [22, 26], [23, 26], [24, 26], [25, 26], [26, 26], [27, 26], [28, 26], [29, 26], [30, 26], [31, 26],
+			[32, 26], [33, 26], [34, 26], [35, 26], [36, 26], [37, 26], [38, 26], [39, 26], [40, 26], [41, 26], [42, 26], [43, 26],
+			[44, 26], [45, 26], [46, 26], [47, 26], [48, 26], [49, 26], [50, 26], [51, 26], [52, 26], [53, 26], [54, 26], [55, 26],
+			[56, 26], [57, 26], [58, 26], [59, 26], [60, 26], [61, 26], [62, 26], [63, 26], [64, 26], [65, 26], [66, 26], [67, 26],
+			[68, 26], [69, 26], [70, 26], [71, 26], [72, 26], [73, 26], [74, 26], [74, 27], [74, 28], [74, 29], [74, 30], [74, 31],
+			[74, 32], [74, 33], [74, 34], [74, 35], [74, 36], [74, 37], [74, 38], [74, 39], [74, 40], [74, 41], [74, 42], [74, 43],
+			[74, 44], [74, 45], [74, 46], [74, 47], [74, 48], [74, 49], [74, 50], [74, 51], [74, 52], [74, 53], [74, 54], [74, 55],
+			[74, 56], [74, 57], [74, 58], [74, 59], [74, 60], [74, 61], [74, 62], [74, 63], [74, 64], [74, 65], [74, 66], [74, 67],
+			[74, 68], [74, 69], [74, 70], [73, 70], [72, 70], [71, 70], [70, 70], [69, 70], [68, 70], [67, 70], [66, 70], [65, 70],
+			[64, 70], [63, 70], [62, 70], [61, 70], [60, 70], [59, 70], [58, 70], [57, 70], [56, 70], [55, 70], [54, 70], [53, 70],
+			[52, 70], [51, 70], [50, 70], [49, 70]
+		],
+		"paint": [
+			{"paint": "short_grass", "area": [23, 27, 73, 69]},
+			{"paint": "dirt", "area": [22, 26, 74, 26]},
+			{"paint": "dirt", "area": [22, 70, 74, 70]}
+		],
+		"scatter": [
+			{"def": "fence_plain", "area": [46, 88, 46, 95], "density": 100, "path_gap": 1, "side": 1},
+			{"def": "fence_plain", "area": [50, 88, 50, 95], "density": 100, "path_gap": 1, "side": 3},
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_maple", 1], ["flower_bed", 1]
+				],
+				"ellipse": [36, 93, 9, 4],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_maple", 1], ["flower_bed", 1]
+				],
+				"ellipse": [60, 93, 9, 4],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			},
+			{
+				"mix": [
+					["reeds", 3], ["tree_birch", 1], ["bush_round", 1]
+				],
+				"ellipse": [78, 80, 8, 6],
+				"density": 25,
+				"water_gap": 0,
+				"path_gap": 2,
+				"seed": 1514
+			}
+		],
+		"terraces": [
+			{
+				"z": 10,
+				"line": [
+					[82, -2, 3], [80, 10, 3], [79, 24, 3], [80, 38, 3], [78, 52, 3], [79, 64, 3], [78, 76, 3]
+				],
+				"slope": 1,
+				"wander": 1,
+				"seed": 1511
+			},
+			{"z": 9, "ellipse": [78, 80, 5, 4], "slope": 2, "wander": 1, "seed": 1512},
+			{
+				"z": 10,
+				"line": [
+					[77, 84, 3], [75, 90, 3], [74, 100, 3]
+				],
+				"slope": 1,
+				"wander": 1,
+				"seed": 1513
+			}
+		],
+		"water": [
+			{
+				"level": 11,
+				"line": [
+					[82, -2, 3], [80, 10, 3], [79, 24, 3], [80, 38, 3], [78, 52, 3], [79, 64, 3], [78, 76, 3]
+				],
+				"wander": 1,
+				"seed": 1511
+			},
+			{"level": 11, "ellipse": [78, 80, 5, 4], "wander": 1, "seed": 1512},
+			{
+				"level": 11,
+				"line": [
+					[77, 84, 3], [75, 90, 3], [74, 100, 3]
+				],
+				"wander": 1,
+				"seed": 1513
+			}
+		]
+	},
+	"start_month": 2,
+	"climate": "temperate",
+	"cash": 1500000,
+	"loan": 6000000,
+	"max_loan": 9000000,
+	"loan_rate": 1000,
+	"guest_cash_min": 8000,
+	"guest_cash_max": 20000,
+	"admission": "both",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 210,
+	"live_rating": true,
+	"vandalism": true,
+	"night": true,
+	"gardens": true,
+	"groups": true,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "carousel", "big_wheel", "spinning_cups", "bumper_cars", "swinging_ship", "swing_tower", "hedge_maze", "mini_golf", "fun_house", "looping_coaster", "wooden_coaster", "wild_mouse", "junior_coaster", "mine_train", "burger_stall", "fries_stall", "soft_drink_stall", "hotdog_stall", "lemonade_stall", "pizza_stall", "balloon_shop", "info_kiosk", "first_aid", "cash_machine", "theme_fairground", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["steeple_chase", "inverted_coaster", "dragon_chase", "hyper_coaster", "go_karts", "story_ride", "rodeo_bulls", "gyro_rings", "twisting_arm", "rolling_barrels", "cyclone_disc", "chicken_stall", "somersault_coaster", "big_beat", "coffee_stall", "crossfire", "tshirt_shop", "floorless_coaster", "grand_carousel", "helix", "storm_launch", "double_blast", "block_brakes", "wishing_well", "vertical_loop", "corkscrew", "theme_castle", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "windmill_farm", "lighthouse", "clock_tower", "balloon_tethered", "fountain_dancing", "on_ride_photo", "photo_booth"],
+	"objective": {
+		"kind": "rescue",
+		"rating": 650,
+		"guests": 700,
+		"months": 3,
+		"deadline_months": 46,
+		"text": "Bring the park back: end 3 months in a row with a park rating of 650, 700 guests and cash of $0 or more, by the end of December, Year 4."
+	},
+	"milestones": [
+		{"kind": "open_stall_type", "def": "info_kiosk", "target": 1, "text": "Open an information kiosk."},
+		{"kind": "lost_guests", "target": 5, "text": "Get the share of lost guests under 5%."},
+		{"kind": "rating", "target": 500, "text": "Reach a park rating of 500."},
+		{"kind": "rating", "target": 550, "text": "Reach a park rating of 550."},
+		{"kind": "cash_streak", "target": 3, "text": "End 3 months in a row with cash of $0 or more."}
+	],
+	"existing": {
+		"rides": [
+			{"def": "carousel", "entrance": [49, 83, 0], "exit": [52, 86, 1], "rot": 0, "x": 49, "y": 84, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "big_wheel", "entrance": [54, 85, 0], "exit": [59, 87, 1], "rot": 0, "x": 54, "y": 86, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "spinning_cups", "entrance": [49, 77, 0], "exit": [52, 80, 1], "rot": 0, "x": 49, "y": 78, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "bumper_cars", "entrance": [54, 78, 0], "exit": [58, 82, 1], "rot": 0, "x": 54, "y": 79, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "swinging_ship", "entrance": [49, 72, 0], "exit": [56, 75, 1], "rot": 0, "x": 49, "y": 73, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "hedge_maze", "entrance": [61, 82, 0], "exit": [66, 87, 1], "rot": 0, "x": 61, "y": 83, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "mini_golf", "entrance": [44, 71, 0], "exit": [47, 76, 2], "rot": 0, "x": 44, "y": 72, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "fun_house", "entrance": [55, 76, 3], "exit": [59, 78, 1], "rot": 0, "x": 56, "y": 76, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "swing_tower", "entrance": [40, 71, 0], "exit": [43, 76, 2], "rot": 0, "x": 40, "y": 72, "age_months": 72, "condition": 50, "price_factor": 130},
+			{"def": "carousel", "entrance": [45, 78, 0], "exit": [47, 82, 2], "rot": 0, "x": 45, "y": 79, "age_months": 72, "condition": 50, "price_factor": 130}
+		],
+		"coasters": [
+			{"close": true, "def": "looping_coaster", "dir": 1, "entrance": [29, 12, 0], "excitement": 409, "exit": [34, 12, 0], "pieces": ["slope_0_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_0:lift", "slope_0_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_0", "straight", "loop_medium_r", "straight", "straight:brake:170", "straight:brake:170", "bank_0_r1", "bank_r1_r2", "curve_large_r_b2", "curve_large_r_b2", "bank_r2_r1", "bank_r1_0", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight:brake:60", "straight:brake:60", "straight:brake:60", "straight:brake:60", "straight:brake:60"], "station_length": 6, "x": 29, "y": 13, "z": 12, "age_months": 96, "condition": 40, "price_factor": 130, "name": "Downs Loop", "layout": "thistledown_downs_looping_coaster"},
+			{"close": true, "def": "wild_mouse", "dir": 1, "entrance": [28, 27, 0], "excitement": 398, "exit": [33, 27, 0], "pieces": ["slope_0_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_0:lift", "straight:block", "curve_tight_r", "straight", "straight", "curve_tight_r", "slope_0_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_0", "straight", "straight", "straight:brake:60", "straight:brake:60", "straight:brake:60", "straight:brake:60", "straight:brake:60", "straight:brake:60"], "station_length": 6, "x": 28, "y": 28, "z": 12, "age_months": 60, "condition": 55, "price_factor": 130, "name": "Downs Mouse", "layout": "thistledown_downs_wild_mouse"}
+		],
+		"paths": [
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[29, 11, 12, -1], [28, 11, 12, -1], [27, 11, 12, -1], [26, 11, 12, -1], [25, 11, 12, -1], [24, 11, 12, -1], [23, 11, 12, -1], [23, 12, 12, -1], [23, 13, 12, -1], [23, 14, 12, -1], [23, 15, 12, -1], [23, 16, 12, -1],
+					[23, 17, 12, -1], [23, 18, 12, -1], [23, 19, 12, -1], [23, 20, 12, -1], [23, 21, 12, -1], [23, 22, 12, -1], [23, 23, 12, -1], [23, 24, 12, -1], [23, 25, 12, -1], [23, 26, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[34, 11, 12, -1], [34, 10, 12, -1], [33, 10, 12, -1], [32, 10, 12, -1], [31, 10, 12, -1], [30, 10, 12, -1], [29, 10, 12, -1], [28, 10, 12, -1], [27, 10, 12, -1], [26, 10, 12, -1], [25, 10, 12, -1], [24, 10, 12, -1],
+					[23, 10, 12, -1], [22, 10, 12, -1], [22, 11, 12, -1], [22, 12, 12, -1], [22, 13, 12, -1], [22, 14, 12, -1], [22, 15, 12, -1], [22, 16, 12, -1], [22, 17, 12, -1], [22, 18, 12, -1], [22, 19, 12, -1], [22, 20, 12, -1],
+					[22, 21, 12, -1], [22, 22, 12, -1], [22, 23, 12, -1], [22, 24, 12, -1], [22, 25, 12, -1], [22, 26, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[49, 82, 12, -1], [48, 82, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[53, 86, 12, -1], [53, 85, 12, -1], [53, 84, 12, -1], [53, 83, 12, -1], [53, 82, 12, -1], [53, 81, 12, -1], [52, 81, 12, -1], [51, 81, 12, -1], [50, 81, 12, -1], [49, 81, 12, -1], [48, 81, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[54, 84, 12, -1], [53, 84, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[60, 87, 12, -1], [60, 86, 12, -1], [60, 85, 12, -1], [60, 84, 12, -1], [60, 83, 12, -1], [59, 83, 12, -1], [58, 83, 12, -1], [57, 83, 12, -1], [56, 83, 12, -1], [55, 83, 12, -1], [54, 83, 12, -1], [53, 83, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[49, 76, 12, -1], [48, 76, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[53, 80, 12, -1], [53, 81, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[54, 77, 12, -1], [53, 77, 12, -1], [53, 78, 12, -1], [53, 79, 12, -1], [53, 80, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[59, 82, 12, -1], [59, 83, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[49, 71, 12, -1], [49, 70, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[57, 75, 12, -1], [57, 74, 12, -1], [57, 73, 12, -1], [57, 72, 12, -1], [57, 71, 12, -1], [57, 70, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[61, 81, 12, -1], [60, 81, 12, -1], [59, 81, 12, -1], [59, 82, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[67, 87, 12, -1], [67, 86, 12, -1], [67, 85, 12, -1], [67, 84, 12, -1], [67, 83, 12, -1], [67, 82, 12, -1], [67, 81, 12, -1], [67, 80, 12, -1], [67, 79, 12, -1], [67, 78, 12, -1], [67, 77, 12, -1], [67, 76, 12, -1],
+					[67, 75, 12, -1], [67, 74, 12, -1], [67, 73, 12, -1], [67, 72, 12, -1], [67, 71, 12, -1], [67, 70, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[47, 77, 12, -1], [48, 77, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[54, 76, 12, -1], [53, 76, 12, -1], [52, 76, 12, -1], [52, 77, 12, -1], [52, 78, 12, 2], [52, 79, 14, 2], [52, 80, 16, -1], [52, 81, 16, -1], [52, 82, 14, 0], [52, 83, 12, 0], [52, 84, 12, -1], [53, 84, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[60, 78, 12, -1], [60, 77, 12, -1], [60, 76, 12, -1], [60, 75, 12, -1], [59, 75, 12, -1], [58, 75, 12, -1], [57, 75, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[43, 77, 12, -1], [44, 77, 12, -1], [45, 77, 12, -1], [46, 77, 12, -1], [47, 77, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[47, 83, 12, -1], [48, 83, 12, -1]
+				]
+			}
+		],
+		"items": [
+			{"def": "bench", "edge": 0, "x": 48, "y": 85, "broken": true},
+			{"def": "bench", "edge": 0, "x": 48, "y": 82, "broken": true},
+			{"def": "bench", "edge": 0, "x": 48, "y": 79, "broken": true},
+			{"def": "bench", "edge": 0, "x": 48, "y": 76, "broken": true},
+			{"def": "bench", "edge": 0, "x": 48, "y": 73},
+			{"def": "bench", "edge": 0, "x": 48, "y": 70},
+			{"def": "bench", "edge": 0, "x": 24, "y": 70},
+			{"def": "bench", "edge": 0, "x": 27, "y": 70},
+			{"def": "bench", "edge": 0, "x": 30, "y": 70},
+			{"def": "litter_bin", "edge": 0, "x": 33, "y": 70},
+			{"def": "bench", "edge": 0, "x": 36, "y": 70},
+			{"def": "litter_bin", "edge": 0, "x": 39, "y": 70},
+			{"def": "bench", "edge": 0, "x": 42, "y": 70},
+			{"def": "litter_bin", "edge": 0, "x": 45, "y": 70},
+			{"def": "bench", "edge": 0, "x": 22, "y": 69},
+			{"def": "litter_bin", "edge": 0, "x": 22, "y": 66},
+			{"def": "bench", "edge": 0, "x": 22, "y": 63},
+			{"def": "litter_bin", "edge": 0, "x": 22, "y": 60},
+			{"def": "bench", "edge": 0, "x": 22, "y": 57},
+			{"def": "litter_bin", "edge": 0, "x": 22, "y": 54},
+			{"def": "bench", "edge": 0, "x": 22, "y": 51},
+			{"def": "litter_bin", "edge": 0, "x": 22, "y": 48},
+			{"def": "bench", "edge": 0, "x": 22, "y": 45},
+			{"def": "litter_bin", "edge": 0, "x": 22, "y": 42}
+		],
+		"stalls": [
+			{"def": "burger_stall", "rot": 1, "x": 47, "y": 86, "price_factor": 130},
+			{"def": "fries_stall", "rot": 1, "x": 47, "y": 78, "price_factor": 130},
+			{"def": "soft_drink_stall", "rot": 1, "x": 47, "y": 71, "price_factor": 130},
+			{"def": "hotdog_stall", "rot": 2, "x": 24, "y": 69, "price_factor": 130},
+			{"def": "restroom", "rot": 2, "x": 31, "y": 69},
+			{"def": "restroom", "rot": 2, "x": 38, "y": 69},
+			{"def": "balloon_shop", "rot": 2, "x": 45, "y": 69, "price_factor": 130}
+		],
+		"scenery": [
+			{"def": "hedge", "rot": 0, "x": 47, "y": 47},
+			{"def": "hedge", "rot": 2, "x": 47, "y": 49},
+			{"def": "hedge", "rot": 0, "x": 49, "y": 47},
+			{"def": "hedge", "rot": 2, "x": 49, "y": 49},
+			{"def": "hedge", "rot": 1, "x": 47, "y": 47},
+			{"def": "hedge", "rot": 3, "x": 49, "y": 47},
+			{"def": "hedge", "rot": 1, "x": 47, "y": 49},
+			{"def": "hedge", "rot": 3, "x": 49, "y": 49},
+			{"def": "fountain_small", "x": 48, "y": 48, "rot": 0},
+			{"def": "flower_bed", "x": 47, "y": 47, "rot": 0},
+			{"def": "flower_bed", "x": 49, "y": 47, "rot": 0},
+			{"def": "flower_bed", "x": 47, "y": 49, "rot": 0},
+			{"def": "flower_bed", "x": 49, "y": 49, "rot": 0},
+			{"def": "hedge", "rot": 0, "x": 23, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 24, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 25, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 26, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 27, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 28, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 29, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 30, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 31, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 32, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 33, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 34, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 35, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 36, "y": 71},
+			{"def": "hedge", "rot": 0, "x": 71, "y": 27},
+			{"def": "hedge", "rot": 0, "x": 72, "y": 27},
+			{"def": "hedge", "rot": 0, "x": 73, "y": 27},
+			{"def": "hedge", "rot": 3, "x": 73, "y": 28},
+			{"def": "hedge", "rot": 3, "x": 73, "y": 29},
+			{"def": "hedge", "rot": 3, "x": 73, "y": 27},
+			{"def": "hedge", "rot": 2, "x": 71, "y": 69},
+			{"def": "hedge", "rot": 2, "x": 72, "y": 69},
+			{"def": "hedge", "rot": 2, "x": 73, "y": 69},
+			{"def": "hedge", "rot": 3, "x": 73, "y": 68},
+			{"def": "hedge", "rot": 3, "x": 73, "y": 67},
+			{"def": "hedge", "rot": 3, "x": 73, "y": 69},
+			{"def": "tree_oak", "rot": 3, "x": 34, "y": 54},
+			{"def": "tree_oak", "rot": 3, "x": 46, "y": 55},
+			{"def": "tree_oak", "rot": 3, "x": 36, "y": 45},
+			{"def": "tree_oak", "rot": 0, "x": 85, "y": 86},
+			{"def": "tree_oak", "rot": 1, "x": 60, "y": 14},
+			{"def": "tree_oak", "rot": 2, "x": 25, "y": 53},
+			{"def": "tree_oak", "rot": 0, "x": 54, "y": 30},
+			{"def": "tree_oak", "rot": 3, "x": 34, "y": 69},
+			{"def": "tree_oak", "rot": 1, "x": 77, "y": 19},
+			{"def": "tree_oak", "rot": 3, "x": 31, "y": 44},
+			{"def": "tree_oak", "rot": 2, "x": 51, "y": 18},
+			{"def": "tree_oak", "rot": 3, "x": 63, "y": 8},
+			{"def": "tree_oak", "rot": 0, "x": 6, "y": 21},
+			{"def": "tree_oak", "rot": 0, "x": 19, "y": 9},
+			{"def": "tree_oak", "rot": 2, "x": 84, "y": 48},
+			{"def": "tree_oak", "rot": 0, "x": 24, "y": 9},
+			{"def": "tree_oak", "rot": 2, "x": 44, "y": 57},
+			{"def": "tree_oak", "rot": 1, "x": 89, "y": 48},
+			{"def": "bush_round", "rot": 3, "x": 17, "y": 36},
+			{"def": "bush_round", "rot": 1, "x": 34, "y": 37},
+			{"def": "bush_round", "rot": 3, "x": 46, "y": 69},
+			{"def": "bush_round", "rot": 0, "x": 15, "y": 64},
+			{"def": "bush_round", "rot": 2, "x": 14, "y": 31},
+			{"def": "bush_round", "rot": 0, "x": 67, "y": 18},
+			{"def": "bush_round", "rot": 3, "x": 81, "y": 55},
+			{"def": "bush_round", "rot": 1, "x": 20, "y": 75},
+			{"def": "bush_round", "rot": 3, "x": 17, "y": 48},
+			{"def": "bush_round", "rot": 0, "x": 10, "y": 61},
+			{"def": "bush_round", "rot": 2, "x": 17, "y": 71},
+			{"def": "bush_round", "rot": 2, "x": 62, "y": 19},
+			{"def": "bush_round", "rot": 2, "x": 42, "y": 8},
+			{"def": "bush_round", "rot": 2, "x": 16, "y": 66},
+			{"def": "bush_round", "rot": 1, "x": 12, "y": 17},
+			{"def": "bush_round", "rot": 0, "x": 9, "y": 67},
+			{"def": "bush_round", "rot": 1, "x": 71, "y": 20},
+			{"def": "bush_round", "rot": 0, "x": 33, "y": 82},
+			{"def": "bush_round", "rot": 0, "x": 53, "y": 38},
+			{"def": "bush_round", "rot": 0, "x": 32, "y": 59},
+			{"def": "bush_round", "rot": 1, "x": 25, "y": 4},
+			{"def": "bush_round", "rot": 3, "x": 86, "y": 13},
+			{"def": "bush_round", "rot": 1, "x": 10, "y": 45},
+			{"def": "bush_round", "rot": 0, "x": 23, "y": 52},
+			{"def": "bush_round", "rot": 3, "x": 50, "y": 58},
+			{"def": "bush_round", "rot": 3, "x": 60, "y": 39},
+			{"def": "bush_round", "rot": 2, "x": 9, "y": 85},
+			{"def": "bush_round", "rot": 0, "x": 18, "y": 70},
+			{"def": "bush_round", "rot": 1, "x": 66, "y": 43}
+		],
+		"staff": [
+			{"kind": "handyman"},
+			{"kind": "handyman"},
+			{"kind": "handyman"},
+			{"kind": "handyman"},
+			{"kind": "mechanic"},
+			{"kind": "mechanic"}
+		],
+		"litter": {
+			"count": 250,
+			"seed": 1515
+		},
+		"fee_factor": 110
+	}
+}

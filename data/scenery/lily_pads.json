@@ -1,0 +1,16 @@
+{
+	"id": "lily_pads",
+	"name": "Lily Pads",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 1500,
+	"value": 2,
+	"clearance": 1,
+	"model": "lily_pads",
+	"model_params": {
+		"piece": "water",
+		"size": "Q"
+	}
+}

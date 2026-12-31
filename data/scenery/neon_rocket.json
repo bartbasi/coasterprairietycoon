@@ -1,0 +1,20 @@
+{
+	"id": "neon_rocket",
+	"name": "Neon Rocket",
+	"kind": "scenery",
+	"role": "neon",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 4500,
+	"value": 3,
+	"clearance": 3,
+	"face": true,
+	"model": "neon_rocket",
+	"model_params": {
+		"piece": "neon",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Board"
+	]
+}

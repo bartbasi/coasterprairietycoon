@@ -1,0 +1,16 @@
+{
+	"id": "west_barrels",
+	"name": "Barrel Stack",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 2500,
+	"value": 2,
+	"clearance": 3,
+	"model": "west_barrels",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

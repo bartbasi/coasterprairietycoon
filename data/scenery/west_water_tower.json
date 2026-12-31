@@ -1,0 +1,16 @@
+{
+	"id": "west_water_tower",
+	"name": "Water Tower",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 30000,
+	"value": 8,
+	"clearance": 3,
+	"model": "west_water_tower",
+	"model_params": {
+		"piece": "prop",
+		"size": "2x2"
+	}
+}

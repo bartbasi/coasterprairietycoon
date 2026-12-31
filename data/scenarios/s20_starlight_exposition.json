@@ -1,0 +1,236 @@
+{
+	"id": "s20_starlight_exposition",
+	"name": "Starlight Exposition",
+	"blurb": "A grand show ground round a lake shaped like a cross, with a clock tower by the gate. Room for everything, and time to build it: make this the most valuable park of all.",
+	"difficulty": 5,
+	"map_size": [128, 128],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": 64, "y": 90, "r": 10, "h": -8},
+			{"x": 73, "y": 90, "r": 4, "h": -6},
+			{"x": 72, "y": 93, "r": 4, "h": -6},
+			{"x": 70, "y": 96, "r": 4, "h": -6},
+			{"x": 67, "y": 98, "r": 4, "h": -6},
+			{"x": 64, "y": 99, "r": 4, "h": -6},
+			{"x": 61, "y": 98, "r": 4, "h": -6},
+			{"x": 58, "y": 96, "r": 4, "h": -6},
+			{"x": 56, "y": 93, "r": 4, "h": -6},
+			{"x": 55, "y": 90, "r": 4, "h": -6},
+			{"x": 56, "y": 87, "r": 4, "h": -6},
+			{"x": 58, "y": 84, "r": 4, "h": -6},
+			{"x": 61, "y": 82, "r": 4, "h": -6},
+			{"x": 64, "y": 81, "r": 4, "h": -6},
+			{"x": 67, "y": 82, "r": 4, "h": -6},
+			{"x": 70, "y": 84, "r": 4, "h": -6},
+			{"x": 72, "y": 87, "r": 4, "h": -6},
+			{"x": 64, "y": 90, "r": 6, "h": 11},
+			{"x": 58, "y": 83, "r": 3, "h": -6},
+			{"x": 57, "y": 82, "r": 3, "h": -6},
+			{"x": 56, "y": 79, "r": 3, "h": -6},
+			{"x": 54, "y": 77, "r": 3, "h": -6},
+			{"x": 52, "y": 75, "r": 3, "h": -6},
+			{"x": 50, "y": 73, "r": 3, "h": -6},
+			{"x": 48, "y": 72, "r": 3, "h": -6},
+			{"x": 46, "y": 70, "r": 3, "h": -6},
+			{"x": 44, "y": 69, "r": 3, "h": -6},
+			{"x": 42, "y": 68, "r": 3, "h": -6},
+			{"x": 39, "y": 68, "r": 3, "h": -6},
+			{"x": 37, "y": 67, "r": 3, "h": -6},
+			{"x": 35, "y": 67, "r": 3, "h": -6},
+			{"x": 70, "y": 83, "r": 3, "h": -6},
+			{"x": 71, "y": 82, "r": 3, "h": -6},
+			{"x": 73, "y": 79, "r": 3, "h": -6},
+			{"x": 74, "y": 77, "r": 3, "h": -6},
+			{"x": 76, "y": 75, "r": 3, "h": -6},
+			{"x": 78, "y": 73, "r": 3, "h": -6},
+			{"x": 80, "y": 72, "r": 3, "h": -6},
+			{"x": 82, "y": 70, "r": 3, "h": -6},
+			{"x": 84, "y": 69, "r": 3, "h": -6},
+			{"x": 86, "y": 68, "r": 3, "h": -6},
+			{"x": 89, "y": 68, "r": 3, "h": -6},
+			{"x": 91, "y": 67, "r": 3, "h": -6},
+			{"x": 93, "y": 67, "r": 3, "h": -6},
+			{"x": 55, "y": 93, "r": 3, "h": -6},
+			{"x": 53, "y": 92, "r": 3, "h": -6},
+			{"x": 50, "y": 91, "r": 3, "h": -6},
+			{"x": 47, "y": 91, "r": 3, "h": -6},
+			{"x": 44, "y": 91, "r": 3, "h": -6},
+			{"x": 42, "y": 92, "r": 3, "h": -6},
+			{"x": 39, "y": 93, "r": 3, "h": -6},
+			{"x": 37, "y": 94, "r": 3, "h": -6},
+			{"x": 35, "y": 95, "r": 3, "h": -6},
+			{"x": 32, "y": 96, "r": 3, "h": -6},
+			{"x": 31, "y": 97, "r": 3, "h": -6},
+			{"x": 73, "y": 93, "r": 3, "h": -6},
+			{"x": 75, "y": 92, "r": 3, "h": -6},
+			{"x": 78, "y": 91, "r": 3, "h": -6},
+			{"x": 81, "y": 91, "r": 3, "h": -6},
+			{"x": 84, "y": 91, "r": 3, "h": -6},
+			{"x": 86, "y": 92, "r": 3, "h": -6},
+			{"x": 89, "y": 93, "r": 3, "h": -6},
+			{"x": 91, "y": 94, "r": 3, "h": -6},
+			{"x": 94, "y": 95, "r": 3, "h": -6},
+			{"x": 96, "y": 96, "r": 3, "h": -6},
+			{"x": 97, "y": 97, "r": 3, "h": -6},
+			{"x": 35, "y": 67, "r": 6, "h": -8},
+			{"x": 36, "y": 68, "r": 4, "h": -4},
+			{"x": 93, "y": 67, "r": 6, "h": -8},
+			{"x": 94, "y": 68, "r": 4, "h": -4},
+			{"x": 31, "y": 97, "r": 6, "h": -8},
+			{"x": 32, "y": 98, "r": 4, "h": -4},
+			{"x": 97, "y": 97, "r": 6, "h": -8},
+			{"x": 98, "y": 98, "r": 4, "h": -4}
+		],
+		"water": [
+			{"level": 11, "area": [0, 0, 127, 127]}
+		],
+		"owned": [6, 6, 121, 121],
+		"gate": {
+			"x": 64,
+			"y": 121,
+			"dir": 2
+		},
+		"road_from": [64, 127],
+		"trees": [
+			{"def": "tree_oak", "count": 80, "seed": 2001, "inside_owned": false},
+			{"def": "tree_birch", "count": 40, "seed": 2003, "inside_owned": false}
+		],
+		"start_path": [
+			[64, 120], [64, 119], [64, 118], [64, 117], [64, 116], [64, 115], [64, 114], [64, 113], [64, 112], [64, 111], [64, 110], [64, 109],
+			[64, 108], [64, 107], [64, 106], [64, 105], [40, 104], [41, 104], [42, 104], [43, 104], [44, 104], [45, 104], [46, 104], [47, 104],
+			[48, 104], [49, 104], [50, 104], [51, 104], [52, 104], [53, 104], [54, 104], [55, 104], [56, 104], [57, 104], [58, 104], [59, 104],
+			[60, 104], [61, 104], [62, 104], [63, 104], [65, 104], [66, 104], [67, 104], [68, 104], [69, 104], [70, 104], [71, 104], [72, 104],
+			[73, 104], [74, 104], [75, 104], [76, 104], [77, 104], [78, 104], [79, 104], [80, 104], [81, 104], [82, 104], [83, 104], [84, 104],
+			[85, 104], [86, 104], [87, 104], [88, 104]
+		],
+		"paint": [
+			{"paint": "short_grass", "ellipse": [64, 90, 22, 17], "wander": 2},
+			{"paint": "short_grass", "ellipse": [64, 46, 19, 12], "wander": 2},
+			{
+				"paint": "short_grass",
+				"line": [
+					[64, 120, 7], [64, 104, 7]
+				],
+				"wander": 1
+			},
+			{
+				"paint": "short_grass",
+				"line": [
+					[38, 104, 5], [90, 104, 5]
+				],
+				"wander": 1
+			},
+			{"paint": "sand", "ellipse": [64, 90, 2, 2], "wander": 0}
+		],
+		"seed": 2020,
+		"terraces": [
+			{"z": 16, "ellipse": [64, 46, 18, 11], "slope": 3, "wander": 1}
+		],
+		"scatter": [
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_birch", 1]
+				],
+				"ellipse": [53, 126, 8, 3],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_birch", 1]
+				],
+				"ellipse": [75, 126, 8, 3],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			}
+		]
+	},
+	"start_month": 2,
+	"climate": "temperate",
+	"cash": 10000000,
+	"loan": 5000000,
+	"max_loan": 15000000,
+	"loan_rate": 700,
+	"guest_cash_min": 12000,
+	"guest_cash_max": 30000,
+	"admission": "both",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": true,
+	"night": true,
+	"gardens": true,
+	"groups": true,
+	"vip": {
+		"months": [7, 19]
+	},
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "balloon_shop", "big_wheel", "bumper_cars", "burger_stall", "car_ride", "carousel", "cash_machine", "cotton_candy_stall", "donut_stall", "first_aid", "fries_stall", "fun_house", "hat_shop", "hedge_maze", "hotdog_stall", "ice_cream_stall", "info_kiosk", "junior_coaster", "lemonade_stall", "log_flume", "looping_coaster", "mine_train", "mini_golf", "mini_railway", "photo_booth", "pizza_stall", "popcorn_stall", "rowing_boats", "soft_drink_stall", "spinning_cups", "spiral_slide", "swan_boats", "swing_tower", "swinging_ship", "wooden_coaster", "theme_fairground", "theme_western", "theme_pirate", "theme_space", "theme_jungle", "theme_castle", "theme_spooky", "theme_candy", "clock_tower", "balloon_tethered", "launch_pad", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["music_box", "helix", "block_brakes", "on_ride_photo", "fountain_large", "fountain_jets", "red_planet", "umbrella_whirl", "bobsled_coaster", "corkscrew_coaster", "spinning_coaster", "clockwork_titan", "suspended_coaster", "water_coaster", "nova_wheel", "wild_mouse", "go_karts", "tesla_coils", "moon_hopper", "looping_ship", "motion_simulator", "black_hole", "big_beat", "rising_ring", "orbit_works", "spin_drum", "storm_king", "cinema_3d", "giga_coaster", "circus_tent", "sky_needle", "haunted_house", "cloud_coaster", "observation_tower", "story_ride", "chairlift", "monorail", "bumper_boats", "river_rapids", "splash_boats", "candy_apple_stall", "chicken_stall", "coffee_stall", "hot_chocolate_stall", "noodle_stall", "plush_shop", "pretzel_stall", "sunglasses_shop", "taco_stall", "tshirt_shop", "vertical_loop", "corkscrew", "hybrid_coaster", "hyper_coaster", "inverted_coaster", "launched_coaster", "standup_coaster", "flip_gondola", "freefall_tower", "rocket_tower", "twisting_arm", "half_loop", "inline_roll", "vertical_slope", "flying_coaster", "outrider_coaster", "vertical_drop_coaster", "great_pendulum", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "windmill_farm", "lighthouse", "fountain_dancing"],
+	"objective": {
+		"kind": "park_value",
+		"target": 30000000,
+		"deadline_months": 58,
+		"text": "Raise the park value to $300,000 by the end of December, Year 5."
+	},
+	"milestones": [
+		{"kind": "park_value", "target": 12000000, "text": "Raise the park value to $120,000."},
+		{"kind": "guests", "target": 500, "text": "Reach 500 guests in the park."},
+		{"kind": "park_value", "target": 22000000, "text": "Raise the park value to $220,000."},
+		{"kind": "open_ride_category", "category": "coaster", "target": 3, "text": "Open 3 coasters."},
+		{"kind": "vip_praise", "target": 1, "text": "Get praise from a visiting VIP."}
+	],
+	"existing": {
+		"scenery": [
+			{"def": "castle_poplar", "x": 62, "y": 118, "rot": 0},
+			{"def": "castle_poplar", "x": 66, "y": 118, "rot": 0},
+			{"def": "flower_bed", "x": 62, "y": 116, "rot": 0},
+			{"def": "flower_bed", "x": 66, "y": 116, "rot": 0},
+			{"def": "castle_poplar", "x": 62, "y": 114, "rot": 0},
+			{"def": "castle_poplar", "x": 66, "y": 114, "rot": 0},
+			{"def": "flower_bed", "x": 62, "y": 112, "rot": 0},
+			{"def": "flower_bed", "x": 66, "y": 112, "rot": 0},
+			{"def": "castle_poplar", "x": 62, "y": 110, "rot": 0},
+			{"def": "castle_poplar", "x": 66, "y": 110, "rot": 0},
+			{"def": "flower_bed", "x": 62, "y": 108, "rot": 0},
+			{"def": "flower_bed", "x": 66, "y": 108, "rot": 0},
+			{"def": "tree_maple", "x": 42, "y": 106, "rot": 0},
+			{"def": "flower_bed", "x": 45, "y": 106, "rot": 0},
+			{"def": "tree_maple", "x": 48, "y": 106, "rot": 0},
+			{"def": "flower_bed", "x": 51, "y": 106, "rot": 0},
+			{"def": "tree_maple", "x": 54, "y": 106, "rot": 0},
+			{"def": "flower_bed", "x": 57, "y": 106, "rot": 0},
+			{"def": "tree_maple", "x": 72, "y": 106, "rot": 0},
+			{"def": "flower_bed", "x": 75, "y": 106, "rot": 0},
+			{"def": "tree_maple", "x": 78, "y": 106, "rot": 0},
+			{"def": "flower_bed", "x": 81, "y": 106, "rot": 0},
+			{"def": "tree_maple", "x": 84, "y": 106, "rot": 0},
+			{"def": "flower_bed", "x": 87, "y": 106, "rot": 0},
+			{"def": "statue_plain", "x": 62, "y": 106, "rot": 0},
+			{"def": "statue_plain", "x": 66, "y": 106, "rot": 0},
+			{"def": "space_beacon", "x": 61, "y": 120, "rot": 0},
+			{"def": "space_beacon", "x": 67, "y": 120, "rot": 0},
+			{"def": "launch_pad", "x": 64, "y": 74, "rot": 0},
+			{"def": "launch_pad", "x": 52, "y": 86, "rot": 0},
+			{"def": "launch_pad", "x": 76, "y": 86, "rot": 0},
+			{"def": "launch_pad", "x": 58, "y": 102, "rot": 0},
+			{"def": "launch_pad", "x": 70, "y": 102, "rot": 0},
+			{"def": "fountain_small", "x": 64, "y": 90, "rot": 0},
+			{"def": "fair_light_arch", "x": 56, "y": 44, "rot": 0},
+			{"def": "castle_well", "x": 60, "y": 42, "rot": 0},
+			{"def": "space_rocket", "x": 68, "y": 42, "rot": 0},
+			{"def": "jungle_stone_head", "x": 72, "y": 44, "rot": 0},
+			{"def": "pirate_anchor", "x": 56, "y": 50, "rot": 0},
+			{"def": "spooky_pumpkins", "x": 60, "y": 52, "rot": 0},
+			{"def": "candy_lollipop_tree", "x": 68, "y": 52, "rot": 0},
+			{"def": "west_water_tower", "x": 72, "y": 50, "rot": 0},
+			{"def": "clock_tower", "x": 60, "y": 106, "rot": 0},
+			{"def": "balloon_tethered", "x": 72, "y": 108, "rot": 0}
+		]
+	}
+}

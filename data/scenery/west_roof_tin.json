@@ -1,0 +1,20 @@
+{
+	"id": "west_roof_tin",
+	"name": "Tin Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 3000,
+	"value": 3,
+	"clearance": 4,
+	"over_path": true,
+	"model": "west_roof_tin",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

@@ -1,0 +1,49 @@
+{
+	"id": "dragon_chase",
+	"name": "Dragon Chase",
+	"blurb": "A long green dragon chases its own tail over humps round a keep.",
+	"small_riders": false,
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 8,
+	"build_cost": 900000,
+	"run_cost": 7000,
+	"excitement": 403,
+	"intensity": 361,
+	"nausea": 199,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "dragon_chase",
+	"model_params": {
+		"gate_look": "pirate"
+	},
+	"paint_slots": [
+		"Dragon",
+		"Saddles",
+		"Trim",
+		"Hill"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"id": "spooky_ghost",
+	"name": "Friendly Ghost Cutout",
+	"kind": "scenery",
+	"role": "",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 4500,
+	"value": 3,
+	"clearance": 3,
+	"model": "spooky_ghost",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

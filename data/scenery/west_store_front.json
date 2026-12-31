@@ -1,0 +1,16 @@
+{
+	"id": "west_store_front",
+	"name": "Store Front",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 15000,
+	"value": 6,
+	"clearance": 3,
+	"model": "west_store_front",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

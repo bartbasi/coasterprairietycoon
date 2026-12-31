@@ -1,0 +1,48 @@
+{
+	"id": "kraken_tubs",
+	"name": "Kraken Tubs",
+	"blurb": "A friendly purple kraken swings wash tubs round on its long arms.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 10,
+	"build_cost": 800000,
+	"run_cost": 6000,
+	"excitement": 379,
+	"intensity": 344,
+	"nausea": 241,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "kraken_tubs",
+	"model_params": {
+		"gate_look": "pirate"
+	},
+	"paint_slots": [
+		"Kraken",
+		"Tubs",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,7 @@
+# The SHA-256 of the release (upload) certificate, as Google Play shows it. One line, 32 pairs of
+# hex digits with colons. Lines that start with # are ignored.
+# scripts/release.sh builds nothing, and scripts/check_release.sh fails, until a line is here and
+# the signed files carry exactly this certificate.
+# The lead puts it here once, after Bart's release key is made: run scripts/release.sh --key-info,
+# copy the "Certificate SHA-256" line here, commit. This is a public value. It is never a secret.
+05:00:1A:E9:AC:F0:20:E9:A4:0A:30:60:AB:D3:7C:54:44:0C:71:8B:9C:98:99:67:5E:4F:84:34:22:E0:BC:E8

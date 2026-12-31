@@ -1,0 +1,20 @@
+{
+	"id": "space_edge_trim",
+	"name": "Hull Band Trim",
+	"kind": "scenery",
+	"role": "",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 1600,
+	"value": 1,
+	"clearance": 1,
+	"model": "space_edge_trim",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"cap": true,
+	"paint_slots": [
+		"Trim"
+	]
+}

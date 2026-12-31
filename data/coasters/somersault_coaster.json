@@ -1,0 +1,119 @@
+{
+	"id": "somersault_coaster",
+	"name": "Somersault Coaster",
+	"blurb": "Seats on both sides of the rail turn head over heels on their own.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 11000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 84,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "somersault_coaster",
+	"model_params": {
+		"track_look": "somersault_rail",
+		"train_look": "somersault_car",
+		"colors": [
+			"blue",
+			"warm_white",
+			"magenta"
+		]
+	},
+	"research_tier": 3,
+	"paint_slots": [
+		"Rails",
+		"Spine",
+		"Supports",
+		"Seats"
+	],
+	"track": {
+		"track_price": 6000,
+		"support_price": 120,
+		"max_height": 50,
+		"max_speed": 34,
+		"lift_min": 3,
+		"lift_max": 6,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1200,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"long_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"helix",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"helix"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 3,
+		"cars_max": 6,
+		"cars_default": 5,
+		"car_price": 74000,
+		"seats_per_car": 4,
+		"seat_layout": "2 on each side",
+		"trains_max": 2,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 2.4,
+		"a_i": 1,
+		"b_i": 2.0,
+		"a_n": 1,
+		"b_n": 1.8,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		},
+		"seat_spin": true
+	}
+}

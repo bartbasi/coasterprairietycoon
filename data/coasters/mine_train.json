@@ -1,0 +1,118 @@
+{
+	"id": "mine_train",
+	"name": "Mine Train Coaster",
+	"blurb": "A train of ore cars rattles round rocks and through tunnels.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 5000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "mine_train",
+	"model_params": {
+		"track_look": "mine",
+		"train_look": "mine_cart",
+		"colors": [
+			"orange",
+			"timber",
+			"gold"
+		]
+	},
+	"research_tier": 1,
+	"track": {
+		"track_price": 3500,
+		"support_price": 100,
+		"max_height": 32,
+		"max_speed": 27,
+		"lift_min": 2,
+		"lift_max": 5,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 800,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"helix",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [],
+		"banks": [
+			0,
+			1
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 3,
+		"cars_max": 8,
+		"cars_default": 6,
+		"car_price": 40000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 4,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 0.3,
+		"a_i": 0.9,
+		"b_i": 0,
+		"a_n": 0.9,
+		"b_n": 0,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"paint_slots": [
+		"Track",
+		"Rails",
+		"Supports",
+		"Wagons"
+	],
+	"train_styles": [
+		"mine_cart",
+		"classic_wood",
+		"steam_train"
+	]
+}

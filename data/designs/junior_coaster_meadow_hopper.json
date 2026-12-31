@@ -1,0 +1,42 @@
+{
+	"id": "junior_coaster_meadow_hopper",
+	"built_in": true,
+	"format": 1,
+	"name": "Meadow Hopper",
+	"ride": "junior_coaster",
+	"station_length": 6,
+	"front": ["straight", "slope_0_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_0:lift", "curve_medium_r", "curve_medium_r", "slope_0_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_0", "straight", "slope_0_1", "slope_1_0", "slope_0_m1", "slope_m1_0", "straight:brake:60", "straight:brake:60", "curve_medium_r", "curve_medium_r", "curve_small_r", "curve_small_l", "curve_small_l", "curve_small_r"],
+	"back": [],
+	"trains": 1,
+	"cars": 4,
+	"lift": 30,
+	"laps": 1,
+	"load_rule": 2,
+	"min_wait_s": 10,
+	"max_wait_s": 40,
+	"gates": [
+		{"dir": 3, "station": 0, "which": "entrance", "x": -1, "y": -1},
+		{"dir": 3, "station": 0, "which": "exit", "x": -1, "y": -4}
+	],
+	"excitement": 328,
+	"intensity": 254,
+	"nausea": 136,
+	"stats": {
+		"airtime": 79,
+		"average_speed": 421,
+		"biggest_drop": 1100,
+		"drops": 2,
+		"g_lateral": 60,
+		"g_vertical_max": 210,
+		"g_vertical_min": -6,
+		"inversions": 0,
+		"lap_time": 6086,
+		"length": 25628,
+		"max_height": 1100,
+		"top_speed": 1462
+	},
+	"box": [0, -17, 5, 9],
+	"low": 0,
+	"high": 11,
+	"cost": 334900
+}

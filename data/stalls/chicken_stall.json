@@ -1,0 +1,34 @@
+{
+	"id": "chicken_stall",
+	"name": "Fried Chicken",
+	"blurb": "Fried chicken in a box. Very filling, and salty enough to sell drinks.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 150000,
+	"run_cost": 3000,
+	"item_name": "Chicken box",
+	"stock_cost": 280,
+	"base_price": 800,
+	"hunger": -600,
+	"thirst": 150,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": true,
+	"container": "box",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 2,
+	"model": "chicken_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"salty",
+		"big"
+	]
+}

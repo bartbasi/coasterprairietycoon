@@ -1,0 +1,20 @@
+{
+	"id": "space_roof_dome",
+	"name": "Dome Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 4500,
+	"value": 3,
+	"clearance": 4,
+	"over_path": true,
+	"model": "space_roof_dome",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

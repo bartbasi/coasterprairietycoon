@@ -1,0 +1,20 @@
+{
+	"id": "pirate_roof_thatch",
+	"name": "Thatched Lean-to Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 4,
+	"build_cost": 3000,
+	"value": 3,
+	"clearance": 4,
+	"over_path": true,
+	"model": "pirate_roof_thatch",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

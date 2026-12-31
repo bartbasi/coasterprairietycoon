@@ -1,0 +1,49 @@
+{
+	"id": "flower_power",
+	"name": "Petal Spin",
+	"blurb": "A huge flower spins while its petals, full of riders, close and open.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 12,
+	"build_cost": 1100000,
+	"run_cost": 8500,
+	"excitement": 467,
+	"intensity": 408,
+	"nausea": 286,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "flower_power",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Petals",
+		"Heart",
+		"Leaves",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

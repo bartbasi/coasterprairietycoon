@@ -1,0 +1,150 @@
+{
+	"reference_coaster": {
+		"notes": "The Phase 2 reference coaster (SCENARIOS 24.3). Build it with TrackArea.track_start(ride, station.x, station.y, ground height, station.dir, station_length), then track_build each piece at the front end, in order, with its modifier and brake_speed (tenths of m/s). The last piece closes the circuit. Then set the train (trains, cars), the gates, and the paths (each list is one path_place stroke, paved). Each scenario id below gives where it goes on that map. Measured 2026-12-16 after the lateral g fix: 55 pieces plus the station, 512 m, lap 72.2 s, top speed 21.7 m/s, E 5.59, I 6.62, N 3.35, test passes, $11,511 for track, supports and a 5 car train.",
+		"ride": "looping_coaster",
+		"station_length": 6,
+		"trains": 1,
+		"cars": 5,
+		"pieces": [
+			{"piece": "slope_0_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_1", "modifier": "lift"},
+			{"piece": "slope_1_0", "modifier": "lift"},
+			{"piece": "curve_medium_l"},
+			{"piece": "curve_medium_l"},
+			{"piece": "slope_0_m1"},
+			{"piece": "slope_m1_m2"},
+			{"piece": "slope_m2_m1"},
+			{"piece": "slope_m1_0"},
+			{"piece": "straight", "modifier": "brake", "brake_speed": 180},
+			{"piece": "loop_medium_r"},
+			{"piece": "slope_0_1"},
+			{"piece": "slope_1_1"},
+			{"piece": "slope_1_0"},
+			{"piece": "slope_0_m1"},
+			{"piece": "slope_m1_m1"},
+			{"piece": "slope_m1_0"},
+			{"piece": "slope_0_1"},
+			{"piece": "slope_1_1"},
+			{"piece": "slope_1_0"},
+			{"piece": "slope_0_m1"},
+			{"piece": "slope_m1_m1"},
+			{"piece": "slope_m1_0"},
+			{"piece": "slope_0_1"},
+			{"piece": "slope_1_1"},
+			{"piece": "slope_1_1"},
+			{"piece": "slope_1_0"},
+			{"piece": "bank_0_l1"},
+			{"piece": "curve_medium_l_b1"},
+			{"piece": "curve_medium_l_b1"},
+			{"piece": "bank_l1_0"},
+			{"piece": "slope_0_m1"},
+			{"piece": "slope_m1_m1"},
+			{"piece": "slope_m1_m1"},
+			{"piece": "slope_m1_0"},
+			{"piece": "slope_0_1"},
+			{"piece": "slope_1_0"},
+			{"piece": "slope_0_m1"},
+			{"piece": "slope_m1_0"},
+			{"piece": "straight", "modifier": "brake", "brake_speed": 30},
+			{"piece": "straight", "modifier": "brake", "brake_speed": 30},
+			{"piece": "straight", "modifier": "brake", "brake_speed": 30},
+			{"piece": "straight", "modifier": "brake", "brake_speed": 30},
+			{"piece": "straight", "modifier": "brake", "brake_speed": 30},
+			{"piece": "straight", "modifier": "brake", "brake_speed": 30},
+			{"piece": "sbend_r"}
+		],
+		"clover_meadow_slice": {
+			"station": {
+				"x": 36,
+				"y": 21,
+				"dir": 1
+			},
+			"gates": [
+				{
+					"which": "entrance",
+					"x": 37,
+					"y": 22,
+					"dir": 2
+				},
+				{
+					"which": "exit",
+					"x": 40,
+					"y": 22,
+					"dir": 2
+				}
+			],
+			"paths": [
+				{
+					"kind": "queue",
+					"tiles": [
+						[37, 23],
+						[37, 24],
+						[37, 25],
+						[37, 26],
+						[37, 27],
+						[37, 28],
+						[37, 29]
+					]
+				},
+				{
+					"kind": "path",
+					"tiles": [
+						[37, 30],
+						[36, 30],
+						[35, 30],
+						[34, 30],
+						[33, 30],
+						[32, 30],
+						[31, 30]
+					]
+				},
+				{
+					"kind": "path",
+					"tiles": [
+						[40, 23],
+						[40, 24],
+						[40, 25],
+						[40, 26],
+						[40, 27],
+						[40, 28],
+						[40, 29],
+						[40, 30],
+						[39, 30],
+						[38, 30]
+					]
+				}
+			]
+		},
+		"sandbox_meadow": {
+			"station": {
+				"x": 36,
+				"y": 21,
+				"dir": 1
+			},
+			"gates": [
+				{
+					"which": "entrance",
+					"x": 37,
+					"y": 22,
+					"dir": 2
+				},
+				{
+					"which": "exit",
+					"x": 40,
+					"y": 22,
+					"dir": 2
+				}
+			],
+			"paths": []
+		}
+	}
+}

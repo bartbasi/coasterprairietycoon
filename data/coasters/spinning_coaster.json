@@ -1,0 +1,116 @@
+{
+	"id": "spinning_coaster",
+	"name": "Spinning Coaster",
+	"blurb": "Single round cars that spin freely as they ride.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 6000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 89,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "spinning_coaster",
+	"model_params": {
+		"track_look": "mouse",
+		"train_look": "spinning",
+		"colors": [
+			"violet",
+			"sun",
+			"teal"
+		],
+		"car_motion": "spin"
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 3600,
+		"support_price": 80,
+		"max_height": 20,
+		"max_speed": 21,
+		"lift_min": 2,
+		"lift_max": 4,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1000,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_tight",
+			"curve_small",
+			"curve_medium",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"helix",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"curve_tight",
+			"block_brakes"
+		],
+		"banks": [
+			0,
+			1
+		],
+		"curve_sizes": [
+			"tight",
+			"small",
+			"medium"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 60000,
+		"seats_per_car": 4,
+		"seat_layout": "ring of 4",
+		"trains_max": 10,
+		"trains_default": 4,
+		"a_e": 1.0,
+		"b_e": 1.5,
+		"a_i": 0.95,
+		"b_i": 0.9,
+		"a_n": 1.0,
+		"b_n": 2.4,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"paint_slots": [
+		"Track",
+		"Rails",
+		"Supports",
+		"Cars"
+	]
+}

@@ -1,0 +1,49 @@
+{
+	"id": "swinging_ship",
+	"name": "Swinging Ship",
+	"blurb": "A big boat swings higher and higher until both ends are screaming.",
+	"small_riders": true,
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 2,
+	"footprint": [
+		7,
+		3
+	],
+	"clearance": 12,
+	"build_cost": 650000,
+	"run_cost": 5000,
+	"excitement": 400,
+	"intensity": 460,
+	"nausea": 360,
+	"seats": 32,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 93,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "swinging_ship",
+	"model_params": {
+		"gate_look": "pirate"
+	},
+	"paint_slots": [
+		"Ship",
+		"Sail",
+		"Trim",
+		"Frame"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"id": "tshirt_shop",
+	"name": "T-Shirts",
+	"blurb": "Park T-shirts. Guests wear them home.",
+	"kind": "shop",
+	"phase": 4,
+	"build_cost": 110000,
+	"run_cost": 2000,
+	"item_name": "T-shirt",
+	"stock_cost": 600,
+	"base_price": 1800,
+	"hunger": 0,
+	"thirst": 0,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 2,
+	"model": "tshirt_shop",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	]
+}

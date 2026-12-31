@@ -1,0 +1,123 @@
+{
+	"id": "s00_first_gates",
+	"name": "First Gates",
+	"blurb": "A small green field and a short path from the gate. Learn the basics one step at a time: a ride, a queue, food, staff and your first coaster.",
+	"difficulty": 1,
+	"map_size": [40, 32],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": 1, "y": 1, "r": 8, "h": 6},
+			{"x": -2, "y": 34, "r": 9, "h": 5}
+		],
+		"owned": [2, 2, 37, 29],
+		"gate": {
+			"x": 14,
+			"y": 29,
+			"dir": 2
+		},
+		"road_from": [14, 31],
+		"trees": [
+			{"def": "tree_oak", "count": 16, "seed": 11, "inside_owned": false},
+			{"def": "tree_pine", "count": 14, "seed": 12, "inside_owned": false}
+		],
+		"start_path": [
+			[14, 28], [14, 27], [14, 26], [14, 25], [14, 24], [14, 23], [14, 22], [14, 21], [14, 20]
+		],
+		"terraces": [
+			{
+				"z": 10,
+				"line": [
+					[35, -2, 2], [33, 5, 2], [34, 12, 2], [33, 18, 2], [34, 22, 2]
+				],
+				"slope": 1,
+				"wander": 1,
+				"seed": 21
+			},
+			{"z": 9, "ellipse": [34, 23, 3, 3], "slope": 2, "wander": 1, "seed": 22}
+		],
+		"water": [
+			{
+				"level": 11,
+				"line": [
+					[35, -2, 2], [33, 5, 2], [34, 12, 2], [33, 18, 2], [34, 22, 2]
+				],
+				"wander": 1,
+				"seed": 21
+			},
+			{"level": 11, "ellipse": [34, 23, 3, 3], "wander": 1, "seed": 22}
+		],
+		"seed": 7,
+		"scatter": [
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_birch", 2], ["bush_round", 2]
+				],
+				"ellipse": [4, 4, 4, 3],
+				"density": 55,
+				"wander": 1,
+				"path_gap": 1,
+				"seed": 31
+			},
+			{
+				"mix": [
+					["tree_pine", 3], ["tree_birch", 1]
+				],
+				"ellipse": [30, 3, 3, 2],
+				"density": 50,
+				"wander": 1,
+				"water_gap": 1,
+				"seed": 32
+			},
+			{
+				"mix": [
+					["reeds", 3], ["bush_round", 1], ["tree_birch", 1]
+				],
+				"ellipse": [34, 23, 5, 5],
+				"density": 30,
+				"wander": 1,
+				"seed": 33
+			},
+			{
+				"mix": [
+					["rock_large", 1], ["rock_small", 2]
+				],
+				"area": [30, 8, 37, 15],
+				"density": 12,
+				"water_gap": 0,
+				"seed": 34
+			},
+			{
+				"mix": [
+					["tree_oak", 2], ["bush_round", 2], ["flower_bed", 1]
+				],
+				"ellipse": [4, 27, 3, 2],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 1,
+				"seed": 35
+			}
+		]
+	},
+	"start_month": 4,
+	"cash": 2500000,
+	"guest_cash_min": 6000,
+	"guest_cash_max": 12000,
+	"admission": "rides",
+	"entrance_fee": 0,
+	"guest_limit": 300,
+	"park_rating": 500,
+	"no_loss": true,
+	"available": ["carousel", "spinning_cups", "junior_coaster", "burger_stall", "soft_drink_stall", "restroom", "bench", "litter_bin", "lamp", "queue_screen", "tree_oak", "tree_pine", "tree_birch", "bush_round", "hedge", "flower_bed", "fountain_small"],
+	"objective": {
+		"kind": "guests",
+		"target": 40,
+		"text": "Have 40 guests in the park. There is no deadline."
+	},
+	"milestones": [
+		{"kind": "open_rides", "target": 2, "text": "Open 2 rides."},
+		{"kind": "open_food_and_drink", "target": 1, "text": "Open a food stall and a drink stall."},
+		{"kind": "open_ride_type", "target": 1, "def": "junior_coaster", "text": "Open the junior coaster."},
+		{"kind": "staff", "role": "handyman", "target": 1, "text": "Hire a handyman."}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"id": "photo_wall",
+	"name": "Photo Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 11000,
+	"value": 5,
+	"clearance": 3,
+	"model": "photo_wall",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

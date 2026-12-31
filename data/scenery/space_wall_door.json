@@ -1,0 +1,19 @@
+{
+	"id": "space_wall_door",
+	"name": "Airlock Wall",
+	"kind": "scenery",
+	"role": "gate",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 3400,
+	"value": 3,
+	"clearance": 3,
+	"model": "space_wall_door",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

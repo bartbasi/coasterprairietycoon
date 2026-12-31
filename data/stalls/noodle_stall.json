@@ -1,0 +1,34 @@
+{
+	"id": "noodle_stall",
+	"name": "Noodles",
+	"blurb": "Steaming noodle bowls. A filling meal that sends guests off for a drink.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 140000,
+	"run_cost": 2500,
+	"item_name": "Noodle bowl",
+	"stock_cost": 200,
+	"base_price": 680,
+	"hunger": -500,
+	"thirst": 120,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": true,
+	"container": "box",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 2,
+	"model": "noodle_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"salty",
+		"big"
+	]
+}

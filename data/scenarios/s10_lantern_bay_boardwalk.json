@@ -1,0 +1,327 @@
+{
+	"id": "s10_lantern_bay_boardwalk",
+	"name": "Lantern Bay Boardwalk",
+	"blurb": "A tired seaside boardwalk deep in debt, with old rides that break often: keep about one mechanic for every three. New here: dark nights, when paths need lamps, and vandals who break benches unless a guard is near. Win back a good rating and the crowds without going broke.",
+	"difficulty": 4,
+	"map_size": [64, 64],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": 72, "y": -8, "r": 24, "h": -64},
+			{"x": 72, "y": -2, "r": 24, "h": -64},
+			{"x": 71, "y": 3, "r": 24, "h": -64},
+			{"x": 71, "y": 9, "r": 24, "h": -64},
+			{"x": 70, "y": 14, "r": 24, "h": -64},
+			{"x": 70, "y": 20, "r": 24, "h": -64},
+			{"x": 71, "y": 26, "r": 24, "h": -64},
+			{"x": 72, "y": 32, "r": 24, "h": -64},
+			{"x": 72, "y": 38, "r": 24, "h": -64},
+			{"x": 73, "y": 44, "r": 24, "h": -64},
+			{"x": 72, "y": 50, "r": 24, "h": -64},
+			{"x": 72, "y": 55, "r": 24, "h": -64},
+			{"x": 71, "y": 61, "r": 24, "h": -64},
+			{"x": 71, "y": 66, "r": 24, "h": -64},
+			{"x": 70, "y": 72, "r": 24, "h": -64},
+			{"x": 0, "y": 0, "r": 10, "h": 10},
+			{"x": 0, "y": 64, "r": 10, "h": 12}
+		],
+		"water": [
+			{"level": 10, "area": [36, 0, 63, 63]}
+		],
+		"owned": [4, 4, 58, 59],
+		"gate": {
+			"x": 4,
+			"y": 31,
+			"dir": 3
+		},
+		"road_from": [0, 31],
+		"trees": [
+			{"def": "tree_oak", "count": 30, "seed": 1002, "inside_owned": false},
+			{"def": "pirate_palm_lean", "count": 10, "seed": 1003, "inside_owned": false}
+		],
+		"start_path": [
+			[5, 31], [6, 31], [7, 31], [8, 31], [9, 31], [10, 31], [11, 31], [12, 31], [13, 31], [14, 31], [15, 31], [16, 31],
+			[17, 31], [18, 31], [19, 31], [20, 31], [21, 31], [22, 31], [23, 31], [24, 31], [25, 31], [26, 31], [27, 31], [28, 31],
+			[29, 31], [30, 31], [31, 31], [32, 31], [33, 31], [34, 31], [35, 31], [36, 31], [37, 31], [38, 31], [39, 31], [40, 31],
+			[41, 31], [42, 31], [43, 31], [44, 31], [44, 30], [44, 29], [44, 28], [44, 27], [44, 26], [44, 25], [44, 24], [44, 23],
+			[44, 22], [44, 21], [44, 20], [44, 19], [44, 18], [44, 17], [44, 16], [44, 15], [44, 14], [44, 13], [44, 12], [44, 11],
+			[44, 10], [44, 9], [44, 8], [44, 32], [44, 33], [44, 34], [44, 35], [44, 36], [44, 37], [44, 38], [44, 39], [44, 40],
+			[44, 41], [44, 42], [44, 43], [44, 44], [44, 45], [44, 46], [44, 47], [44, 48], [44, 49], [44, 50], [44, 51], [44, 52],
+			[44, 53], [44, 54], [44, 55]
+		],
+		"paint": [
+			{
+				"paint": "sand",
+				"line": [
+					[50, -4, 11], [48, 16, 13], [51, 34, 11], [48, 50, 13], [50, 68, 11]
+				],
+				"wander": 3
+			},
+			{"paint": "rock", "ellipse": [62, 7, 4, 3], "wander": 2, "seed": 1013},
+			{"paint": "rock", "ellipse": [62, 57, 4, 3], "wander": 2, "seed": 1014}
+		],
+		"seed": 1010,
+		"scatter": [
+			{
+				"mix": [
+					["pirate_palm", 1], ["lamp", 1]
+				],
+				"area": [0, 29, 3, 29],
+				"density": 70,
+				"path_gap": 1,
+				"seed": 1015
+			},
+			{
+				"mix": [
+					["pirate_palm", 1], ["lamp", 1]
+				],
+				"area": [0, 33, 3, 33],
+				"density": 70,
+				"path_gap": 1,
+				"seed": 1016
+			},
+			{
+				"mix": [
+					["pirate_palm_lean", 2], ["bush_round", 2], ["tree_oak", 1]
+				],
+				"ellipse": [0, 22, 2, 6],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["pirate_palm_lean", 2], ["bush_round", 2], ["tree_oak", 1]
+				],
+				"ellipse": [0, 40, 2, 6],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			},
+			{"def": "lighthouse", "area": [61, 6, 61, 6], "density": 100},
+			{
+				"mix": [
+					["rock_large", 2], ["rock_small", 2], ["pirate_palm_lean", 1]
+				],
+				"ellipse": [58, 58, 4, 2],
+				"density": 40,
+				"path_gap": 1,
+				"seed": 1017
+			},
+			{
+				"mix": [
+					["rock_large", 2], ["rock_small", 2], ["pirate_palm_lean", 1]
+				],
+				"ellipse": [56, 4, 4, 2],
+				"density": 40,
+				"path_gap": 1,
+				"seed": 1018
+			}
+		],
+		"terraces": [
+			{
+				"z": 13,
+				"line": [
+					[47, -3, 6], [52, 2, 6], [57, 5, 5], [62, 7, 4], [66, 8, 3]
+				],
+				"slope": 2,
+				"wander": 1,
+				"seed": 1011
+			},
+			{
+				"z": 13,
+				"line": [
+					[47, 67, 6], [52, 62, 6], [57, 59, 5], [62, 57, 4], [66, 56, 3]
+				],
+				"slope": 2,
+				"wander": 1,
+				"seed": 1012
+			}
+		]
+	},
+	"start_month": 2,
+	"climate": "warm_coast",
+	"cash": 1000000,
+	"loan": 3000000,
+	"max_loan": 5500000,
+	"loan_rate": 900,
+	"guest_cash_min": 8000,
+	"guest_cash_max": 20000,
+	"admission": "rides",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 230,
+	"live_rating": true,
+	"vandalism": true,
+	"night": true,
+	"groups": true,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "wooden_coaster", "big_wheel", "carousel", "spinning_cups", "swinging_ship", "bumper_cars", "junior_coaster", "wild_mouse", "looping_coaster", "swing_tower", "burger_stall", "fries_stall", "soft_drink_stall", "ice_cream_stall", "lemonade_stall", "cotton_candy_stall", "info_kiosk", "first_aid", "theme_pirate", "umbrella_whirl", "tugboat_rock", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["spinning_coaster", "big_beat", "bumper_boats", "lantern_wheel", "log_flume", "swing_boats", "rocket_tower", "hula_disc", "hotdog_stall", "flying_carpet", "balloon_shop", "double_blast", "tshirt_shop", "crossfire", "cash_machine", "dock_crane", "helix", "twin_spike", "block_brakes", "theme_fairground", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "windmill_farm", "lighthouse", "clock_tower", "balloon_tethered", "fountain_dancing", "on_ride_photo", "photo_booth"],
+	"objective": {
+		"kind": "rescue",
+		"rating": 600,
+		"guests": 350,
+		"months": 3,
+		"deadline_months": 34,
+		"text": "Bring the park back: end 3 months in a row with a park rating of 600, 350 guests and cash of $0 or more, by the end of December, Year 3."
+	},
+	"milestones": [
+		{"kind": "max_intensity", "target": 880, "text": "Fix or replace the rough coaster: no open ride above intensity 8.80."},
+		{"kind": "staff", "role": "security", "target": 1, "text": "Hire a security guard."},
+		{"kind": "rating", "target": 400, "text": "Reach a park rating of 400."},
+		{"kind": "rating", "target": 500, "text": "Reach a park rating of 500."},
+		{"kind": "guests", "target": 250, "text": "Reach 250 guests in the park."}
+	],
+	"existing": {
+		"rides": [
+			{"def": "big_wheel", "entrance": [5, 32, 0], "exit": [6, 37, 1], "rot": 1, "x": 4, "y": 33, "age_months": 84, "condition": 50, "price_factor": 130},
+			{"def": "carousel", "entrance": [12, 34, 1], "exit": [12, 36, 1], "rot": 0, "x": 9, "y": 34, "age_months": 84, "condition": 60, "price_factor": 130},
+			{"def": "spinning_cups", "entrance": [25, 32, 1], "exit": [25, 34, 1], "rot": 0, "x": 22, "y": 32, "age_months": 84, "condition": 40, "price_factor": 130},
+			{"def": "swinging_ship", "entrance": [28, 34, 0], "exit": [29, 37, 1], "rot": 0, "x": 22, "y": 35, "age_months": 84, "condition": 45, "price_factor": 130},
+			{"def": "bumper_cars", "entrance": [31, 34, 3], "exit": [31, 37, 3], "rot": 0, "x": 32, "y": 34, "age_months": 84, "condition": 55, "price_factor": 130}
+		],
+		"coasters": [
+			{"close": true, "def": "wooden_coaster", "dir": 1, "entrance": [10, 32, 0], "excitement": 106, "exit": [15, 32, 0], "pieces": ["slope_0_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_1:lift", "slope_1_0:lift", "slope_0_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_m1", "slope_m1_0", "straight", "curve_medium_r", "curve_medium_r", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight", "straight:brake:60", "straight:brake:60", "straight:brake:60", "straight:brake:60", "straight:brake:60"], "station_length": 6, "x": 10, "y": 33, "z": 12, "age_months": 84, "condition": 25, "price_factor": 130, "name": "Lantern Bay Wood", "layout": "lantern_bay_boardwalk_wooden_coaster"}
+		],
+		"paths": [
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[7, 37, 12, -1], [7, 36, 12, -1], [7, 35, 12, -1], [7, 34, 12, -1], [7, 33, 12, -1], [7, 32, 12, -1], [7, 31, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[13, 34, 12, -1], [14, 34, 12, -1], [15, 34, 12, -1], [16, 34, 12, -1], [17, 34, 12, -1], [18, 34, 12, -1], [19, 34, 12, -1], [20, 34, 12, -1], [20, 33, 12, -1], [20, 32, 12, -1], [20, 31, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[13, 36, 12, -1], [14, 36, 12, -1], [15, 36, 12, -1], [16, 36, 12, -1], [17, 36, 12, -1], [18, 36, 12, -1], [19, 36, 12, -1], [20, 36, 12, -1], [21, 36, 12, -1], [21, 35, 12, -1], [21, 34, 12, -1], [21, 33, 12, -1],
+					[21, 32, 12, -1], [21, 31, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[26, 32, 12, -1], [26, 31, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[26, 34, 12, -1], [27, 34, 12, -1], [27, 33, 12, -1], [27, 32, 12, -1], [27, 31, 12, -1]
+				]
+			},
+			{
+				"kind": "queue",
+				"style": "paved",
+				"tiles": [
+					[28, 33, 12, -1], [27, 33, 12, -1]
+				]
+			},
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[30, 37, 12, -1], [30, 36, 12, -1], [30, 35, 12, -1], [30, 34, 12, -1], [29, 34, 12, -1], [29, 33, 12, -1], [29, 32, 12, -1], [29, 31, 12, -1]
+				]
+			}
+		],
+		"items": [
+			{"def": "bench", "edge": 0, "x": 7, "y": 31, "broken": true},
+			{"def": "bench", "edge": 0, "x": 11, "y": 31, "broken": true},
+			{"def": "bench", "edge": 0, "x": 15, "y": 31, "broken": true},
+			{"def": "bench", "edge": 0, "x": 19, "y": 31, "broken": true},
+			{"def": "bench", "edge": 0, "x": 23, "y": 31, "broken": true},
+			{"def": "bench", "edge": 0, "x": 27, "y": 31, "broken": true},
+			{"def": "bench", "edge": 0, "x": 31, "y": 31, "broken": true},
+			{"def": "litter_bin", "edge": 0, "x": 35, "y": 31},
+			{"def": "bench", "edge": 0, "x": 39, "y": 31, "broken": true},
+			{"def": "litter_bin", "edge": 0, "x": 43, "y": 31},
+			{"def": "bench", "edge": 0, "x": 44, "y": 28, "broken": true},
+			{"def": "litter_bin", "edge": 0, "x": 44, "y": 24},
+			{"def": "bench", "edge": 0, "x": 44, "y": 20, "broken": true},
+			{"def": "litter_bin", "edge": 0, "x": 44, "y": 16},
+			{"def": "lamp", "edge": 0, "x": 12, "y": 31, "broken": true},
+			{"def": "lamp", "edge": 0, "x": 21, "y": 31, "broken": true},
+			{"def": "lamp", "edge": 0, "x": 30, "y": 31, "broken": true},
+			{"def": "lamp", "edge": 1, "x": 39, "y": 31, "broken": true},
+			{"def": "lamp", "edge": 0, "x": 44, "y": 27, "broken": true},
+			{"def": "lamp", "edge": 0, "x": 44, "y": 18, "broken": true},
+			{"def": "lamp", "edge": 0, "x": 44, "y": 9},
+			{"def": "lamp", "edge": 0, "x": 44, "y": 39},
+			{"def": "lamp", "edge": 1, "x": 44, "y": 27},
+			{"def": "lamp", "edge": 1, "x": 44, "y": 32}
+		],
+		"stalls": [
+			{"def": "burger_stall", "rot": 2, "x": 5, "y": 30, "price_factor": 130},
+			{"def": "fries_stall", "rot": 2, "x": 10, "y": 30, "price_factor": 130},
+			{"def": "soft_drink_stall", "rot": 2, "x": 17, "y": 30, "price_factor": 130}
+		],
+		"scenery": [
+			{"def": "pirate_palm", "rot": 2, "x": 25, "y": 10},
+			{"def": "pirate_palm", "rot": 3, "x": 19, "y": 12},
+			{"def": "pirate_palm", "rot": 1, "x": 36, "y": 24},
+			{"def": "pirate_palm", "rot": 0, "x": 10, "y": 16},
+			{"def": "pirate_palm", "rot": 0, "x": 26, "y": 44},
+			{"def": "pirate_palm", "rot": 3, "x": 37, "y": 53},
+			{"def": "pirate_palm", "rot": 1, "x": 39, "y": 58},
+			{"def": "pirate_palm", "rot": 0, "x": 9, "y": 48},
+			{"def": "pirate_palm", "rot": 1, "x": 47, "y": 38},
+			{"def": "pirate_palm", "rot": 1, "x": 25, "y": 48},
+			{"def": "pirate_palm", "rot": 0, "x": 36, "y": 58},
+			{"def": "pirate_palm", "rot": 2, "x": 8, "y": 44},
+			{"def": "pirate_palm", "rot": 0, "x": 11, "y": 17},
+			{"def": "pirate_palm", "rot": 3, "x": 27, "y": 13},
+			{"def": "pirate_palm", "rot": 0, "x": 48, "y": 37},
+			{"def": "pirate_palm", "rot": 1, "x": 4, "y": 23},
+			{"def": "pirate_palm", "rot": 3, "x": 39, "y": 22},
+			{"def": "pirate_palm", "rot": 2, "x": 46, "y": 16},
+			{"def": "pirate_palm", "rot": 3, "x": 35, "y": 17},
+			{"def": "pirate_palm", "rot": 2, "x": 40, "y": 12},
+			{"def": "rowing_boat", "x": 8, "y": 27, "rot": 2},
+			{"def": "pirate_wall_harbor", "x": 45, "y": 27, "side": 2},
+			{"def": "pirate_wall_window", "x": 46, "y": 27, "side": 2},
+			{"def": "pirate_wall_harbor", "x": 47, "y": 27, "side": 2},
+			{"def": "pirate_wall_harbor", "x": 48, "y": 28, "side": 3},
+			{"def": "pirate_wall_window", "x": 48, "y": 29, "side": 3},
+			{"def": "pirate_wall_harbor", "x": 48, "y": 30, "side": 3},
+			{"def": "pirate_wall_harbor", "x": 45, "y": 31, "side": 0},
+			{"def": "pirate_wall_window", "x": 46, "y": 31, "side": 0},
+			{"def": "pirate_wall_harbor", "x": 47, "y": 31, "side": 0},
+			{"def": "pirate_wall_window", "x": 44, "y": 28, "side": 1},
+			{"def": "pirate_wall_door", "x": 44, "y": 29, "side": 1},
+			{"def": "pirate_wall_window", "x": 44, "y": 30, "side": 1},
+			{"def": "pirate_chest", "x": 46, "y": 31, "rot": 0},
+			{"def": "pirate_anchor", "x": 47, "y": 27, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 45, "y": 28, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 46, "y": 28, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 47, "y": 28, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 45, "y": 29, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 46, "y": 29, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 47, "y": 29, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 45, "y": 30, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 46, "y": 30, "rot": 0},
+			{"def": "pirate_roof_sail", "x": 47, "y": 30, "rot": 0}
+		],
+		"staff": [
+			{"kind": "handyman"},
+			{"kind": "handyman"},
+			{"kind": "mechanic"}
+		],
+		"litter": {
+			"count": 200,
+			"seed": 1010
+		}
+	}
+}

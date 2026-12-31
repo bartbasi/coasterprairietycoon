@@ -1,0 +1,49 @@
+{
+	"id": "snap_jaws",
+	"name": "Snap Jaws",
+	"blurb": "A dragon's jaws creep up a tall neck, wait, then snap shut.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 30,
+	"build_cost": 1150000,
+	"run_cost": 8500,
+	"excitement": 520,
+	"intensity": 600,
+	"nausea": 240,
+	"small_riders": false,
+	"seats": 8,
+	"cycle_s": 50,
+	"mode": "timed",
+	"duration_min": 20,
+	"duration_max": 120,
+	"duration_default": 20,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "snap_jaws",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Scales",
+		"Jaw",
+		"Wings",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

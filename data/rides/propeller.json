@@ -1,0 +1,49 @@
+{
+	"id": "propeller",
+	"name": "Propeller",
+	"blurb": "A forty meter arm turns high on its frame, a rolling car at each end.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		4
+	],
+	"clearance": 46,
+	"build_cost": 2600000,
+	"run_cost": 19500,
+	"excitement": 680,
+	"intensity": 662,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 16,
+	"cycle_s": 80,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 40,
+	"reliability": 86,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "propeller",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Blades",
+		"Cars",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

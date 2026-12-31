@@ -1,0 +1,19 @@
+{
+	"id": "candy_wall_frosting",
+	"name": "Frosting Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 2400,
+	"value": 2,
+	"clearance": 3,
+	"model": "candy_wall_frosting",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

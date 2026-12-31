@@ -1,0 +1,82 @@
+{
+	"back": [],
+	"box": [
+		0,
+		-13,
+		3,
+		8
+	],
+	"built_in": true,
+	"cars": 2,
+	"cost": 232800,
+	"excitement": 272,
+	"format": 1,
+	"front": [
+		"slope_0_1:lift",
+		"slope_1_1:lift",
+		"slope_1_0:lift",
+		"curve_small_r",
+		"curve_small_r",
+		"slope_0_m1",
+		"slope_m1_m1",
+		"slope_m1_0",
+		"slope_0_1",
+		"slope_1_0",
+		"slope_0_m1",
+		"slope_m1_0",
+		"straight",
+		"straight:brake:50",
+		"curve_small_r",
+		"curve_small_r",
+		"straight",
+		"straight",
+		"straight",
+		"straight",
+		"straight",
+		"straight"
+	],
+	"gates": [
+		{
+			"dir": 3,
+			"station": 0,
+			"which": "entrance",
+			"x": -1,
+			"y": -1
+		},
+		{
+			"dir": 3,
+			"station": 0,
+			"which": "exit",
+			"x": -1,
+			"y": -4
+		}
+	],
+	"high": 7,
+	"id": "junior_coaster_penny_hill",
+	"intensity": 248,
+	"laps": 1,
+	"lift": 40,
+	"load_rule": 2,
+	"low": 0,
+	"max_wait_s": 40,
+	"min_wait_s": 10,
+	"name": "Penny Hill",
+	"nausea": 152,
+	"ride": "junior_coaster",
+	"station_length": 6,
+	"stats": {
+		"airtime": 0,
+		"average_speed": 465,
+		"biggest_drop": 700,
+		"drops": 2,
+		"g_lateral": 91,
+		"g_vertical_max": 176,
+		"g_vertical_min": 47,
+		"inversions": 0,
+		"lap_time": 4053,
+		"length": 18824,
+		"max_height": 700,
+		"top_speed": 1209
+	},
+	"trains": 1
+}

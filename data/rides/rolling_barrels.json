@@ -1,0 +1,49 @@
+{
+	"id": "rolling_barrels",
+	"name": "Rolling Barrels",
+	"blurb": "Leaning barrels spin on a tilting table beside a giant barrel.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 6,
+	"build_cost": 450000,
+	"run_cost": 3500,
+	"excitement": 314,
+	"intensity": 297,
+	"nausea": 208,
+	"small_riders": false,
+	"seats": 16,
+	"cycle_s": 100,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 110,
+	"duration_default": 70,
+	"reliability": 92,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "rolling_barrels",
+	"model_params": {
+		"gate_look": "pirate"
+	},
+	"paint_slots": [
+		"Barrels",
+		"Tavern",
+		"Timber",
+		"Trim"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

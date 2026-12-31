@@ -1,0 +1,20 @@
+{
+	"id": "spooky_edge_gutter",
+	"name": "Pumpkin Gutter Trim",
+	"kind": "scenery",
+	"role": "",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 1200,
+	"value": 1,
+	"clearance": 1,
+	"model": "spooky_edge_gutter",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"cap": true,
+	"paint_slots": [
+		"Trim"
+	]
+}

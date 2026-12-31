@@ -1,0 +1,19 @@
+{
+	"id": "spooky_wall_door",
+	"name": "Crooked Doorway Wall",
+	"kind": "scenery",
+	"role": "gate",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 2400,
+	"value": 2,
+	"clearance": 3,
+	"model": "spooky_wall_door",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

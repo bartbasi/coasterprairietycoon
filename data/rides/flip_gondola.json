@@ -1,0 +1,49 @@
+{
+	"id": "flip_gondola",
+	"name": "Flip Gondola",
+	"blurb": "A row of seats held between two arms that flips riders head over heels.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 20,
+	"build_cost": 1500000,
+	"run_cost": 12000,
+	"excitement": 540,
+	"intensity": 700,
+	"nausea": 680,
+	"small_riders": false,
+	"seats": 30,
+	"cycle_s": 140,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 90,
+	"reliability": 86,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "flip_gondola",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Gondola",
+		"Arms",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

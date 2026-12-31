@@ -1,0 +1,49 @@
+{
+	"id": "meteor_strike",
+	"name": "Meteor Strike",
+	"blurb": "Six fiery meteors swing riders high over a glowing crater.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		8,
+		8
+	],
+	"clearance": 36,
+	"build_cost": 3900000,
+	"run_cost": 29500,
+	"excitement": 813,
+	"intensity": 714,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 36,
+	"cycle_s": 112,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 72,
+	"reliability": 83,
+	"wear": 5,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "meteor_strike",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Rock",
+		"Steel",
+		"Seats",
+		"Glow"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"id": "pirate_wall_harbor",
+	"name": "Harbor Stone Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 4,
+	"build_cost": 2200,
+	"value": 2,
+	"clearance": 3,
+	"model": "pirate_wall_harbor",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

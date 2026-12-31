@@ -1,0 +1,16 @@
+{
+	"id": "hay_cart",
+	"name": "Hay Cart",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 6000,
+	"value": 3,
+	"clearance": 3,
+	"model": "hay_cart",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

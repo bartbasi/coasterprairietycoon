@@ -1,0 +1,19 @@
+{
+	"id": "fence_plain",
+	"name": "Plain Fence",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 800,
+	"value": 0,
+	"clearance": 1,
+	"model": "fence_plain",
+	"model_params": {
+		"piece": "fence",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wood"
+	]
+}

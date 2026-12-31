@@ -1,0 +1,48 @@
+{
+	"id": "windmill_wheel",
+	"name": "Windmill Wheel",
+	"blurb": "The sails of an old windmill lift riders high in upright gondolas.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		3
+	],
+	"clearance": 20,
+	"build_cost": 550000,
+	"run_cost": 4000,
+	"excitement": 395,
+	"intensity": 260,
+	"nausea": 143,
+	"small_riders": true,
+	"seats": 20,
+	"cycle_s": 150,
+	"mode": "timed",
+	"duration_min": 90,
+	"duration_max": 240,
+	"duration_default": 120,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "windmill_wheel",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Sails",
+		"Mill",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

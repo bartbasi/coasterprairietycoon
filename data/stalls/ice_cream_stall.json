@@ -1,0 +1,34 @@
+{
+	"id": "ice_cream_stall",
+	"name": "Ice Cream",
+	"blurb": "Ice cream cones. A cool snack that sells best on hot days.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 100000,
+	"run_cost": 2500,
+	"item_name": "Ice cream cone",
+	"stock_cost": 100,
+	"base_price": 400,
+	"hunger": -150,
+	"thirst": -150,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"weather": "cold",
+	"model": "ice_cream_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"sweet"
+	]
+}

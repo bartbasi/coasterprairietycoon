@@ -1,0 +1,20 @@
+{
+	"id": "pirate_edge_rail",
+	"name": "Ship Rail Trim",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 4,
+	"build_cost": 1400,
+	"value": 1,
+	"clearance": 1,
+	"model": "pirate_edge_rail",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"cap": true,
+	"paint_slots": [
+		"Trim"
+	]
+}

@@ -1,0 +1,82 @@
+{
+	"format": 1,
+	"name": "Millrace Hook",
+	"ride": "wooden_coaster",
+	"station_length": 6,
+	"front": [
+		"slope_0_1:lift",
+		"slope_1_1:lift",
+		"slope_1_1:lift",
+		"slope_1_1:lift",
+		"slope_1_1:lift",
+		"slope_1_0:lift",
+		"curve_small_r",
+		"curve_small_r",
+		"slope_0_m1",
+		"slope_m1_m1",
+		"slope_m1_m1",
+		"slope_m1_m1",
+		"slope_m1_m1",
+		"slope_m1_0",
+		"lean_curve_medium_l_b2",
+		"lean_curve_medium_r_b2",
+		"lean_curve_medium_r_b2",
+		"straight:brake:70",
+		"straight:brake:70",
+		"straight:brake:70",
+		"straight",
+		"curve_small_r"
+	],
+	"back": [],
+	"trains": 1,
+	"cars": 3,
+	"gates": [
+		{
+			"which": "entrance",
+			"station": 0,
+			"x": -1,
+			"y": -1,
+			"dir": 3
+		},
+		{
+			"which": "exit",
+			"station": 0,
+			"x": -1,
+			"y": -4,
+			"dir": 3
+		}
+	],
+	"stats": {
+		"top_speed": 1609,
+		"average_speed": 522,
+		"g_vertical_max": 337,
+		"g_vertical_min": 67,
+		"g_lateral": 103,
+		"airtime": 0,
+		"biggest_drop": 1300,
+		"length": 19696,
+		"lap_time": 3777,
+		"max_height": 1300,
+		"drops": 1,
+		"inversions": 0
+	},
+	"excitement": 366,
+	"intensity": 515,
+	"nausea": 308,
+	"box": [
+		0,
+		-16,
+		8,
+		2
+	],
+	"low": 0,
+	"high": 13,
+	"cost": 537700,
+	"lift": 40,
+	"laps": 1,
+	"load_rule": 2,
+	"min_wait_s": 10,
+	"max_wait_s": 40,
+	"built_in": true,
+	"id": "wooden_coaster_millrace_hook"
+}

@@ -1,0 +1,47 @@
+{
+	"id": "flying_carpet",
+	"name": "Palace Rug",
+	"blurb": "A fringed carpet sweeps round in front of a palace of onion domes.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		3
+	],
+	"clearance": 14,
+	"build_cost": 600000,
+	"run_cost": 4500,
+	"excitement": 346,
+	"intensity": 321,
+	"nausea": 177,
+	"seats": 20,
+	"cycle_s": 110,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 93,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "flying_carpet",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Carpet",
+		"Domes",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

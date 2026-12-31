@@ -1,0 +1,49 @@
+{
+	"id": "cyclone_disc",
+	"name": "Cyclone Disc",
+	"blurb": "A spinning disc of riders races up and down a stormy half pipe.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		7,
+		3
+	],
+	"clearance": 22,
+	"build_cost": 1950000,
+	"run_cost": 14500,
+	"excitement": 587,
+	"intensity": 626,
+	"nausea": 438,
+	"small_riders": false,
+	"seats": 28,
+	"cycle_s": 103,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 63,
+	"reliability": 87,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "cyclone_disc",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Pipe",
+		"Disc",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

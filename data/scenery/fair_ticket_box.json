@@ -1,0 +1,16 @@
+{
+	"id": "fair_ticket_box",
+	"name": "Ticket Box",
+	"kind": "scenery",
+	"role": "",
+	"theme": "fairground",
+	"phase": 3,
+	"build_cost": 6000,
+	"value": 4,
+	"clearance": 3,
+	"model": "fair_ticket_box",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

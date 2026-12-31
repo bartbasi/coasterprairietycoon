@@ -1,0 +1,20 @@
+{
+	"id": "roof_flat",
+	"name": "Flat Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 2500,
+	"value": 1,
+	"clearance": 4,
+	"over_path": true,
+	"model": "roof_flat",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"id": "rose_bed",
+	"name": "Rose Bed",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 4500,
+	"value": 5,
+	"clearance": 1,
+	"model": "rose_bed",
+	"model_params": {
+		"piece": "garden",
+		"size": "F"
+	}
+}

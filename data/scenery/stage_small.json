@@ -1,0 +1,16 @@
+{
+	"id": "stage_small",
+	"name": "Small Stage",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 25000,
+	"value": 6,
+	"clearance": 4,
+	"model": "stage_small",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

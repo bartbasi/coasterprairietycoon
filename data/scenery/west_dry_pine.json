@@ -1,0 +1,16 @@
+{
+	"id": "west_dry_pine",
+	"name": "Dry Pine",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 3500,
+	"value": 4,
+	"clearance": 8,
+	"model": "west_dry_pine",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

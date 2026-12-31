@@ -1,0 +1,16 @@
+{
+	"id": "jungle_banyan",
+	"name": "Banyan Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "jungle",
+	"phase": 4,
+	"build_cost": 12000,
+	"value": 8,
+	"clearance": 8,
+	"model": "jungle_banyan",
+	"model_params": {
+		"piece": "tree",
+		"size": "2x2"
+	}
+}

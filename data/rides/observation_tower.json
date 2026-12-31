@@ -1,0 +1,47 @@
+{
+	"id": "observation_tower",
+	"name": "Observation Tower",
+	"blurb": "A ring cabin climbs a tall tower and turns slowly, the park far below.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 40,
+	"build_cost": 900000,
+	"run_cost": 6000,
+	"excitement": 260,
+	"intensity": 80,
+	"nausea": 40,
+	"seats": 30,
+	"cycle_s": 150,
+	"mode": "timed",
+	"duration_min": 90,
+	"duration_max": 180,
+	"duration_default": 120,
+	"reliability": 94,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "observation_tower",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Tower",
+		"Cabin",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"id": "picnic_table",
+	"name": "Picnic Table",
+	"kind": "path_item",
+	"role": "table",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 12000,
+	"value": 1,
+	"clearance": 1,
+	"model": "picnic_table",
+	"model_params": {
+		"piece": "table",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wood",
+		"Cloth"
+	]
+}

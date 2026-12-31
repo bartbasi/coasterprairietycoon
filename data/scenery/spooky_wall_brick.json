@@ -1,0 +1,19 @@
+{
+	"id": "spooky_wall_brick",
+	"name": "Old Brick Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 2200,
+	"value": 2,
+	"clearance": 3,
+	"model": "spooky_wall_brick",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

@@ -1,0 +1,49 @@
+{
+	"id": "motion_simulator",
+	"name": "Motion Simulator",
+	"blurb": "A closed cabin that bucks and tilts in time with the film. Dry in rain.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		2,
+		2
+	],
+	"clearance": 6,
+	"build_cost": 550000,
+	"run_cost": 7000,
+	"excitement": 340,
+	"intensity": 380,
+	"nausea": 300,
+	"small_riders": false,
+	"seats": 8,
+	"cycle_s": 90,
+	"mode": "timed",
+	"duration_min": 60,
+	"duration_max": 60,
+	"duration_default": 60,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "motion_simulator",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Pod",
+		"Stripes",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

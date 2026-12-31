@@ -1,0 +1,49 @@
+{
+	"id": "clockwork_whirl",
+	"name": "Clockwork Whirl",
+	"blurb": "Brass gears mesh and turn riders round a tower with a cuckoo clock.",
+	"small_riders": false,
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 15,
+	"build_cost": 900000,
+	"run_cost": 7000,
+	"excitement": 411,
+	"intensity": 367,
+	"nausea": 202,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "clockwork_whirl",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Gears",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

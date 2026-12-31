@@ -1,0 +1,16 @@
+{
+	"id": "spooky_lantern",
+	"name": "Lantern Post",
+	"kind": "scenery",
+	"role": "",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 4000,
+	"value": 3,
+	"clearance": 3,
+	"model": "spooky_lantern",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

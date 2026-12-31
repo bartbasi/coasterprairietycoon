@@ -1,0 +1,16 @@
+{
+	"id": "candy_cupcake_house",
+	"name": "Cupcake House",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 30000,
+	"value": 9,
+	"clearance": 3,
+	"model": "candy_cupcake_house",
+	"model_params": {
+		"piece": "prop",
+		"size": "2x2"
+	}
+}

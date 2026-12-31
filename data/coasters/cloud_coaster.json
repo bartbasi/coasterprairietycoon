@@ -1,0 +1,132 @@
+{
+	"id": "cloud_coaster",
+	"name": "Cloudbreaker Coaster",
+	"blurb": "The tallest and fastest of all: one launch and one enormous hill.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 18000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 80,
+	"wear": 5,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B5",
+		"B7"
+	],
+	"model": "cloud_coaster",
+	"model_params": {
+		"track_look": "cloud_spine",
+		"train_look": "cloud_car",
+		"colors": [
+			"white",
+			"mint",
+			"sky"
+		]
+	},
+	"research_tier": 4,
+	"paint_slots": [
+		"Rails",
+		"Brackets",
+		"Spine and masts",
+		"Cars"
+	],
+	"track": {
+		"track_price": 8000,
+		"support_price": 150,
+		"max_height": 130,
+		"max_speed": 57,
+		"lift_min": 3,
+		"lift_max": 6,
+		"launch_min": 20,
+		"launch_max": 56,
+		"launch_default": 50,
+		"run_cost_per_car": 1800,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"long_slope",
+			"xlong_slope",
+			"vertical_slope",
+			"xxlong_slope",
+			"xlong_vertical",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"launch",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"vertical_slope",
+			"helix",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"launch",
+			"vertical_slope"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 3,
+		"cars_max": 6,
+		"cars_default": 5,
+		"car_price": 100000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 2,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 2.5,
+		"a_i": 1,
+		"b_i": 1.2,
+		"a_n": 1,
+		"b_n": 0.2,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		},
+		"launch_push": 20
+	},
+	"train_styles": [
+		"cloud_car",
+		"sleek",
+		"hyper"
+	]
+}

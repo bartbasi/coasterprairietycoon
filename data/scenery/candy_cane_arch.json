@@ -1,0 +1,16 @@
+{
+	"id": "candy_cane_arch",
+	"name": "Candy Cane Arch",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 7000,
+	"value": 5,
+	"clearance": 3,
+	"model": "candy_cane_arch",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

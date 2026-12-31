@@ -1,0 +1,49 @@
+{
+	"id": "tugboat_rock",
+	"name": "Tugboat Rock",
+	"blurb": "A round nosed tugboat rocks and turns over a painted wave.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		2
+	],
+	"clearance": 10,
+	"build_cost": 400000,
+	"run_cost": 3000,
+	"excitement": 306,
+	"intensity": 292,
+	"nausea": 204,
+	"small_riders": true,
+	"seats": 16,
+	"cycle_s": 100,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 110,
+	"duration_default": 70,
+	"reliability": 93,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "tugboat_rock",
+	"model_params": {
+		"gate_look": "water"
+	},
+	"paint_slots": [
+		"Hull",
+		"Waves",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

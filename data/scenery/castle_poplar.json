@@ -1,0 +1,16 @@
+{
+	"id": "castle_poplar",
+	"name": "Tall Poplar",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 3500,
+	"value": 4,
+	"clearance": 8,
+	"model": "castle_poplar",
+	"model_params": {
+		"piece": "tree",
+		"size": "Q"
+	}
+}

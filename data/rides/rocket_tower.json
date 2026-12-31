@@ -1,0 +1,49 @@
+{
+	"id": "rocket_tower",
+	"name": "Rocket Tower",
+	"blurb": "Fires riders straight up the tower, then drops and bounces them.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 62,
+	"build_cost": 1400000,
+	"run_cost": 12000,
+	"excitement": 520,
+	"intensity": 760,
+	"nausea": 320,
+	"small_riders": false,
+	"seats": 12,
+	"cycle_s": 75,
+	"mode": "timed",
+	"duration_min": 20,
+	"duration_max": 40,
+	"duration_default": 30,
+	"reliability": 86,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "rocket_tower",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Rocket",
+		"Seats",
+		"Trim",
+		"Tower"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

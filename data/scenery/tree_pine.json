@@ -1,0 +1,16 @@
+{
+	"id": "tree_pine",
+	"name": "Pine",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 3500,
+	"value": 3,
+	"clearance": 9,
+	"model": "tree_pine",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

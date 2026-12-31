@@ -1,0 +1,185 @@
+{
+	"id": "s14_sunken_garden_works",
+	"name": "Sunken Garden Works",
+	"blurb": "An old drained reservoir, now a sunken garden with a lake, ringed by hedges and twisted old trees. Theme it, fill it with good rides and hire handymen to keep the beds in bloom, because a VIP comes to judge. Build it up until the park is worth a fortune.",
+	"difficulty": 4,
+	"map_size": [80, 80],
+	"map": {
+		"base": 14,
+		"hills": [
+			{"x": 32, "y": 32, "r": 16, "h": -48},
+			{"x": 48, "y": 32, "r": 16, "h": -48},
+			{"x": 32, "y": 48, "r": 16, "h": -48},
+			{"x": 48, "y": 48, "r": 16, "h": -48},
+			{"x": 40, "y": 40, "r": 16, "h": -48}
+		],
+		"water": [
+			{"level": 3, "area": [31, 47, 49, 47]},
+			{"level": 3, "area": [26, 48, 52, 48]},
+			{"level": 3, "area": [21, 49, 55, 49]},
+			{"level": 3, "area": [21, 50, 55, 50]},
+			{"level": 3, "area": [21, 51, 55, 51]},
+			{"level": 3, "area": [19, 52, 61, 52]},
+			{"level": 3, "area": [18, 53, 64, 53]},
+			{"level": 3, "area": [22, 54, 62, 54]},
+			{"level": 3, "area": [22, 55, 44, 55]},
+			{"level": 3, "area": [49, 55, 62, 55]},
+			{"level": 3, "area": [18, 56, 44, 56]},
+			{"level": 3, "area": [49, 56, 66, 56]},
+			{"level": 3, "area": [18, 57, 44, 57]},
+			{"level": 3, "area": [49, 57, 64, 57]},
+			{"level": 3, "area": [19, 58, 59, 58]},
+			{"level": 3, "area": [17, 59, 59, 59]},
+			{"level": 3, "area": [16, 60, 60, 60]},
+			{"level": 3, "area": [19, 61, 57, 61]},
+			{"level": 3, "area": [23, 62, 55, 62]},
+			{"level": 3, "area": [24, 63, 56, 63]},
+			{"level": 3, "area": [27, 64, 55, 64]},
+			{"level": 3, "area": [33, 65, 51, 65]}
+		],
+		"owned": [4, 4, 75, 47],
+		"gate": {
+			"x": 40,
+			"y": 4,
+			"dir": 0
+		},
+		"road_from": [40, 0],
+		"trees": [
+			{"def": "spooky_willow", "count": 30, "seed": 1401, "inside_owned": false},
+			{"def": "tree_oak", "count": 40, "seed": 1403, "inside_owned": false}
+		],
+		"start_path": [
+			[40, 5], [40, 6], [40, 7], [40, 8], [40, 9], [40, 10], [30, 10], [31, 10], [32, 10], [33, 10], [34, 10], [35, 10],
+			[36, 10], [37, 10], [38, 10], [39, 10], [41, 10], [42, 10], [43, 10], [44, 10], [45, 10], [46, 10], [47, 10], [48, 10],
+			[49, 10], [50, 10]
+		],
+		"for_sale": [
+			{"rect": [4, 48, 75, 75], "price": 4000}
+		],
+		"paint": [
+			{"paint": "dirt", "ellipse": [40, 39, 20, 17], "wander": 2}
+		],
+		"seed": 1414,
+		"scatter": [
+			{"def": "bush_round", "area": [42, 0, 42, 3], "density": 100, "path_gap": 1},
+			{"def": "bush_round", "area": [38, 0, 38, 3], "density": 100, "path_gap": 1},
+			{
+				"mix": [
+					["spooky_willow", 2], ["tree_oak", 2], ["bush_round", 1]
+				],
+				"ellipse": [51, 0, 8, 2],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["spooky_willow", 2], ["tree_oak", 2], ["bush_round", 1]
+				],
+				"ellipse": [29, 0, 8, 2],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			}
+		]
+	},
+	"start_month": 2,
+	"climate": "temperate",
+	"cash": 5200000,
+	"loan": 3000000,
+	"max_loan": 3000000,
+	"loan_rate": 700,
+	"guest_cash_min": 10000,
+	"guest_cash_max": 20000,
+	"admission": "both",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": true,
+	"night": true,
+	"gardens": true,
+	"groups": true,
+	"vip": {
+		"months": [8]
+	},
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "inverted_coaster", "suspended_coaster", "spinning_coaster", "story_ride", "haunted_house", "fun_house", "carousel", "big_wheel", "burger_stall", "pizza_stall", "noodle_stall", "soft_drink_stall", "coffee_stall", "info_kiosk", "first_aid", "cash_machine", "fountain_large", "fountain_jets", "theme_spooky", "theme_jungle", "busy_bees", "caterpillar_dash", "clockwork_whirl", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["flying_coaster", "flower_power", "hybrid_coaster", "beetle_bowl", "great_pendulum", "gyro_rings", "observation_tower", "gravity_garden", "river_rapids", "wishing_well", "circus_tent", "pipeline_coaster", "donut_stall", "clockwork_titan", "candy_apple_stall", "blade_coaster", "tshirt_shop", "tesla_coils", "plush_shop", "corkscrew", "inline_roll", "half_loop", "block_brakes", "helix", "theme_castle", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "windmill_farm", "lighthouse", "clock_tower", "balloon_tethered", "fountain_dancing", "on_ride_photo", "photo_booth"],
+	"objective": {
+		"kind": "park_value",
+		"target": 6000000,
+		"deadline_months": 46,
+		"text": "Raise the park value to $60,000 by the end of December, Year 4."
+	},
+	"milestones": [
+		{"kind": "park_value", "target": 4500000, "text": "Raise the park value to $45,000."},
+		{"kind": "land_bought", "target": 20, "text": "Buy 20 tiles by the lake."},
+		{"kind": "park_value", "target": 5500000, "text": "Raise the park value to $55,000."},
+		{"kind": "open_ride_category", "category": "coaster", "target": 1, "text": "Open a coaster."},
+		{"kind": "vip_praise", "target": 1, "text": "Get praise from a visiting VIP."}
+	],
+	"existing": {
+		"scenery": [
+			{"def": "hedge", "rot": 0, "x": 37, "y": 6},
+			{"def": "hedge", "rot": 2, "x": 37, "y": 8},
+			{"def": "hedge", "rot": 0, "x": 38, "y": 6},
+			{"def": "hedge", "rot": 2, "x": 38, "y": 8},
+			{"def": "hedge", "rot": 0, "x": 39, "y": 6},
+			{"def": "hedge", "rot": 2, "x": 39, "y": 8},
+			{"def": "hedge", "rot": 1, "x": 37, "y": 6},
+			{"def": "hedge", "rot": 3, "x": 39, "y": 6},
+			{"def": "hedge", "rot": 1, "x": 37, "y": 7},
+			{"def": "hedge", "rot": 1, "x": 37, "y": 8},
+			{"def": "hedge", "rot": 3, "x": 39, "y": 8},
+			{"def": "hedge", "rot": 0, "x": 41, "y": 6},
+			{"def": "hedge", "rot": 2, "x": 41, "y": 8},
+			{"def": "hedge", "rot": 0, "x": 42, "y": 6},
+			{"def": "hedge", "rot": 2, "x": 42, "y": 8},
+			{"def": "hedge", "rot": 0, "x": 43, "y": 6},
+			{"def": "hedge", "rot": 2, "x": 43, "y": 8},
+			{"def": "hedge", "rot": 1, "x": 41, "y": 6},
+			{"def": "hedge", "rot": 3, "x": 43, "y": 6},
+			{"def": "hedge", "rot": 3, "x": 43, "y": 7},
+			{"def": "hedge", "rot": 1, "x": 41, "y": 8},
+			{"def": "hedge", "rot": 3, "x": 43, "y": 8},
+			{"def": "hedge", "rot": 2, "x": 30, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 31, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 32, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 33, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 34, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 35, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 45, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 46, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 47, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 48, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 49, "y": 9},
+			{"def": "hedge", "rot": 2, "x": 50, "y": 9},
+			{"def": "fountain_small", "x": 38, "y": 7, "rot": 0},
+			{"def": "castle_poplar", "x": 37, "y": 6, "rot": 0},
+			{"def": "rose_bed", "x": 39, "y": 6, "rot": 0},
+			{"def": "castle_poplar", "x": 37, "y": 8, "rot": 0},
+			{"def": "rose_bed", "x": 39, "y": 8, "rot": 0},
+			{"def": "castle_well", "x": 42, "y": 7, "rot": 0},
+			{"def": "flower_bed", "x": 41, "y": 6, "rot": 0},
+			{"def": "castle_poplar", "x": 43, "y": 6, "rot": 0},
+			{"def": "flower_bed", "x": 41, "y": 8, "rot": 0},
+			{"def": "castle_poplar", "x": 43, "y": 8, "rot": 0},
+			{"def": "castle_banner", "x": 39, "y": 5, "rot": 0},
+			{"def": "castle_banner", "x": 41, "y": 5, "rot": 0},
+			{"def": "hedge_rabbit", "x": 39, "y": 9, "rot": 0},
+			{"def": "hedge_elephant", "x": 41, "y": 9, "rot": 0},
+			{"def": "spooky_twisted_tree", "rot": 0, "x": 50, "y": 39},
+			{"def": "spooky_twisted_tree", "rot": 2, "x": 64, "y": 21},
+			{"def": "spooky_twisted_tree", "rot": 3, "x": 12, "y": 23},
+			{"def": "spooky_twisted_tree", "rot": 3, "x": 55, "y": 17},
+			{"def": "spooky_twisted_tree", "rot": 1, "x": 74, "y": 35},
+			{"def": "spooky_twisted_tree", "rot": 0, "x": 70, "y": 36},
+			{"def": "spooky_twisted_tree", "rot": 2, "x": 73, "y": 39},
+			{"def": "spooky_twisted_tree", "rot": 1, "x": 22, "y": 15},
+			{"def": "spooky_twisted_tree", "rot": 2, "x": 7, "y": 21},
+			{"def": "spooky_twisted_tree", "rot": 0, "x": 67, "y": 22}
+		]
+	}
+}

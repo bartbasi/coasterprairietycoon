@@ -1,0 +1,16 @@
+{
+	"id": "hedge_rabbit",
+	"name": "Hedge Rabbit",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 9000,
+	"value": 4,
+	"clearance": 3,
+	"model": "hedge_rabbit",
+	"model_params": {
+		"piece": "plant",
+		"size": "Q"
+	}
+}

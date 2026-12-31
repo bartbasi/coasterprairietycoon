@@ -1,0 +1,167 @@
+{
+	"id": "s07_copperbluff_quarry",
+	"name": "Copperbluff Quarry",
+	"blurb": "An old quarry pit cut deep into high ground. Dive into it, tunnel through the rock and watch the intensity. Build three exciting coasters of different kinds.",
+	"difficulty": 3,
+	"map_size": [64, 64],
+	"map": {
+		"base": 30,
+		"hills": [
+			{"x": 32, "y": 36, "r": 20, "h": -64},
+			{"x": 0, "y": 64, "r": 12, "h": 16},
+			{"x": 64, "y": 64, "r": 10, "h": 14}
+		],
+		"owned": [4, 4, 59, 59],
+		"gate": {
+			"x": 32,
+			"y": 4,
+			"dir": 0
+		},
+		"road_from": [32, 0],
+		"trees": [
+			{"def": "rock_large", "count": 6, "seed": 701, "inside_owned": true},
+			{"def": "west_ore_cart", "count": 6, "seed": 702, "inside_owned": true},
+			{"def": "tree_pine", "count": 80, "seed": 703, "inside_owned": false},
+			{"def": "west_dry_pine", "count": 30, "seed": 704, "inside_owned": false},
+			{"def": "rock_small", "count": 6, "seed": 705, "inside_owned": true}
+		],
+		"start_path": [
+			[32, 5], [32, 6], [32, 7], [32, 8]
+		],
+		"paint": [
+			{"paint": "rock", "area": [27, 20, 37, 20]},
+			{"paint": "rock", "area": [24, 21, 40, 21]},
+			{"paint": "rock", "area": [23, 22, 41, 22]},
+			{"paint": "rock", "area": [22, 23, 42, 23]},
+			{"paint": "rock", "area": [20, 24, 44, 24]},
+			{"paint": "rock", "area": [20, 25, 44, 25]},
+			{"paint": "rock", "area": [19, 26, 45, 26]},
+			{"paint": "rock", "area": [18, 27, 46, 27]},
+			{"paint": "rock", "area": [17, 28, 47, 28]},
+			{"paint": "rock", "area": [17, 29, 47, 29]},
+			{"paint": "rock", "area": [17, 30, 47, 30]},
+			{"paint": "rock", "area": [16, 31, 48, 31]},
+			{"paint": "rock", "area": [16, 32, 48, 32]},
+			{"paint": "rock", "area": [16, 33, 48, 33]},
+			{"paint": "rock", "area": [16, 34, 48, 34]},
+			{"paint": "rock", "area": [16, 35, 48, 35]},
+			{"paint": "rock", "area": [15, 36, 49, 36]},
+			{"paint": "rock", "area": [16, 37, 48, 37]},
+			{"paint": "rock", "area": [16, 38, 48, 38]},
+			{"paint": "rock", "area": [16, 39, 48, 39]},
+			{"paint": "rock", "area": [16, 40, 48, 40]},
+			{"paint": "rock", "area": [16, 41, 48, 41]},
+			{"paint": "rock", "area": [17, 42, 47, 42]},
+			{"paint": "rock", "area": [17, 43, 47, 43]},
+			{"paint": "rock", "area": [17, 44, 47, 44]},
+			{"paint": "rock", "area": [18, 45, 46, 45]},
+			{"paint": "rock", "area": [19, 46, 45, 46]},
+			{"paint": "rock", "area": [20, 47, 44, 47]},
+			{"paint": "rock", "area": [20, 48, 44, 48]},
+			{"paint": "rock", "area": [22, 49, 42, 49]},
+			{"paint": "rock", "area": [23, 50, 41, 50]},
+			{"paint": "rock", "area": [24, 51, 40, 51]},
+			{"paint": "rock", "area": [27, 52, 37, 52]},
+			{"paint": "dirt", "area": [28, 28, 36, 28]},
+			{"paint": "dirt", "area": [27, 29, 37, 29]},
+			{"paint": "dirt", "area": [26, 30, 38, 30]},
+			{"paint": "dirt", "area": [25, 31, 39, 31]},
+			{"paint": "dirt", "area": [24, 32, 40, 32]},
+			{"paint": "dirt", "area": [24, 33, 40, 33]},
+			{"paint": "dirt", "area": [24, 34, 40, 34]},
+			{"paint": "dirt", "area": [24, 35, 40, 35]},
+			{"paint": "dirt", "area": [23, 36, 41, 36]},
+			{"paint": "dirt", "area": [24, 37, 40, 37]},
+			{"paint": "dirt", "area": [24, 38, 40, 38]},
+			{"paint": "dirt", "area": [24, 39, 40, 39]},
+			{"paint": "dirt", "area": [24, 40, 40, 40]},
+			{"paint": "dirt", "area": [25, 41, 39, 41]},
+			{"paint": "dirt", "area": [26, 42, 38, 42]},
+			{"paint": "dirt", "area": [27, 43, 37, 43]},
+			{"paint": "dirt", "area": [28, 44, 36, 44]}
+		],
+		"scatter": [
+			{
+				"mix": [
+					["west_dry_pine", 2], ["tree_pine", 1]
+				],
+				"area": [34, 0, 34, 3],
+				"density": 55,
+				"path_gap": 1
+			},
+			{
+				"mix": [
+					["west_dry_pine", 2], ["tree_pine", 1]
+				],
+				"area": [30, 0, 30, 3],
+				"density": 55,
+				"path_gap": 1
+			},
+			{
+				"mix": [
+					["rock_large", 1], ["rock_small", 3], ["tree_pine", 3], ["west_dry_pine", 2]
+				],
+				"ellipse": [43, 0, 8, 2],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["rock_large", 1], ["rock_small", 3], ["tree_pine", 3], ["west_dry_pine", 2]
+				],
+				"ellipse": [21, 0, 8, 2],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			}
+		]
+	},
+	"start_month": 3,
+	"climate": "highland",
+	"cash": 8000000,
+	"loan": 2000000,
+	"max_loan": 6000000,
+	"loan_rate": 700,
+	"guest_cash_min": 8000,
+	"guest_cash_max": 18000,
+	"admission": "both",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": false,
+	"night": false,
+	"groups": true,
+	"underground": true,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "mine_train", "wooden_coaster", "looping_coaster", "junior_coaster", "corkscrew_coaster", "swing_tower", "carousel", "observation_tower", "burger_stall", "chicken_stall", "coffee_stall", "hot_chocolate_stall", "soft_drink_stall", "info_kiosk", "theme_western", "first_aid", "toboggan_run", "twin_hammers", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["block_brakes", "snap_jaws", "clockwork_whirl", "helix", "vertical_loop", "blade_coaster", "corkscrew", "inverted_coaster", "sky_hook", "wild_mouse", "pipeline_coaster", "freefall_tower", "bobsled_coaster", "half_loop", "canyon_swing", "noodle_stall", "photo_booth", "on_ride_photo", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "windmill_farm", "lighthouse", "clock_tower", "balloon_tethered", "fountain_dancing"],
+	"objective": {
+		"kind": "coasters",
+		"target": 3,
+		"excitement": 500,
+		"length": 500,
+		"different": true,
+		"deadline_months": 33,
+		"text": "Open 3 coasters with excitement 5.00 or more, each 500 m long or more and each of a different type, by the end of December, Year 3."
+	},
+	"milestones": [
+		{"kind": "open_ride_category", "category": "coaster", "target": 1, "text": "Open a coaster."},
+		{"kind": "coaster_excitement", "excitement": 500, "target": 1, "text": "Open a coaster with excitement 5.00 or more."},
+		{"kind": "monthly_profit", "target": 100000, "text": "Make a profit of $1,000 in a month."},
+		{"kind": "guests", "target": 250, "text": "Reach 250 guests in the park."},
+		{"kind": "rating", "target": 600, "text": "Reach a park rating of 600."}
+	],
+	"existing": {
+		"scenery": [
+			{"def": "west_ore_cart", "x": 35, "y": 6, "rot": 1},
+			{"def": "west_ore_cart", "x": 37, "y": 6, "rot": 1},
+			{"def": "west_barrels", "x": 35, "y": 8, "rot": 0},
+			{"def": "rock_large", "x": 27, "y": 6, "rot": 0},
+			{"def": "rock_small", "x": 29, "y": 8, "rot": 0},
+			{"def": "west_water_tower", "x": 39, "y": 8, "rot": 0}
+		]
+	}
+}

@@ -1,0 +1,106 @@
+{
+	"id": "s03_pinecone_hollow",
+	"name": "Pinecone Hollow",
+	"blurb": "A deep hollow in the pine woods, just right for a coaster to dive into. New here: an entrance fee on top of ride tickets, and land to buy. Build three different coasters, exciting enough to talk about.",
+	"difficulty": 2,
+	"map_size": [64, 64],
+	"map": {
+		"base": 16,
+		"hills": [
+			{"x": 32, "y": 38, "r": 18, "h": -48},
+			{"x": 64, "y": 64, "r": 10, "h": 10},
+			{"x": 0, "y": 64, "r": 10, "h": 12}
+		],
+		"owned": [6, 6, 57, 36],
+		"gate": {
+			"x": 32,
+			"y": 6,
+			"dir": 0
+		},
+		"road_from": [32, 0],
+		"trees": [
+			{"def": "tree_pine", "count": 260, "seed": 303, "inside_owned": false},
+			{"def": "tree_pine", "count": 12, "seed": 304, "inside_owned": true},
+			{"def": "tree_birch", "count": 20, "seed": 305, "inside_owned": false}
+		],
+		"start_path": [
+			[32, 7], [32, 8], [32, 9], [32, 10], [32, 11], [32, 12], [25, 12], [26, 12], [27, 12], [28, 12], [29, 12], [30, 12],
+			[31, 12], [33, 12], [34, 12], [35, 12], [36, 12], [37, 12], [38, 12], [39, 12]
+		],
+		"for_sale": [
+			{"rect": [6, 27, 57, 57], "price": 1500}
+		],
+		"paint": [
+			{"paint": "dirt", "area": [24, 30, 40, 46]}
+		],
+		"scatter": [
+			{"def": "tree_pine", "area": [34, 0, 34, 5], "density": 80, "path_gap": 1},
+			{"def": "tree_pine", "area": [30, 0, 30, 5], "density": 80, "path_gap": 1},
+			{
+				"mix": [
+					["tree_pine", 5], ["tree_birch", 1], ["rock_small", 1]
+				],
+				"ellipse": [43, 1, 8, 3],
+				"density": 60,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["tree_pine", 5], ["tree_birch", 1], ["rock_small", 1]
+				],
+				"ellipse": [21, 1, 8, 3],
+				"density": 60,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			}
+		]
+	},
+	"start_month": 3,
+	"climate": "temperate",
+	"cash": 3300000,
+	"loan": 1500000,
+	"max_loan": 4500000,
+	"loan_rate": 700,
+	"guest_cash_min": 7000,
+	"guest_cash_max": 16000,
+	"admission": "both",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": false,
+	"night": false,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "junior_coaster", "wooden_coaster", "mine_train", "wild_mouse", "carousel", "spinning_cups", "swing_tower", "hedge_maze", "car_ride", "burger_stall", "pizza_stall", "fries_stall", "soft_drink_stall", "coffee_stall", "info_kiosk", "theme_western", "caterpillar_dash", "soapbox_derby", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["toboggan_run", "dragon_family", "dragon_chase", "snap_jaws", "beetle_bowl", "treetop_cycles", "bobsled_coaster"],
+	"research_funding": "none",
+	"objective": {
+		"kind": "coasters",
+		"target": 3,
+		"excitement": 400,
+		"different": true,
+		"deadline_months": 21,
+		"text": "Open 3 coasters with excitement 4.00 or more, each of a different type, by the end of December, Year 2."
+	},
+	"milestones": [
+		{"kind": "open_ride_category", "category": "coaster", "target": 1, "text": "Open a coaster."},
+		{"kind": "land_bought", "target": 20, "text": "Buy 20 tiles of the hollow."},
+		{"kind": "guests", "target": 150, "text": "Reach 150 guests in the park."},
+		{"kind": "rating", "target": 550, "text": "Reach a park rating of 550."},
+		{"kind": "coaster_excitement", "excitement": 400, "target": 1, "text": "Open a coaster with excitement 4.00 or more."}
+	],
+	"existing": {
+		"scenery": [
+			{"def": "rock_large", "x": 34, "y": 8, "rot": 0},
+			{"def": "rock_small", "x": 33, "y": 10, "rot": 0},
+			{"def": "tree_pine", "x": 30, "y": 8, "rot": 0},
+			{"def": "tree_pine", "x": 31, "y": 10, "rot": 0},
+			{"def": "tree_pine", "x": 30, "y": 11, "rot": 0},
+			{"def": "tree_pine", "x": 34, "y": 11, "rot": 0},
+			{"def": "tree_pine", "x": 31, "y": 7, "rot": 0},
+			{"def": "west_ore_cart", "x": 33, "y": 7, "rot": 0}
+		]
+	}
+}

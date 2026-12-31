@@ -1,0 +1,16 @@
+{
+	"id": "fair_tree_ball",
+	"name": "Clipped Ball Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "fairground",
+	"phase": 3,
+	"build_cost": 4000,
+	"value": 4,
+	"clearance": 8,
+	"model": "fair_tree_ball",
+	"model_params": {
+		"piece": "tree",
+		"size": "Q"
+	}
+}

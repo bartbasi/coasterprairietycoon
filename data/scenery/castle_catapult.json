@@ -1,0 +1,16 @@
+{
+	"id": "castle_catapult",
+	"name": "Catapult",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 25000,
+	"value": 8,
+	"clearance": 3,
+	"model": "castle_catapult",
+	"model_params": {
+		"piece": "prop",
+		"size": "2x2"
+	}
+}

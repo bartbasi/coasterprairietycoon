@@ -1,0 +1,116 @@
+{
+	"id": "bobsled_coaster",
+	"name": "Bobsled Coaster",
+	"blurb": "Cars run free down a half pipe trough.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 6000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 91,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "bobsled_coaster",
+	"model_params": {
+		"track_look": "bobsled",
+		"train_look": "bobsled",
+		"colors": [
+			"white",
+			"sky",
+			"red"
+		]
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 4000,
+		"support_price": 100,
+		"max_height": 32,
+		"max_speed": 27,
+		"lift_min": 3,
+		"lift_max": 5,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 800,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"helix",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [],
+		"banks": [
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 2,
+		"cars_max": 6,
+		"cars_default": 5,
+		"car_price": 30000,
+		"seats_per_car": 2,
+		"seat_layout": "2 in a row",
+		"trains_max": 4,
+		"trains_default": 1,
+		"a_e": 1.05,
+		"b_e": 0.4,
+		"a_i": 1,
+		"b_i": 0.2,
+		"a_n": 1,
+		"b_n": 0.3,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"paint_slots": [
+		"Trough",
+		"Rails",
+		"Supports",
+		"Sleds"
+	],
+	"train_styles": [
+		"bobsled",
+		"sleek"
+	]
+}

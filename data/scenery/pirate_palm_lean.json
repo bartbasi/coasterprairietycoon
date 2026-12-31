@@ -1,0 +1,16 @@
+{
+	"id": "pirate_palm_lean",
+	"name": "Leaning Palm",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 4,
+	"build_cost": 4500,
+	"value": 4,
+	"clearance": 8,
+	"model": "pirate_palm_lean",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

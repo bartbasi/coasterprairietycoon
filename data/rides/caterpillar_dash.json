@@ -1,0 +1,49 @@
+{
+	"id": "caterpillar_dash",
+	"name": "Caterpillar Dash",
+	"blurb": "A smiling caterpillar crawls round the hills past a bitten apple.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 8,
+	"build_cost": 550000,
+	"run_cost": 4000,
+	"excitement": 330,
+	"intensity": 309,
+	"nausea": 170,
+	"small_riders": true,
+	"seats": 20,
+	"cycle_s": 110,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 93,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "caterpillar_dash",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Caterpillar",
+		"Apple",
+		"Trim",
+		"Ground"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

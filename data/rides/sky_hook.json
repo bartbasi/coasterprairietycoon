@@ -1,0 +1,49 @@
+{
+	"id": "sky_hook",
+	"name": "Sky Hook",
+	"blurb": "Hang from a tall crane, get pulled up high, swing out over the park.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 48,
+	"build_cost": 1500000,
+	"run_cost": 11500,
+	"excitement": 613,
+	"intensity": 636,
+	"nausea": 254,
+	"small_riders": false,
+	"seats": 6,
+	"cycle_s": 50,
+	"mode": "power",
+	"duration_min": 20,
+	"duration_max": 180,
+	"duration_default": 20,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "sky_hook",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Crane",
+		"Harness",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

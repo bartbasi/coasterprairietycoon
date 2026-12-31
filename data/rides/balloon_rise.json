@@ -1,0 +1,48 @@
+{
+	"id": "balloon_rise",
+	"name": "Balloon Rise",
+	"blurb": "Patchwork balloons lift off together and drift in a slow circle.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 26,
+	"build_cost": 750000,
+	"run_cost": 5500,
+	"excitement": 371,
+	"intensity": 338,
+	"nausea": 186,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "balloon_rise",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Balloons",
+		"Baskets",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

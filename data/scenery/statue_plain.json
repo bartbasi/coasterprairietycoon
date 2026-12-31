@@ -1,0 +1,16 @@
+{
+	"id": "statue_plain",
+	"name": "Stone Statue",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 8000,
+	"value": 4,
+	"clearance": 4,
+	"model": "statue_plain",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

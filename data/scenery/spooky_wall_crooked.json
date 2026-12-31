@@ -1,0 +1,19 @@
+{
+	"id": "spooky_wall_crooked",
+	"name": "Crooked Fence Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 1800,
+	"value": 2,
+	"clearance": 3,
+	"model": "spooky_wall_crooked",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

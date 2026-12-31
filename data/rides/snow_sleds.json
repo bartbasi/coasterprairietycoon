@@ -1,0 +1,49 @@
+{
+	"id": "snow_sleds",
+	"name": "Snow Sleds",
+	"blurb": "Sleds race round a snowy mountain, through an ice tunnel, then back.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 9,
+	"build_cost": 750000,
+	"run_cost": 5500,
+	"excitement": 387,
+	"intensity": 350,
+	"nausea": 193,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 130,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "snow_sleds",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Sleds",
+		"Chalet",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

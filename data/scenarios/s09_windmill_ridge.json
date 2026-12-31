@@ -1,0 +1,131 @@
+{
+	"id": "s09_windmill_ridge",
+	"name": "Windmill Ridge",
+	"blurb": "Farmland split by a long grassy ridge with old windmills on top: build on both sides and send rides over it. New here: two trains on one coaster. Sell plenty of tickets two months in a row.",
+	"difficulty": 3,
+	"map_size": [64, 64],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": -4, "y": 32, "r": 9, "h": 9},
+			{"x": 0, "y": 32, "r": 9, "h": 9},
+			{"x": 6, "y": 31, "r": 9, "h": 9},
+			{"x": 12, "y": 30, "r": 9, "h": 9},
+			{"x": 16, "y": 28, "r": 9, "h": 9},
+			{"x": 20, "y": 26, "r": 9, "h": 9},
+			{"x": 24, "y": 25, "r": 9, "h": 9},
+			{"x": 30, "y": 25, "r": 9, "h": 9},
+			{"x": 36, "y": 26, "r": 9, "h": 9},
+			{"x": 40, "y": 28, "r": 9, "h": 9},
+			{"x": 44, "y": 30, "r": 9, "h": 9},
+			{"x": 48, "y": 32, "r": 9, "h": 9},
+			{"x": 54, "y": 32, "r": 9, "h": 9},
+			{"x": 60, "y": 30, "r": 9, "h": 9},
+			{"x": 65, "y": 28, "r": 9, "h": 9},
+			{"x": 68, "y": 26, "r": 9, "h": 9},
+			{"x": 64, "y": 0, "r": 10, "h": 10}
+		],
+		"owned": [4, 35, 59, 55],
+		"gate": {
+			"x": 4,
+			"y": 47,
+			"dir": 3
+		},
+		"road_from": [0, 47],
+		"trees": [
+			{"def": "tree_oak", "count": 40, "seed": 901, "inside_owned": false},
+			{"def": "fair_tree_cone", "count": 12, "seed": 902, "inside_owned": true},
+			{"def": "bush_round", "count": 30, "seed": 903, "inside_owned": true},
+			{"def": "tree_birch", "count": 20, "seed": 904, "inside_owned": false}
+		],
+		"start_path": [
+			[5, 47], [6, 47], [7, 47], [8, 47], [9, 47], [10, 47], [11, 47], [12, 47], [13, 47], [14, 47], [15, 47], [16, 47],
+			[16, 46], [16, 45], [16, 44], [16, 43], [16, 42], [16, 48], [16, 49], [16, 50], [16, 51], [16, 52]
+		],
+		"for_sale": [
+			{"rect": [4, 8, 59, 34], "price": 3000}
+		],
+		"scatter": [
+			{"def": "fence_picket", "area": [0, 45, 3, 45], "density": 100, "path_gap": 1, "side": 2},
+			{"def": "fence_picket", "area": [0, 49, 3, 49], "density": 100, "path_gap": 1, "side": 0},
+			{
+				"mix": [
+					["tree_birch", 2], ["tree_maple", 2], ["bush_round", 2], ["flower_bed", 1]
+				],
+				"ellipse": [0, 38, 2, 6],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["tree_birch", 2], ["tree_maple", 2], ["bush_round", 2], ["flower_bed", 1]
+				],
+				"ellipse": [0, 56, 2, 6],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			},
+			{"def": "windmill_farm", "area": [23, 24, 23, 24], "density": 100},
+			{"def": "windmill_farm", "area": [39, 27, 39, 27], "density": 100},
+			{"def": "windmill_farm", "area": [53, 31, 53, 31], "density": 100}
+		]
+	},
+	"start_month": 3,
+	"climate": "temperate",
+	"cash": 5500000,
+	"loan": 1500000,
+	"max_loan": 4500000,
+	"loan_rate": 700,
+	"guest_cash_min": 8000,
+	"guest_cash_max": 20000,
+	"admission": "rides",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": false,
+	"night": false,
+	"groups": true,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "carousel", "big_wheel", "spinning_cups", "hedge_maze", "mini_railway", "looping_coaster", "corkscrew_coaster", "wooden_coaster", "swinging_ship", "looping_ship", "swing_tower", "twisting_arm", "burger_stall", "taco_stall", "fries_stall", "soft_drink_stall", "lemonade_stall", "info_kiosk", "photo_booth", "theme_fairground", "windmill_farm", "first_aid", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["windmill_wheel", "chairlift", "balloon_rise", "monorail", "airship_swing", "rising_ring", "soapbox_derby", "hyper_coaster", "comet_swings", "flip_gondola", "cyclone_disc", "spin_drum", "whirlwind_tower", "spinning_coaster", "storm_chasers", "noodle_stall", "propeller", "pretzel_stall", "somersault_coaster", "sunglasses_shop", "hat_shop", "cash_machine", "helix", "vertical_loop", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "lighthouse", "clock_tower", "balloon_tethered", "fountain_dancing", "on_ride_photo"],
+	"objective": {
+		"kind": "ride_income",
+		"target": 260000,
+		"months": 2,
+		"deadline_months": 33,
+		"text": "Sell $2,600 of ride tickets in each of 2 months in a row by the end of December, Year 3."
+	},
+	"milestones": [
+		{"kind": "ride_income", "target": 100000, "text": "Sell $1,000 of ride tickets in a month."},
+		{"kind": "land_bought", "target": 30, "text": "Buy 30 tiles over the ridge."},
+		{"kind": "ride_income", "target": 200000, "text": "Sell $2,000 of ride tickets in a month."},
+		{"kind": "coaster_trains", "target": 2, "text": "Run a coaster with 2 trains."},
+		{"kind": "guests", "target": 250, "text": "Reach 250 guests in the park."}
+	],
+	"existing": {
+		"scenery": [
+			{"def": "tree_birch", "x": 6, "y": 46, "rot": 0},
+			{"def": "tree_blossom", "x": 8, "y": 46, "rot": 0},
+			{"def": "tree_birch", "x": 10, "y": 46, "rot": 0},
+			{"def": "tree_blossom", "x": 12, "y": 46, "rot": 0},
+			{"def": "tree_birch", "x": 14, "y": 46, "rot": 0},
+			{"def": "fence_picket", "x": 6, "y": 48, "rot": 0},
+			{"def": "fence_picket", "x": 7, "y": 48, "rot": 0},
+			{"def": "fence_picket", "x": 8, "y": 48, "rot": 0},
+			{"def": "fence_picket", "x": 9, "y": 48, "rot": 0},
+			{"def": "fence_picket", "x": 10, "y": 48, "rot": 0},
+			{"def": "fence_picket", "x": 11, "y": 48, "rot": 0},
+			{"def": "fence_picket", "x": 12, "y": 48, "rot": 0},
+			{"def": "fair_booth", "x": 8, "y": 50, "rot": 2},
+			{"def": "flower_bed", "x": 11, "y": 50, "rot": 0},
+			{"def": "flower_bed", "x": 12, "y": 50, "rot": 0},
+			{"def": "flower_bed", "x": 13, "y": 50, "rot": 0},
+			{"def": "bush_round", "x": 6, "y": 50, "rot": 0},
+			{"def": "windmill_farm", "x": 12, "y": 51, "rot": 0},
+			{"def": "hay_cart", "x": 18, "y": 49, "rot": 1}
+		]
+	}
+}

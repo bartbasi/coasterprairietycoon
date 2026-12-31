@@ -1,0 +1,107 @@
+{
+	"id": "log_flume",
+	"name": "Log Flume",
+	"blurb": "Log boats float along a water channel and slide down splashy drops.",
+	"category": "water",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 5000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 120,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B4",
+		"B8"
+	],
+	"model": "log_flume",
+	"model_params": {
+		"track_look": "log_channel",
+		"train_look": "log",
+		"colors": [
+			"orange",
+			"teal",
+			"white"
+		],
+		"gate_look": "water"
+	},
+	"research_tier": 1,
+	"track": {
+		"fx": ["jets", "fog", "sound"],
+		"track_price": 3500,
+		"support_price": 80,
+		"max_height": 16,
+		"max_speed": 19,
+		"lift_min": 2,
+		"lift_max": 3,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 600,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"chain_lift",
+			"station",
+			"splash_pool",
+			"steep_drop"
+		],
+		"families_research": [],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"small",
+			"medium"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 60000,
+		"seats_per_car": 4,
+		"seat_layout": "4 in a row",
+		"trains_max": 8,
+		"trains_default": 4,
+		"a_e": 1,
+		"b_e": 0.8,
+		"a_i": 0.9,
+		"b_i": 0,
+		"a_n": 0.8,
+		"b_n": 0,
+		"no_dull_check": true,
+		"clearances": {
+			"above": 2,
+			"below": 0.5,
+			"side": 0
+		},
+		"drive": "current",
+		"drive_min": 2.5,
+		"drive_max": 3.5,
+		"spacing": 8,
+		"climb_max": 1
+	},
+	"paint_slots": [
+		"Channel",
+		"Rails",
+		"Supports",
+		"Logs"
+	]
+}

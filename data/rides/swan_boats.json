@@ -1,0 +1,51 @@
+{
+	"id": "swan_boats",
+	"name": "Swan Pedal Boats",
+	"blurb": "Pedal boats shaped like swans, for a slow turn round the lake.",
+	"category": "water",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		2,
+		1
+	],
+	"clearance": 5,
+	"build_cost": 150000,
+	"run_cost": 2000,
+	"excitement": 180,
+	"intensity": 30,
+	"nausea": 20,
+	"seats": 2,
+	"cycle_s": 150,
+	"mode": "boat_hire",
+	"duration_min": 60,
+	"duration_max": 300,
+	"duration_default": 120,
+	"reliability": 98,
+	"wear": 1,
+	"covered": false,
+	"breakdowns": [
+		"B2"
+	],
+	"research_tier": 1,
+	"boats_min": 4,
+	"boats_max": 16,
+	"boats_default": 8,
+	"boat_price": 30000,
+	"boat_run_cost": 200,
+	"model": "swan_boats",
+	"model_params": {
+		"gate_look": "water"
+	},
+	"paint_slots": [
+		"Swans",
+		"Seats",
+		"Trim",
+		"Dock"
+	],
+	"extras": [
+		"lights",
+		"seats",
+		"splash"
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"id": "clock_tower",
+	"name": "Clock Tower",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 50000,
+	"value": 8,
+	"clearance": 15,
+	"model": "clock_tower",
+	"model_params": {
+		"anim": "clock",
+		"piece": "prop",
+		"size": "F"
+	}
+}

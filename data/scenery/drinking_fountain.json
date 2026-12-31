@@ -1,0 +1,21 @@
+{
+	"id": "drinking_fountain",
+	"name": "Drinking Fountain",
+	"kind": "path_item",
+	"role": "fountain",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 25000,
+	"run_cost": 500,
+	"value": 1,
+	"clearance": 2,
+	"model": "drinking_fountain",
+	"model_params": {
+		"piece": "drink_fountain",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Frog",
+		"Stone"
+	]
+}

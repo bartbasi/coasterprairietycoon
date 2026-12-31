@@ -1,0 +1,49 @@
+{
+	"id": "airship_swing",
+	"name": "Airship Swing",
+	"blurb": "Copper airships swing out round a mooring mast as it spins.",
+	"small_riders": false,
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 16,
+	"build_cost": 950000,
+	"run_cost": 7000,
+	"excitement": 419,
+	"intensity": 373,
+	"nausea": 261,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 91,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "airship_swing",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Ships",
+		"Seats",
+		"Trim",
+		"Mast"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,134 @@
+{
+	"id": "clover_meadow_slice",
+	"name": "Clover Meadow",
+	"blurb": "A flat green field by the road, with a stream down one side. Start with a few gentle rides and something to eat, then build your first coaster. Get the gates busy before the year is out.",
+	"difficulty": 1,
+	"map_size": [64, 48],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": 0, "y": 48, "r": 6, "h": 5},
+			{"x": 64, "y": 48, "r": 6, "h": 6},
+			{"x": 1, "y": 30, "r": 2, "h": -3},
+			{"x": 1, "y": 31, "r": 2, "h": -3},
+			{"x": 1, "y": 33, "r": 2, "h": -3},
+			{"x": 1, "y": 35, "r": 2, "h": -3},
+			{"x": 1, "y": 37, "r": 2, "h": -3},
+			{"x": 1, "y": 39, "r": 2, "h": -3},
+			{"x": 1, "y": 41, "r": 2, "h": -3},
+			{"x": 2, "y": 43, "r": 2, "h": -3},
+			{"x": 3, "y": 44, "r": 2, "h": -3},
+			{"x": 5, "y": 44, "r": 2, "h": -3},
+			{"x": 7, "y": 45, "r": 2, "h": -3},
+			{"x": 9, "y": 45, "r": 2, "h": -3},
+			{"x": 11, "y": 45, "r": 2, "h": -3},
+			{"x": 13, "y": 45, "r": 2, "h": -3},
+			{"x": 15, "y": 46, "r": 2, "h": -3},
+			{"x": 16, "y": 46, "r": 2, "h": -3},
+			{"x": 17, "y": 47, "r": 2, "h": -3},
+			{"x": 18, "y": 49, "r": 2, "h": -3},
+			{"x": 19, "y": 50, "r": 2, "h": -3}
+		],
+		"owned": [4, 2, 59, 41],
+		"gate": {
+			"x": 24,
+			"y": 41,
+			"dir": 2
+		},
+		"road_from": [24, 47],
+		"trees": [
+			{"def": "tree_oak", "count": 30, "seed": 101, "inside_owned": false},
+			{"def": "tree_pine", "count": 30, "seed": 102, "inside_owned": false},
+			{"def": "tree_birch", "count": 10, "seed": 103, "inside_owned": false}
+		],
+		"start_path": [
+			[24, 40], [24, 39], [24, 38], [24, 37], [24, 36], [24, 35], [24, 34], [24, 33], [24, 32], [24, 31], [24, 30], [23, 30],
+			[22, 30], [21, 30], [20, 30], [19, 30], [18, 30], [25, 30], [26, 30], [27, 30], [28, 30], [29, 30], [30, 30]
+		],
+		"water": [
+			{"level": 11, "area": [0, 20, 21, 47]}
+		],
+		"seed": 101,
+		"terraces": [
+			{"z": 8, "ellipse": [44, 46, 5, 2], "slope": 1, "wander": 1}
+		],
+		"scatter": [
+			{"def": "tree_maple", "area": [22, 42, 22, 47], "density": 80},
+			{"def": "tree_maple", "area": [26, 42, 26, 47], "density": 80},
+			{
+				"mix": [
+					["tree_oak", 4], ["tree_birch", 1], ["bush_round", 3]
+				],
+				"ellipse": [12, 45, 7, 2],
+				"density": 60,
+				"wander": 1,
+				"seed": 11
+			},
+			{
+				"mix": [
+					["flower_bed", 4], ["rose_bed", 2], ["bush_round", 1]
+				],
+				"ellipse": [36, 45, 4, 2],
+				"density": 45,
+				"wander": 1,
+				"seed": 12
+			},
+			{
+				"mix": [
+					["flower_bed", 3], ["rose_bed", 2], ["bush_round", 2]
+				],
+				"ellipse": [45, 45, 5, 2],
+				"density": 40,
+				"wander": 1,
+				"seed": 13
+			},
+			{"def": "fence_picket", "area": [31, 43, 41, 43], "density": 100, "side": 0},
+			{
+				"mix": [
+					["tree_oak", 2], ["tree_maple", 2], ["bush_round", 1]
+				],
+				"ellipse": [56, 45, 6, 2],
+				"density": 55,
+				"wander": 1,
+				"seed": 14
+			},
+			{
+				"mix": [
+					["bush_round", 3], ["tree_birch", 1]
+				],
+				"line": [
+					[1, 28, 4], [1, 38, 4], [2, 44, 4], [9, 45, 4]
+				],
+				"density": 35,
+				"water_gap": 0,
+				"seed": 15
+			},
+			{"def": "hay_cart", "area": [27, 44, 27, 44], "density": 100}
+		]
+	},
+	"start_month": 2,
+	"cash": 5000000,
+	"guest_cash_min": 6000,
+	"guest_cash_max": 14000,
+	"admission": "rides",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"available": ["looping_coaster", "carousel", "spinning_cups", "swinging_ship", "big_wheel", "mini_golf", "hedge_maze", "fun_house", "spiral_slide", "swing_tower", "burger_stall", "fries_stall", "hotdog_stall", "popcorn_stall", "cotton_candy_stall", "ice_cream_stall", "soft_drink_stall", "lemonade_stall", "balloon_shop", "hat_shop", "info_kiosk", "restroom", "bench", "litter_bin", "lamp", "queue_screen", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "flower_bed", "rose_bed", "planter", "statue_plain", "fountain_small", "wall_brick", "roof_flat", "fair_booth", "fair_light_arch", "fair_organ", "fair_roof_canopy", "fair_roof_pennant", "fair_ticket_box", "fair_tree_ball", "fair_tree_cone", "fair_wall_canvas", "fair_wall_plank", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["busy_bees", "caterpillar_dash", "frog_hoppers", "dragon_family", "balloon_rise", "soapbox_derby"],
+	"research_funding": "none",
+	"objective": {
+		"kind": "guests",
+		"target": 425,
+		"deadline_months": 10,
+		"text": "Have 425 guests in the park by the end of December, Year 1."
+	},
+	"milestones": [
+		{"kind": "open_rides", "target": 2, "text": "Open 2 rides."},
+		{"kind": "open_food_and_drink", "target": 1, "text": "Open a food stall and a drink stall."},
+		{"kind": "open_ride_type", "target": 1, "def": "looping_coaster", "text": "Open the looping coaster."},
+		{"kind": "guests", "target": 80, "text": "Reach 80 guests in the park."},
+		{"kind": "guests", "target": 200, "text": "Reach 200 guests in the park."}
+	],
+	"live_rating": true
+}

@@ -1,0 +1,16 @@
+{
+	"id": "pirate_cannon",
+	"name": "Cannon",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 4,
+	"build_cost": 6000,
+	"value": 4,
+	"clearance": 3,
+	"model": "pirate_cannon",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

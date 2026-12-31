@@ -1,0 +1,168 @@
+{
+	"id": "s04_harbor_lights_pier",
+	"name": "Harbor Lights Pier",
+	"blurb": "A seafront town with a bay to build out over. New here: research finds new rides, guests pay once at the gate, and many come as families and friends. Build the park up until it is worth a lot.",
+	"difficulty": 2,
+	"map_size": [64, 64],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": 32, "y": -16, "r": 44, "h": -64},
+			{"x": -2, "y": 6, "r": 18, "h": -50},
+			{"x": 66, "y": 8, "r": 18, "h": -50},
+			{"x": 4, "y": 63, "r": 10, "h": 12},
+			{"x": 63, "y": 60, "r": 9, "h": 10}
+		],
+		"water": [
+			{"level": 9, "area": [0, 0, 63, 40]}
+		],
+		"owned": [4, 14, 59, 57],
+		"gate": {
+			"x": 32,
+			"y": 57,
+			"dir": 2
+		},
+		"road_from": [32, 63],
+		"trees": [
+			{"def": "pirate_palm", "count": 16, "seed": 401, "inside_owned": true},
+			{"def": "pirate_palm_lean", "count": 10, "seed": 402, "inside_owned": false},
+			{"def": "tree_maple", "count": 30, "seed": 403, "inside_owned": false}
+		],
+		"start_path": [
+			[32, 56], [32, 55], [32, 54], [32, 53], [32, 52], [32, 51], [32, 50], [32, 49], [32, 48], [32, 47], [32, 46], [32, 45],
+			[32, 44], [32, 43], [32, 42], [32, 41], [32, 40], [32, 39], [32, 38], [32, 37], [32, 36], [10, 36], [11, 36], [12, 36],
+			[13, 36], [14, 36], [15, 36], [16, 36], [17, 36], [18, 36], [19, 36], [20, 36], [21, 36], [22, 36], [23, 36], [24, 36],
+			[25, 36], [26, 36], [27, 36], [28, 36], [29, 36], [30, 36], [31, 36], [33, 36], [34, 36], [35, 36], [36, 36], [37, 36],
+			[38, 36], [39, 36], [40, 36], [41, 36], [42, 36], [43, 36], [44, 36], [45, 36], [46, 36], [47, 36], [48, 36], [49, 36],
+			[50, 36], [51, 36], [52, 36], [53, 36], [54, 36]
+		],
+		"for_sale": [
+			{"rect": [4, 4, 59, 13], "price": 4000}
+		],
+		"paint": [
+			{
+				"paint": "sand",
+				"line": [
+					[-2, 30, 8], [14, 31, 10], [30, 29, 9], [46, 31, 10], [66, 30, 8]
+				],
+				"wander": 3
+			},
+			{"paint": "sand", "ellipse": [32, 62, 16, 3], "wander": 3},
+			{
+				"paint": "rock",
+				"line": [
+					[44, 10, 14], [44, 27, 14]
+				]
+			}
+		],
+		"seed": 404,
+		"scatter": [
+			{"def": "pirate_palm", "area": [30, 58, 30, 63], "density": 60, "path_gap": 1},
+			{"def": "pirate_palm", "area": [34, 58, 34, 63], "density": 60, "path_gap": 1},
+			{
+				"mix": [
+					["pirate_palm_lean", 2], ["bush_round", 3], ["rock_small", 1]
+				],
+				"ellipse": [23, 62, 6, 3],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["pirate_palm_lean", 2], ["bush_round", 3], ["rock_small", 1]
+				],
+				"ellipse": [41, 62, 6, 3],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			},
+			{"def": "lighthouse", "area": [49, 8, 49, 8], "density": 100}
+		],
+		"terraces": [
+			{
+				"z": 10,
+				"line": [
+					[44, 10, 14], [44, 27, 14]
+				]
+			},
+			{
+				"z": 4,
+				"line": [
+					[44, 8, 9], [44, 25, 9]
+				]
+			}
+		]
+	},
+	"start_month": 3,
+	"climate": "warm_coast",
+	"cash": 4300000,
+	"loan": 1000000,
+	"max_loan": 1000000,
+	"loan_rate": 600,
+	"guest_cash_min": 8000,
+	"guest_cash_max": 18000,
+	"admission": "entrance",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": false,
+	"night": false,
+	"groups": true,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "big_wheel", "carousel", "swing_tower", "swinging_ship", "observation_tower", "junior_coaster", "wooden_coaster", "ice_cream_stall", "burger_stall", "fries_stall", "soft_drink_stall", "lemonade_stall", "info_kiosk", "balloon_shop", "sunglasses_shop", "hat_shop", "theme_pirate", "lighthouse", "tugboat_rock", "jellyfish_drift", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["spinning_cups", "kraken_tubs", "wild_mouse", "whale_tail", "bumper_boats", "swing_boats", "pizza_stall", "dock_crane", "cotton_candy_stall", "tshirt_shop", "first_aid", "cash_machine", "helix", "block_brakes", "fountain_large", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "windmill_farm", "clock_tower", "balloon_tethered", "fountain_dancing"],
+	"objective": {
+		"kind": "park_value",
+		"target": 5500000,
+		"deadline_months": 18,
+		"text": "Raise the park value to $55,000 by the end of September, Year 2."
+	},
+	"milestones": [
+		{"kind": "land_bought", "target": 10, "text": "Buy 10 tiles of sea."},
+		{"kind": "path_over_water", "target": 1, "text": "Build a path over the water."},
+		{"kind": "park_value", "target": 2500000, "text": "Raise the park value to $25,000."},
+		{"kind": "park_value", "target": 4500000, "text": "Raise the park value to $45,000."},
+		{"kind": "guests", "target": 250, "text": "Reach 250 guests in the park."}
+	],
+	"existing": {
+		"items": [
+			{"def": "bench", "edge": 0, "x": 32, "y": 54},
+			{"def": "bench", "edge": 0, "x": 32, "y": 50},
+			{"def": "bench", "edge": 0, "x": 32, "y": 46},
+			{"def": "litter_bin", "edge": 0, "x": 32, "y": 42},
+			{"def": "bench", "edge": 0, "x": 32, "y": 38},
+			{"def": "litter_bin", "edge": 0, "x": 11, "y": 36},
+			{"def": "bench", "edge": 0, "x": 15, "y": 36},
+			{"def": "litter_bin", "edge": 0, "x": 19, "y": 36},
+			{"def": "bench", "edge": 0, "x": 23, "y": 36},
+			{"def": "litter_bin", "edge": 0, "x": 27, "y": 36},
+			{"def": "lamp", "x": 32, "y": 52, "edge": 1},
+			{"def": "lamp", "x": 32, "y": 52, "edge": 3},
+			{"def": "lamp", "x": 32, "y": 48, "edge": 1},
+			{"def": "lamp", "x": 32, "y": 48, "edge": 3},
+			{"def": "lamp", "x": 32, "y": 44, "edge": 1},
+			{"def": "lamp", "x": 32, "y": 44, "edge": 3},
+			{"def": "lamp", "x": 32, "y": 40, "edge": 1},
+			{"def": "lamp", "x": 32, "y": 40, "edge": 3},
+			{"def": "lamp", "x": 13, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 17, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 21, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 25, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 29, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 35, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 39, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 43, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 47, "y": 36, "edge": 0},
+			{"def": "lamp", "x": 51, "y": 36, "edge": 0}
+		],
+		"scenery": [
+			{"def": "pirate_anchor", "x": 30, "y": 55, "rot": 0},
+			{"def": "pirate_cannon", "x": 34, "y": 55, "rot": 2},
+			{"def": "pirate_chest", "x": 30, "y": 52, "rot": 0},
+			{"def": "lighthouse", "x": 35, "y": 50, "rot": 0}
+		]
+	}
+}

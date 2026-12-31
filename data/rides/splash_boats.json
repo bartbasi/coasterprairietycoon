@@ -1,0 +1,107 @@
+{
+	"id": "splash_boats",
+	"name": "Splash Boats",
+	"blurb": "Big boats climb a lift and plunge down a steep chute into a splash pool.",
+	"category": "water",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 7000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 140,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 91,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B4",
+		"B8"
+	],
+	"model": "splash_boats",
+	"model_params": {
+		"track_look": "splash_channel",
+		"train_look": "splash_boat",
+		"colors": [
+			"royal",
+			"yellow",
+			"white"
+		],
+		"gate_look": "water"
+	},
+	"research_tier": 2,
+	"track": {
+		"fx": ["jets", "fog", "sound"],
+		"track_price": 4500,
+		"support_price": 100,
+		"max_height": 24,
+		"max_speed": 23,
+		"lift_min": 2,
+		"lift_max": 4,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1000,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"chain_lift",
+			"station",
+			"splash_pool",
+			"steep_drop"
+		],
+		"families_research": [],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"small",
+			"medium"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 150000,
+		"seats_per_car": 16,
+		"seat_layout": "4 rows of 4",
+		"trains_max": 4,
+		"trains_default": 2,
+		"a_e": 1,
+		"b_e": 0.9,
+		"a_i": 0.9,
+		"b_i": 0,
+		"a_n": 0.8,
+		"b_n": 0,
+		"no_dull_check": true,
+		"clearances": {
+			"above": 3,
+			"below": 0.5,
+			"side": 0
+		},
+		"drive": "current",
+		"drive_min": 2.5,
+		"drive_max": 3.5,
+		"spacing": 8,
+		"climb_max": 1
+	},
+	"paint_slots": [
+		"Channel",
+		"Rails",
+		"Supports",
+		"Boats"
+	]
+}

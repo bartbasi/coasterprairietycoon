@@ -1,0 +1,19 @@
+{
+	"id": "planter",
+	"name": "Planter",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 1500,
+	"value": 2,
+	"clearance": 1,
+	"model": "planter",
+	"model_params": {
+		"piece": "garden",
+		"size": "Q"
+	},
+	"paint_slots": [
+		"Pot"
+	]
+}

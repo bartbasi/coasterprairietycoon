@@ -1,0 +1,29 @@
+{
+	"id": "photo_booth",
+	"name": "On-Ride Photo Booth",
+	"blurb": "Sells the on-ride photo. Place it within 5 tiles of that ride's exit.",
+	"kind": "shop",
+	"phase": 4,
+	"build_cost": 120000,
+	"run_cost": 2000,
+	"item_name": "Ride photo",
+	"stock_cost": 100,
+	"base_price": 800,
+	"hunger": 0,
+	"thirst": 0,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "photo_booth",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Roof"
+	]
+}

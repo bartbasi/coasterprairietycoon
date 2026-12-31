@@ -1,0 +1,133 @@
+{
+	"id": "super_hybrid",
+	"name": "Iron Timber Giant",
+	"blurb": "Steel track on a timber frame up to 75 m, with overbanked turns and hills that lean outward.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 15000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 81,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "super_hybrid",
+	"model_params": {
+		"track_look": "iron_timber",
+		"train_look": "giant_car",
+		"colors": [
+			"red",
+			"timber_dark",
+			"sun"
+		]
+	},
+	"research_tier": 4,
+	"paint_slots": [
+		"Ribbon",
+		"Rails",
+		"Timber",
+		"Cars"
+	],
+	"track": {
+		"track_price": 6800,
+		"support_price": 170,
+		"max_height": 75,
+		"max_speed": 41,
+		"lift_min": 3,
+		"lift_max": 6,
+		"run_cost_per_car": 1400,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"long_slope",
+			"xlong_slope",
+			"vertical_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"xxlong_slope",
+			"overbank",
+			"outward_bank",
+			"helix",
+			"inline_roll",
+			"half_loop",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"vertical_slope",
+			"helix",
+			"inline_roll",
+			"half_loop",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"overbank",
+			"outward_bank"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 4,
+		"cars_max": 7,
+		"cars_default": 6,
+		"car_price": 80000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 2,
+		"trains_default": 2,
+		"a_e": 1.1,
+		"b_e": 1.7,
+		"a_i": 1,
+		"b_i": 1.1,
+		"a_n": 1,
+		"b_n": 0.1,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"train_styles": [
+		"giant_car",
+		"classic_wood",
+		"mine_cart",
+		"sleek"
+	]
+}

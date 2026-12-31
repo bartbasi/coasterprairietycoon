@@ -1,0 +1,49 @@
+{
+	"id": "gravity_garden",
+	"name": "Gravity Garden",
+	"blurb": "Three tipping lily pads, each spinning its own way, over a pond.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		7,
+		7
+	],
+	"clearance": 18,
+	"build_cost": 1900000,
+	"run_cost": 14500,
+	"excitement": 532,
+	"intensity": 454,
+	"nausea": 300,
+	"small_riders": false,
+	"seats": 36,
+	"cycle_s": 130,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "gravity_garden",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Pads",
+		"Stem",
+		"Trim",
+		"Rocks"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,104 @@
+{
+	"id": "go_karts",
+	"name": "Go-Karts",
+	"blurb": "Small powered karts race round a winding track.",
+	"category": "thrill",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 4000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 120,
+	"mode": "race",
+	"duration_min": 1,
+	"duration_max": 8,
+	"duration_default": 3,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B3"
+	],
+	"model": "go_karts",
+	"model_params": {
+		"track_look": "kart_track",
+		"train_look": "kart",
+		"colors": [
+			"red",
+			"royal",
+			"yellow"
+		],
+		"gate_look": "thrill"
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 1800,
+		"support_price": 50,
+		"max_height": 6,
+		"max_speed": 9,
+		"lift_min": 2,
+		"lift_max": 3,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 400,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"curve_tight",
+			"curve_small",
+			"curve_medium",
+			"station"
+		],
+		"families_research": [],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"tight",
+			"small",
+			"medium"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 35000,
+		"seats_per_car": 1,
+		"seat_layout": "1 seat",
+		"trains_max": 12,
+		"trains_default": 6,
+		"a_e": 1,
+		"b_e": 1.4,
+		"a_i": 1,
+		"b_i": 0.8,
+		"a_n": 1,
+		"b_n": 0.2,
+		"no_dull_check": true,
+		"clearances": {
+			"above": 2.5,
+			"below": 0.5,
+			"side": 0
+		},
+		"drive": "powered",
+		"drive_min": 5,
+		"drive_max": 8,
+		"spacing": 8,
+		"curve_g": 0.5
+	},
+	"paint_slots": [
+		"Track",
+		"Barriers",
+		"Supports",
+		"Karts"
+	]
+}

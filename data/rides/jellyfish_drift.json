@@ -1,0 +1,47 @@
+{
+	"id": "jellyfish_drift",
+	"name": "Jellyfish Drift",
+	"blurb": "Glowing jellyfish rise and sink round a coral reef. Best at night.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 15,
+	"build_cost": 550000,
+	"run_cost": 4000,
+	"excitement": 355,
+	"intensity": 326,
+	"nausea": 179,
+	"seats": 16,
+	"cycle_s": 100,
+	"mode": "timed",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 60,
+	"reliability": 93,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "jellyfish_drift",
+	"model_params": {
+		"gate_look": "water"
+	},
+	"paint_slots": [
+		"Jellies",
+		"Coral",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

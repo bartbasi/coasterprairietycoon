@@ -1,0 +1,34 @@
+{
+	"id": "lemonade_stall",
+	"name": "Lemonade",
+	"blurb": "Cold lemonade, the best thirst quencher there is. Build restrooms near.",
+	"kind": "drink",
+	"phase": 4,
+	"build_cost": 90000,
+	"run_cost": 2000,
+	"item_name": "Lemonade",
+	"stock_cost": 80,
+	"base_price": 440,
+	"hunger": 0,
+	"thirst": -600,
+	"restroom": 200,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "cup",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"weather": "cold",
+	"model": "lemonade_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"iced"
+	]
+}

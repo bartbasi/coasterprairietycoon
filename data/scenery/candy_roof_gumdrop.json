@@ -1,0 +1,20 @@
+{
+	"id": "candy_roof_gumdrop",
+	"name": "Gumdrop Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 4000,
+	"value": 3,
+	"clearance": 4,
+	"over_path": true,
+	"model": "candy_roof_gumdrop",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

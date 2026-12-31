@@ -1,0 +1,16 @@
+{
+	"id": "tree_blossom",
+	"name": "Blossom Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 5000,
+	"value": 5,
+	"clearance": 8,
+	"model": "tree_blossom",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

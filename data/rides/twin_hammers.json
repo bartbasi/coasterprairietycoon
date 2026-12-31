@@ -1,0 +1,49 @@
+{
+	"id": "twin_hammers",
+	"name": "Twin Hammers",
+	"blurb": "Two forge hammers swing against each other, right over the top.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		3
+	],
+	"clearance": 22,
+	"build_cost": 1500000,
+	"run_cost": 11500,
+	"excitement": 547,
+	"intensity": 610,
+	"nausea": 336,
+	"small_riders": false,
+	"seats": 16,
+	"cycle_s": 90,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 40,
+	"reliability": 89,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "twin_hammers",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Hammers",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

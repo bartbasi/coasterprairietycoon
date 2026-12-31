@@ -1,0 +1,109 @@
+{
+	"id": "soapbox_derby",
+	"name": "Soapbox Derby",
+	"blurb": "Home made carts race down a wide wooden road with wild bends.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 4400,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 92,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "soapbox_derby",
+	"model_params": {
+		"track_look": "soapbox_road",
+		"train_look": "soapbox",
+		"colors": [
+			"timber",
+			"timber_dark",
+			"red"
+		]
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 2800,
+		"support_price": 70,
+		"max_height": 12,
+		"max_speed": 20,
+		"lift_min": 2,
+		"lift_max": 4,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 650,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_tight",
+			"curve_small",
+			"curve_medium",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"curve_tight",
+			"block_brakes"
+		],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"tight",
+			"small",
+			"medium"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 24000,
+		"seats_per_car": 2,
+		"seat_layout": "1 row of 2",
+		"trains_max": 10,
+		"trains_default": 4,
+		"a_e": 1.1,
+		"b_e": 1,
+		"a_i": 1,
+		"b_i": 0.6,
+		"a_n": 1,
+		"b_n": 0.5,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"paint_slots": [
+		"Road",
+		"Kerbs",
+		"Posts",
+		"Carts"
+	]
+}

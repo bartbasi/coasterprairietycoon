@@ -1,0 +1,214 @@
+{
+	"id": "s08_twin_ponds_estate",
+	"name": "Twin Ponds Estate",
+	"blurb": "The rolling grounds of an old manor with two ponds, where guests pay at the gate and good looks bring them in. New here: boats for hire, and awards. Fill the estate with guests and earn a good rating.",
+	"difficulty": 3,
+	"map_size": [64, 64],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": 18, "y": 30, "r": 5, "h": -7},
+			{"x": 15, "y": 26, "r": 4, "h": -7},
+			{"x": 21, "y": 27, "r": 4, "h": -7},
+			{"x": 14, "y": 33, "r": 4, "h": -7},
+			{"x": 20, "y": 35, "r": 4, "h": -7},
+			{"x": 23, "y": 31, "r": 3, "h": -7},
+			{"x": 12, "y": 30, "r": 3, "h": -7},
+			{"x": 17, "y": 30, "r": 5, "h": 8},
+			{"x": 42, "y": 29, "r": 3, "h": -8},
+			{"x": 45, "y": 29, "r": 3, "h": -8},
+			{"x": 48, "y": 29, "r": 3, "h": -8},
+			{"x": 51, "y": 29, "r": 3, "h": -8},
+			{"x": 46, "y": 34, "r": 5, "h": -7},
+			{"x": 42, "y": 36, "r": 4, "h": -7},
+			{"x": 50, "y": 37, "r": 4, "h": -7},
+			{"x": 46, "y": 40, "r": 3, "h": -7},
+			{"x": 52, "y": 33, "r": 3, "h": -7},
+			{"x": 24, "y": 32, "r": 2, "h": -3},
+			{"x": 26, "y": 33, "r": 2, "h": -3},
+			{"x": 28, "y": 35, "r": 2, "h": -3},
+			{"x": 30, "y": 36, "r": 2, "h": -3},
+			{"x": 32, "y": 36, "r": 2, "h": -3},
+			{"x": 34, "y": 35, "r": 2, "h": -3},
+			{"x": 36, "y": 34, "r": 2, "h": -3},
+			{"x": 38, "y": 33, "r": 2, "h": -3},
+			{"x": 40, "y": 33, "r": 2, "h": -3},
+			{"x": 8, "y": 10, "r": 9, "h": 6},
+			{"x": 30, "y": 8, "r": 8, "h": 5},
+			{"x": 56, "y": 12, "r": 9, "h": 7},
+			{"x": 6, "y": 52, "r": 8, "h": 5},
+			{"x": 58, "y": 56, "r": 7, "h": 5}
+		],
+		"water": [
+			{"level": 11, "area": [4, 18, 58, 46]}
+		],
+		"owned": [4, 4, 59, 59],
+		"gate": {
+			"x": 32,
+			"y": 59,
+			"dir": 2
+		},
+		"road_from": [32, 63],
+		"trees": [
+			{"def": "castle_poplar", "count": 30, "seed": 801, "inside_owned": false},
+			{"def": "tree_maple", "count": 30, "seed": 802, "inside_owned": false},
+			{"def": "tree_oak", "count": 20, "seed": 803, "inside_owned": true},
+			{"def": "bush_round", "count": 30, "seed": 804, "inside_owned": true},
+			{"def": "flower_bed", "count": 20, "seed": 805, "inside_owned": true}
+		],
+		"start_path": [
+			[32, 58], [32, 57], [32, 56], [32, 55], [32, 54], [32, 53], [32, 52], [32, 51], [32, 50], [32, 49], [32, 48], [32, 47],
+			[32, 46], [32, 45], [32, 44], [26, 44], [27, 44], [28, 44], [29, 44], [30, 44], [31, 44], [33, 44], [34, 44], [35, 44],
+			[36, 44], [37, 44], [38, 44]
+		],
+		"paint": [
+			{"paint": "short_grass", "area": [29, 44, 35, 58]},
+			{"paint": "short_grass", "area": [32, 38, 32, 38]},
+			{"paint": "short_grass", "area": [30, 39, 34, 39]},
+			{"paint": "short_grass", "area": [29, 40, 35, 40]},
+			{"paint": "short_grass", "area": [29, 41, 35, 41]},
+			{"paint": "short_grass", "area": [28, 42, 36, 42]},
+			{"paint": "short_grass", "area": [29, 43, 35, 43]},
+			{"paint": "short_grass", "area": [29, 44, 35, 44]},
+			{"paint": "short_grass", "area": [30, 45, 34, 45]},
+			{"paint": "short_grass", "area": [32, 46, 32, 46]}
+		],
+		"scatter": [
+			{"def": "bush_round", "area": [30, 60, 30, 63], "density": 100, "path_gap": 1},
+			{"def": "bush_round", "area": [34, 60, 34, 63], "density": 100, "path_gap": 1},
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_maple", 2], ["castle_poplar", 1]
+				],
+				"ellipse": [21, 63, 8, 2],
+				"density": 40,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_maple", 2], ["castle_poplar", 1]
+				],
+				"ellipse": [43, 63, 8, 2],
+				"density": 40,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			}
+		]
+	},
+	"start_month": 3,
+	"climate": "temperate",
+	"cash": 5500000,
+	"loan": 1000000,
+	"max_loan": 4500000,
+	"loan_rate": 600,
+	"guest_cash_min": 8000,
+	"guest_cash_max": 18000,
+	"admission": "entrance",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": false,
+	"night": false,
+	"groups": true,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "rowing_boats", "swan_boats", "log_flume", "carousel", "big_wheel", "observation_tower", "hedge_maze", "mini_golf", "junior_coaster", "wooden_coaster", "burger_stall", "pizza_stall", "ice_cream_stall", "lemonade_stall", "coffee_stall", "info_kiosk", "fountain_large", "theme_castle", "first_aid", "busy_bees", "frog_hoppers", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["river_rapids", "music_box", "bumper_boats", "steeple_chase", "story_ride", "treetop_cycles", "car_ride", "lantern_wheel", "dragon_chase", "splash_boats", "flower_power", "haunted_house", "grand_carousel", "mine_train", "donut_stall", "plush_shop", "gravity_garden", "cash_machine", "fountain_jets", "helix", "block_brakes", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "windmill_farm", "lighthouse", "clock_tower", "balloon_tethered", "fountain_dancing", "on_ride_photo", "photo_booth"],
+	"objective": {
+		"kind": "guests",
+		"target": 1000,
+		"rating": 650,
+		"deadline_months": 31,
+		"text": "Have 1,000 guests in the park and a park rating of 650 by the end of October, Year 3."
+	},
+	"milestones": [
+		{"kind": "open_ride_category", "category": "water", "target": 1, "text": "Put boats on a pond."},
+		{"kind": "guests", "target": 400, "text": "Reach 400 guests in the park."},
+		{"kind": "rating", "target": 600, "text": "Reach a park rating of 600."},
+		{"kind": "guests", "target": 700, "text": "Reach 700 guests in the park."},
+		{"kind": "award", "target": 1, "text": "Win any award."}
+	],
+	"existing": {
+		"paths": [
+			{
+				"kind": "path",
+				"style": "paved",
+				"tiles": [
+					[33, 55, 12, -1]
+				]
+			}
+		],
+		"items": [
+			{"def": "lamp", "edge": 1, "x": 32, "y": 54},
+			{"def": "lamp", "edge": 1, "x": 32, "y": 58}
+		],
+		"scenery": [
+			{"def": "castle_poplar", "x": 31, "y": 56, "rot": 0},
+			{"def": "castle_poplar", "x": 33, "y": 56, "rot": 0},
+			{"def": "rose_bed", "x": 31, "y": 54, "rot": 0},
+			{"def": "rose_bed", "x": 33, "y": 54, "rot": 0},
+			{"def": "castle_poplar", "x": 31, "y": 52, "rot": 0},
+			{"def": "castle_poplar", "x": 33, "y": 52, "rot": 0},
+			{"def": "rose_bed", "x": 31, "y": 50, "rot": 0},
+			{"def": "rose_bed", "x": 33, "y": 50, "rot": 0},
+			{"def": "castle_poplar", "x": 31, "y": 48, "rot": 0},
+			{"def": "castle_poplar", "x": 33, "y": 48, "rot": 0},
+			{"def": "rose_bed", "x": 31, "y": 46, "rot": 0},
+			{"def": "rose_bed", "x": 33, "y": 46, "rot": 0},
+			{"def": "statue_plain", "x": 32, "y": 43, "rot": 0},
+			{"def": "hedge", "rot": 0, "x": 30, "y": 43},
+			{"def": "hedge", "rot": 0, "x": 31, "y": 43},
+			{"def": "hedge", "rot": 0, "x": 32, "y": 43},
+			{"def": "hedge", "rot": 0, "x": 33, "y": 43},
+			{"def": "hedge", "rot": 0, "x": 34, "y": 43},
+			{"def": "hedge", "rot": 1, "x": 30, "y": 43},
+			{"def": "hedge", "rot": 3, "x": 34, "y": 43},
+			{"def": "flower_bed", "x": 30, "y": 43, "rot": 0},
+			{"def": "flower_bed", "x": 34, "y": 43, "rot": 0},
+			{"def": "tree_oak", "x": 17, "y": 30, "rot": 0},
+			{"def": "tree_birch", "x": 16, "y": 29, "rot": 0},
+			{"def": "lily_pads", "x": 22, "y": 34, "rot": 0},
+			{"def": "lily_pads", "x": 13, "y": 26, "rot": 0},
+			{"def": "hedge_swan", "x": 30, "y": 50, "rot": 1},
+			{"def": "hedge_swan", "x": 34, "y": 50, "rot": 3},
+			{"def": "castle_wall_timber", "x": 34, "y": 54, "side": 2},
+			{"def": "castle_wall_slit", "x": 35, "y": 54, "side": 2},
+			{"def": "castle_wall_timber", "x": 36, "y": 54, "side": 2},
+			{"def": "castle_wall_timber", "x": 37, "y": 55, "side": 3},
+			{"def": "castle_wall_slit", "x": 37, "y": 56, "side": 3},
+			{"def": "castle_wall_timber", "x": 37, "y": 57, "side": 3},
+			{"def": "castle_wall_timber", "x": 34, "y": 58, "side": 0},
+			{"def": "castle_wall_slit", "x": 35, "y": 58, "side": 0},
+			{"def": "castle_wall_timber", "x": 36, "y": 58, "side": 0},
+			{"def": "castle_wall_gate", "x": 33, "y": 55, "side": 1},
+			{"def": "castle_wall_slit", "x": 33, "y": 56, "side": 1},
+			{"def": "castle_wall_timber", "x": 33, "y": 57, "side": 1},
+			{"def": "castle_wall_timber", "x": 34, "y": 54, "side": 2},
+			{"def": "castle_wall_slit", "x": 35, "y": 54, "side": 2},
+			{"def": "castle_wall_timber", "x": 36, "y": 54, "side": 2},
+			{"def": "castle_wall_timber", "x": 37, "y": 55, "side": 3},
+			{"def": "castle_wall_slit", "x": 37, "y": 56, "side": 3},
+			{"def": "castle_wall_timber", "x": 37, "y": 57, "side": 3},
+			{"def": "castle_wall_timber", "x": 34, "y": 58, "side": 0},
+			{"def": "castle_wall_slit", "x": 35, "y": 58, "side": 0},
+			{"def": "castle_wall_timber", "x": 36, "y": 58, "side": 0},
+			{"def": "castle_wall_timber", "x": 33, "y": 55, "side": 1},
+			{"def": "castle_wall_slit", "x": 33, "y": 56, "side": 1},
+			{"def": "castle_wall_timber", "x": 33, "y": 57, "side": 1},
+			{"def": "flower_bed", "x": 35, "y": 58, "rot": 0},
+			{"def": "flower_bed", "x": 36, "y": 58, "rot": 0},
+			{"def": "bush_round", "x": 37, "y": 55, "rot": 0},
+			{"def": "castle_roof_tile", "x": 34, "y": 55, "rot": 0},
+			{"def": "castle_roof_tile", "x": 35, "y": 55, "rot": 0},
+			{"def": "castle_roof_tile", "x": 36, "y": 55, "rot": 0},
+			{"def": "castle_roof_tile", "x": 34, "y": 56, "rot": 0},
+			{"def": "castle_roof_tile", "x": 35, "y": 56, "rot": 0},
+			{"def": "castle_roof_tile", "x": 36, "y": 56, "rot": 0},
+			{"def": "castle_roof_tile", "x": 34, "y": 57, "rot": 0},
+			{"def": "castle_roof_tile", "x": 35, "y": 57, "rot": 0},
+			{"def": "castle_roof_tile", "x": 36, "y": 57, "rot": 0}
+		]
+	}
+}

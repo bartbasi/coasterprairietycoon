@@ -1,0 +1,49 @@
+{
+	"id": "rodeo_bulls",
+	"name": "Rodeo Bulls",
+	"blurb": "Round bucking bulls chase each other round a barber pole. Hold on.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 9,
+	"build_cost": 700000,
+	"run_cost": 5500,
+	"excitement": 475,
+	"intensity": 414,
+	"nausea": 290,
+	"small_riders": false,
+	"seats": 16,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "rodeo_bulls",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Bulls",
+		"Blankets",
+		"Horns",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

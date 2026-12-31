@@ -1,0 +1,17 @@
+{
+	"id": "windmill_farm",
+	"name": "Farm Windmill",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 60000,
+	"value": 10,
+	"clearance": 8,
+	"model": "windmill_farm",
+	"model_params": {
+		"anim": "windmill",
+		"piece": "prop",
+		"size": "2x2"
+	}
+}

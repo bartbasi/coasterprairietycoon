@@ -1,0 +1,33 @@
+{
+	"id": "donut_stall",
+	"name": "Donuts",
+	"blurb": "Ring donuts with sprinkles. A sweet snack that never quite fills anyone.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 90000,
+	"run_cost": 1500,
+	"item_name": "Donut",
+	"stock_cost": 80,
+	"base_price": 360,
+	"hunger": -250,
+	"thirst": 40,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "wrapper",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "donut_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"sweet"
+	]
+}

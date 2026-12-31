@@ -1,0 +1,49 @@
+{
+	"id": "tesla_coils",
+	"name": "Lightning Works",
+	"blurb": "Arms rise and hurl riders past three coil towers that throw sparks.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		8,
+		8
+	],
+	"clearance": 40,
+	"build_cost": 4400000,
+	"run_cost": 33000,
+	"excitement": 853,
+	"intensity": 730,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 40,
+	"cycle_s": 121,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 81,
+	"reliability": 82,
+	"wear": 5,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "tesla_coils",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Copper",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

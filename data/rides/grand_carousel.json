@@ -1,0 +1,49 @@
+{
+	"id": "grand_carousel",
+	"name": "Grand Carousel",
+	"blurb": "Two floors of horses, swans and balloons under a sea of bulbs.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 17,
+	"build_cost": 1200000,
+	"run_cost": 9000,
+	"excitement": 451,
+	"intensity": 240,
+	"nausea": 132,
+	"small_riders": true,
+	"seats": 48,
+	"cycle_s": 120,
+	"mode": "timed",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "grand_carousel",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Canopy",
+		"Horses",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

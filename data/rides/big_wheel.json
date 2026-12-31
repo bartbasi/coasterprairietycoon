@@ -1,0 +1,47 @@
+{
+	"id": "big_wheel",
+	"name": "Big Wheel",
+	"blurb": "A tall wheel turns slowly. The view from the top is the point.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		2
+	],
+	"clearance": 22,
+	"build_cost": 600000,
+	"run_cost": 4000,
+	"excitement": 220,
+	"intensity": 60,
+	"nausea": 30,
+	"seats": 48,
+	"cycle_s": 180,
+	"mode": "timed",
+	"duration_min": 120,
+	"duration_max": 300,
+	"duration_default": 150,
+	"reliability": 96,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "big_wheel",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Wheel",
+		"Cabins",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

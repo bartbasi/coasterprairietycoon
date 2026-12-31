@@ -1,0 +1,49 @@
+{
+	"id": "nova_wheel",
+	"name": "Nova Wheel",
+	"blurb": "A wheel rises and tips upright while its star shaped cars flip.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		7,
+		7
+	],
+	"clearance": 32,
+	"build_cost": 3200000,
+	"run_cost": 24000,
+	"excitement": 747,
+	"intensity": 688,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 36,
+	"cycle_s": 117,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 67,
+	"reliability": 85,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "nova_wheel",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Wheel",
+		"Stars",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

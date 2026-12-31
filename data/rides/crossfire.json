@@ -1,0 +1,49 @@
+{
+	"id": "crossfire",
+	"name": "Near Miss",
+	"blurb": "Two great rings swing across each other and just miss in the middle.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		8,
+		5
+	],
+	"clearance": 24,
+	"build_cost": 2950000,
+	"run_cost": 22000,
+	"excitement": 720,
+	"intensity": 678,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 40,
+	"cycle_s": 133,
+	"mode": "power",
+	"duration_min": 90,
+	"duration_max": 180,
+	"duration_default": 103,
+	"reliability": 85,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "crossfire",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Fire bowl",
+		"Ice bowl",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

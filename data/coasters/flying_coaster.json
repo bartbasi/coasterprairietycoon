@@ -1,0 +1,116 @@
+{
+	"id": "flying_coaster",
+	"name": "Flying Coaster",
+	"blurb": "Riders lie face down under the rail and fly the course.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 11000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 85,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "flying_coaster",
+	"model_params": {
+		"track_look": "inverted",
+		"train_look": "flying",
+		"colors": [
+			"violet",
+			"white",
+			"mint"
+		]
+	},
+	"research_tier": 4,
+	"track": {
+		"track_price": 6500,
+		"support_price": 130,
+		"max_height": 48,
+		"max_speed": 33,
+		"lift_min": 3,
+		"lift_max": 6,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1500,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"corkscrew",
+			"inline_roll",
+			"half_loop",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo",
+			"long_slope"
+		],
+		"families_research": [
+			"helix",
+			"corkscrew",
+			"half_loop",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"inline_roll"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"medium",
+			"large"
+		],
+		"cars_min": 4,
+		"cars_max": 8,
+		"cars_default": 6,
+		"car_price": 80000,
+		"seats_per_car": 4,
+		"seat_layout": "1 row of 4",
+		"trains_max": 3,
+		"trains_default": 1,
+		"a_e": 1.05,
+		"b_e": 1.2,
+		"a_i": 1.0,
+		"b_i": 1.1,
+		"a_n": 1.0,
+		"b_n": 0.5,
+		"clearances": {
+			"above": 1,
+			"below": 4,
+			"side": 0
+		},
+		"hang": true
+	}
+}

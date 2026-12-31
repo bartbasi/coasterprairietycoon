@@ -1,0 +1,109 @@
+{
+	"id": "junior_coaster",
+	"name": "Junior Coaster",
+	"blurb": "A small family coaster with gentle hills and curves.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 3000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 95,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "junior_coaster",
+	"model_params": {
+		"track_look": "steel_tube",
+		"train_look": "junior_animal",
+		"colors": [
+			"sun",
+			"sky",
+			"orange"
+		]
+	},
+	"research_tier": 1,
+	"track": {
+		"track_price": 2200,
+		"support_price": 80,
+		"max_height": 16,
+		"max_speed": 19,
+		"lift_min": 2,
+		"lift_max": 4,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 500,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"curve_small",
+			"curve_medium",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"helix",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [],
+		"banks": [
+			0,
+			1
+		],
+		"curve_sizes": [
+			"small",
+			"medium"
+		],
+		"cars_min": 2,
+		"cars_max": 6,
+		"cars_default": 4,
+		"car_price": 25000,
+		"seats_per_car": 2,
+		"seat_layout": "1 row of 2",
+		"trains_max": 3,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 0.2,
+		"a_i": 0.9,
+		"b_i": 0,
+		"a_n": 0.8,
+		"b_n": 0,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"train_styles": [
+		"junior_animal",
+		"sleek",
+		"mine_cart"
+	]
+}

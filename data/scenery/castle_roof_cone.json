@@ -1,0 +1,20 @@
+{
+	"id": "castle_roof_cone",
+	"name": "Cone Tower Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 4500,
+	"value": 4,
+	"clearance": 4,
+	"over_path": true,
+	"model": "castle_roof_cone",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"id": "space_roof_hatch",
+	"name": "Hatch Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 3500,
+	"value": 3,
+	"clearance": 4,
+	"over_path": true,
+	"model": "space_roof_hatch",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

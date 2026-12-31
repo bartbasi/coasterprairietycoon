@@ -1,0 +1,33 @@
+{
+	"id": "popcorn_stall",
+	"name": "Popcorn",
+	"blurb": "Salted popcorn. A light snack that makes guests thirsty.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 80000,
+	"run_cost": 1500,
+	"item_name": "Popcorn",
+	"stock_cost": 80,
+	"base_price": 400,
+	"hunger": -200,
+	"thirst": 200,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": true,
+	"container": "wrapper",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "popcorn_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Roof"
+	],
+	"recipes": [
+		"standard",
+		"salty"
+	]
+}

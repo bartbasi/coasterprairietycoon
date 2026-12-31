@@ -1,0 +1,16 @@
+{
+	"id": "jungle_pillar",
+	"name": "Broken Pillar",
+	"kind": "scenery",
+	"role": "",
+	"theme": "jungle",
+	"phase": 4,
+	"build_cost": 5000,
+	"value": 3,
+	"clearance": 3,
+	"model": "jungle_pillar",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

@@ -1,0 +1,121 @@
+{
+	"id": "water_coaster",
+	"name": "Water Coaster",
+	"blurb": "Boats that ride a coaster track over hills and round bends.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 8000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 89,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7",
+		"B8"
+	],
+	"model": "water_coaster",
+	"model_params": {
+		"track_look": "flume",
+		"train_look": "water_boat",
+		"colors": [
+			"teal",
+			"navy",
+			"sun"
+		]
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 4200,
+		"support_price": 100,
+		"max_height": 30,
+		"max_speed": 26,
+		"lift_min": 2,
+		"lift_max": 5,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1200,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo",
+			"splash_pool"
+		],
+		"families_research": [
+			"helix",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"splash_pool"
+		],
+		"banks": [
+			0,
+			1
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 1,
+		"cars_max": 3,
+		"cars_default": 2,
+		"car_price": 90000,
+		"seats_per_car": 6,
+		"seat_layout": "3 rows of 2",
+		"trains_max": 6,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 0.7,
+		"a_i": 0.85,
+		"b_i": 0,
+		"a_n": 0.85,
+		"b_n": 0,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"paint_slots": [
+		"Track",
+		"Rails",
+		"Supports",
+		"Boats"
+	],
+	"train_styles": [
+		"water_boat",
+		"log"
+	]
+}

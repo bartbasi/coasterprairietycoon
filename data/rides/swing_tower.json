@@ -1,0 +1,49 @@
+{
+	"id": "swing_tower",
+	"name": "Swing Tower",
+	"blurb": "Chair swings fly out on their chains as the tower spins. Feet in the air.",
+	"small_riders": true,
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 24,
+	"build_cost": 800000,
+	"run_cost": 6000,
+	"excitement": 380,
+	"intensity": 360,
+	"nausea": 260,
+	"seats": 32,
+	"cycle_s": 110,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 92,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "swing_tower",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Tower",
+		"Seats",
+		"Canopy",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

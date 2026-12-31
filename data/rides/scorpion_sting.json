@@ -1,0 +1,49 @@
+{
+	"id": "scorpion_sting",
+	"name": "Scorpion Sting",
+	"blurb": "A giant scorpion whips its tail and its riders high over the sand.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 20,
+	"build_cost": 1800000,
+	"run_cost": 13500,
+	"excitement": 560,
+	"intensity": 616,
+	"nausea": 431,
+	"small_riders": false,
+	"seats": 20,
+	"cycle_s": 80,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 40,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "scorpion_sting",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Shell",
+		"Claws",
+		"Bands",
+		"Legs"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

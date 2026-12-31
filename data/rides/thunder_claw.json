@@ -1,0 +1,49 @@
+{
+	"id": "thunder_claw",
+	"name": "Thunder Claw",
+	"blurb": "A steel eagle's claw swings riders higher and higher, then over the top.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 19,
+	"build_cost": 2050000,
+	"run_cost": 15500,
+	"excitement": 600,
+	"intensity": 631,
+	"nausea": 442,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 87,
+	"mode": "power",
+	"duration_min": 57,
+	"duration_max": 180,
+	"duration_default": 57,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "thunder_claw",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Claw",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,49 @@
+{
+	"id": "half_pipe_surf",
+	"name": "Surfboard Swing",
+	"blurb": "A giant surfboard rides up and down a glass wave and turns.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		7,
+		4
+	],
+	"clearance": 12,
+	"build_cost": 1250000,
+	"run_cost": 9500,
+	"excitement": 508,
+	"intensity": 437,
+	"nausea": 300,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 89,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "half_pipe_surf",
+	"model_params": {
+		"gate_look": "water"
+	},
+	"paint_slots": [
+		"Board",
+		"Wave",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,31 @@
+{
+	"id": "info_kiosk",
+	"name": "Information Kiosk",
+	"blurb": "Maps and umbrellas. With a map, guests find stalls past the next corner.",
+	"kind": "shop",
+	"phase": 3,
+	"build_cost": 80000,
+	"run_cost": 2000,
+	"item_name": "Park map",
+	"stock_cost": 40,
+	"base_price": 200,
+	"hunger": 0,
+	"thirst": 0,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"umbrella_price": 1200,
+	"umbrella_stock_cost": 400,
+	"model": "info_kiosk",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	]
+}

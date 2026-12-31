@@ -1,0 +1,20 @@
+{
+	"id": "fence_picket",
+	"name": "Picket Fence",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 1200,
+	"value": 1,
+	"clearance": 1,
+	"model": "fence_picket",
+	"model_params": {
+		"piece": "fence",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Pickets",
+		"Rails"
+	]
+}

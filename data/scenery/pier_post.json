@@ -1,0 +1,16 @@
+{
+	"id": "pier_post",
+	"name": "Pier Posts",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 2000,
+	"value": 1,
+	"clearance": 2,
+	"model": "pier_post",
+	"model_params": {
+		"piece": "water",
+		"size": "Q"
+	}
+}

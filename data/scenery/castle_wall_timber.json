@@ -1,0 +1,19 @@
+{
+	"id": "castle_wall_timber",
+	"name": "Timber Frame Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 2200,
+	"value": 2,
+	"clearance": 3,
+	"model": "castle_wall_timber",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

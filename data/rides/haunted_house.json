@@ -1,0 +1,45 @@
+{
+	"id": "haunted_house",
+	"name": "Haunted House",
+	"blurb": "A walk-through house with friendly spooks and surprises.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 8,
+	"build_cost": 600000,
+	"run_cost": 4500,
+	"excitement": 280,
+	"intensity": 200,
+	"nausea": 60,
+	"seats": 20,
+	"cycle_s": 90,
+	"mode": "walkthrough",
+	"duration_min": 0,
+	"duration_max": 0,
+	"duration_default": 0,
+	"reliability": 96,
+	"wear": 1,
+	"covered": true,
+	"breakdowns": [
+		"B2"
+	],
+	"research_tier": 2,
+	"model": "haunted_house",
+	"model_params": {
+		"gate_look": "pirate"
+	},
+	"paint_slots": [
+		"Walls",
+		"Roof",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects"
+	]
+}

@@ -1,0 +1,123 @@
+{
+	"id": "vertical_drop_coaster",
+	"name": "Vertical Drop Coaster",
+	"blurb": "Wide floorless cars hang over the edge of a vertical drop, then let go.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 12000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 86,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "vertical_drop_coaster",
+	"model_params": {
+		"track_look": "steel_tube",
+		"train_look": "vertical_drop",
+		"colors": [
+			"white",
+			"navy",
+			"red"
+		]
+	},
+	"research_tier": 4,
+	"track": {
+		"track_price": 6200,
+		"support_price": 120,
+		"max_height": 80,
+		"max_speed": 42,
+		"lift_min": 3,
+		"lift_max": 6,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 2000,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"long_slope",
+			"vertical_slope",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"inline_roll",
+			"half_loop",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo",
+			"xlong_slope"
+		],
+		"families_research": [
+			"helix",
+			"inline_roll",
+			"half_loop",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"vertical_slope",
+			"block_brakes"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"medium",
+			"large"
+		],
+		"cars_min": 2,
+		"cars_max": 4,
+		"cars_default": 3,
+		"car_price": 120000,
+		"seats_per_car": 8,
+		"seat_layout": "1 row of 8",
+		"trains_max": 3,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 1.5,
+		"a_i": 1,
+		"b_i": 0.8,
+		"a_n": 0.95,
+		"b_n": 0,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"train_styles": [
+		"vertical_drop",
+		"sleek",
+		"hyper",
+		"launch_rocket",
+		"classic_wood"
+	]
+}

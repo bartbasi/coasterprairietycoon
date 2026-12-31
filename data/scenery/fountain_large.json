@@ -1,0 +1,16 @@
+{
+	"id": "fountain_large",
+	"name": "Large Fountain",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 150000,
+	"value": 12,
+	"clearance": 3,
+	"model": "fountain_large",
+	"model_params": {
+		"piece": "fountain",
+		"size": "2x2"
+	}
+}

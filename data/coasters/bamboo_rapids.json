@@ -1,0 +1,112 @@
+{
+	"id": "bamboo_rapids",
+	"name": "Bamboo Slide",
+	"blurb": "Long bamboo rafts ride a slide of water with small drops.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 7000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7",
+		"B8"
+	],
+	"model": "bamboo_rapids",
+	"model_params": {
+		"track_look": "bamboo_channel",
+		"train_look": "bamboo_raft",
+		"colors": [
+			"gold",
+			"timber_dark",
+			"lime"
+		]
+	},
+	"research_tier": 3,
+	"track": {
+		"track_price": 3800,
+		"support_price": 90,
+		"max_height": 18,
+		"max_speed": 20,
+		"lift_min": 2,
+		"lift_max": 4,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 900,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"s_bend",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo",
+			"splash_pool"
+		],
+		"families_research": [
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"splash_pool"
+		],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 1,
+		"cars_max": 2,
+		"cars_default": 1,
+		"car_price": 50000,
+		"seats_per_car": 6,
+		"seat_layout": "3 rows of 2",
+		"trains_max": 6,
+		"trains_default": 3,
+		"a_e": 1,
+		"b_e": 0.7,
+		"a_i": 1.1,
+		"b_i": 0,
+		"a_n": 0.85,
+		"b_n": 0,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"paint_slots": [
+		"Channel",
+		"Nodes",
+		"Poles",
+		"Rafts"
+	]
+}

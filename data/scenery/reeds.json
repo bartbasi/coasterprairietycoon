@@ -1,0 +1,16 @@
+{
+	"id": "reeds",
+	"name": "Reeds",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 1200,
+	"value": 1,
+	"clearance": 2,
+	"model": "reeds",
+	"model_params": {
+		"piece": "plant",
+		"size": "Q"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"id": "spooky_willow",
+	"name": "Weeping Willow",
+	"kind": "scenery",
+	"role": "",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 5000,
+	"value": 5,
+	"clearance": 8,
+	"model": "spooky_willow",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

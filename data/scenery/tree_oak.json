@@ -1,0 +1,16 @@
+{
+	"id": "tree_oak",
+	"name": "Oak",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 4000,
+	"value": 4,
+	"clearance": 8,
+	"model": "tree_oak",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

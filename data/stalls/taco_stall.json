@@ -1,0 +1,33 @@
+{
+	"id": "taco_stall",
+	"name": "Tacos",
+	"blurb": "Crunchy tacos. A filling meal, best eaten leaning forward.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 130000,
+	"run_cost": 2500,
+	"item_name": "Tacos",
+	"stock_cost": 200,
+	"base_price": 640,
+	"hunger": -450,
+	"thirst": 100,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "wrapper",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 2,
+	"model": "taco_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"big"
+	]
+}

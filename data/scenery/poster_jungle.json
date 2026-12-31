@@ -1,0 +1,18 @@
+{
+	"id": "poster_jungle",
+	"name": "Expedition Poster",
+	"kind": "scenery",
+	"role": "",
+	"theme": "jungle",
+	"phase": 3,
+	"build_cost": 2000,
+	"value": 2,
+	"clearance": 3,
+	"face": true,
+	"model": "poster_jungle",
+	"model_params": {
+		"piece": "poster",
+		"size": "E",
+		"picture": "palm"
+	}
+}

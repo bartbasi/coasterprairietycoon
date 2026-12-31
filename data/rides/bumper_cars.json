@@ -1,0 +1,47 @@
+{
+	"id": "bumper_cars",
+	"name": "Bumper Cars",
+	"blurb": "Electric cars and a whole floor of friends to crash into.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 6,
+	"build_cost": 500000,
+	"run_cost": 4000,
+	"excitement": 240,
+	"intensity": 180,
+	"nausea": 80,
+	"seats": 20,
+	"cycle_s": 120,
+	"mode": "timed",
+	"duration_min": 60,
+	"duration_max": 180,
+	"duration_default": 90,
+	"reliability": 93,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "bumper_cars",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Floor",
+		"Roof",
+		"Trim",
+		"Cars"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

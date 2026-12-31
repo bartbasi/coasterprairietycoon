@@ -1,0 +1,102 @@
+{
+	"id": "story_ride",
+	"name": "Story Ride",
+	"blurb": "Cars glide through scenes that tell a story, inside a show building.",
+	"category": "gentle",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 4000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 120,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 93,
+	"wear": 2,
+	"covered": true,
+	"breakdowns": [
+		"B2",
+		"B3"
+	],
+	"model": "story_ride",
+	"model_params": {
+		"track_look": "show_tunnel",
+		"train_look": "story_car",
+		"colors": [
+			"violet",
+			"gold",
+			"navy"
+		],
+		"gate_look": "garden"
+	},
+	"research_tier": 2,
+	"track": {
+		"fx": ["fog", "sound"],
+		"track_price": 4000,
+		"support_price": 60,
+		"max_height": 8,
+		"max_speed": 5,
+		"lift_min": 2,
+		"lift_max": 3,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 500,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"curve_tight",
+			"curve_small",
+			"station"
+		],
+		"families_research": [],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"tight",
+			"small"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 50000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 12,
+		"trains_default": 4,
+		"a_e": 1,
+		"b_e": 1.4,
+		"a_i": 0.6,
+		"b_i": 0,
+		"a_n": 0.5,
+		"b_n": 0,
+		"no_dull_check": true,
+		"clearances": {
+			"above": 4,
+			"below": 0.5,
+			"side": 0
+		},
+		"drive": "powered",
+		"drive_min": 2,
+		"drive_max": 4,
+		"spacing": 8,
+		"curve_g": 0.4
+	},
+	"paint_slots": [
+		"Track",
+		"Rails",
+		"Supports",
+		"Cars"
+	]
+}

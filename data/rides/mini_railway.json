@@ -1,0 +1,100 @@
+{
+	"id": "mini_railway",
+	"name": "Miniature Railway",
+	"blurb": "A small steam-style train puffs round the park. Sit back and wave.",
+	"category": "transport",
+	"kind": "tracked",
+	"phase": 3,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 4000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "transport",
+	"duration_min": 1,
+	"duration_max": 1,
+	"duration_default": 1,
+	"reliability": 95,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B3"
+	],
+	"model": "mini_railway",
+	"model_params": {
+		"track_look": "railway",
+		"train_look": "steam_train",
+		"colors": [
+			"red",
+			"yellow",
+			"navy"
+		],
+		"gate_look": "garden"
+	},
+	"research_tier": 1,
+	"track": {
+		"fx": ["fog", "sound"],
+		"track_price": 2000,
+		"support_price": 60,
+		"max_height": 12,
+		"max_speed": 7,
+		"lift_min": 2,
+		"lift_max": 3,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1000,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"station",
+			"platform"
+		],
+		"families_research": [],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 2,
+		"cars_max": 6,
+		"cars_default": 3,
+		"car_price": 50000,
+		"seats_per_car": 6,
+		"seat_layout": "3 rows of 2",
+		"trains_max": 2,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 0.6,
+		"a_i": 0.5,
+		"b_i": 0,
+		"a_n": 0.4,
+		"b_n": 0,
+		"no_dull_check": true,
+		"clearances": {
+			"above": 3,
+			"below": 0.5,
+			"side": 0
+		},
+		"drive": "powered",
+		"drive_min": 2,
+		"drive_max": 6,
+		"spacing": 8,
+		"curve_g": 0.3,
+		"engine_length": 2.5
+	}
+}

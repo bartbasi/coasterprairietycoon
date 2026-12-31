@@ -1,0 +1,20 @@
+{
+	"id": "bench",
+	"name": "Bench",
+	"kind": "path_item",
+	"role": "bench",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 6000,
+	"value": 1,
+	"clearance": 1,
+	"model": "bench",
+	"model_params": {
+		"piece": "bench",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Seat",
+		"Frame"
+	]
+}

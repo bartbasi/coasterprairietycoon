@@ -1,0 +1,19 @@
+{
+	"id": "fair_wall_plank",
+	"name": "Painted Plank Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "fairground",
+	"phase": 3,
+	"build_cost": 1800,
+	"value": 2,
+	"clearance": 3,
+	"model": "fair_wall_plank",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

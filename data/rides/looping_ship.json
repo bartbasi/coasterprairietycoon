@@ -1,0 +1,49 @@
+{
+	"id": "looping_ship",
+	"name": "Looping Ship",
+	"blurb": "A boat that swings all the way over the top.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		3
+	],
+	"clearance": 18,
+	"build_cost": 950000,
+	"run_cost": 8000,
+	"excitement": 480,
+	"intensity": 680,
+	"nausea": 560,
+	"small_riders": false,
+	"seats": 20,
+	"cycle_s": 110,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 89,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "looping_ship",
+	"model_params": {
+		"gate_look": "pirate"
+	},
+	"paint_slots": [
+		"Ship",
+		"Sail",
+		"Trim",
+		"Frame"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

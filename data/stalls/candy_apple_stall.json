@@ -1,0 +1,33 @@
+{
+	"id": "candy_apple_stall",
+	"name": "Candy Apples",
+	"blurb": "Toffee apples on sticks. A sweet little snack.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 80000,
+	"run_cost": 1500,
+	"item_name": "Candy apple",
+	"stock_cost": 100,
+	"base_price": 440,
+	"hunger": -180,
+	"thirst": -40,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "wrapper",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 2,
+	"model": "candy_apple_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"sweet"
+	]
+}

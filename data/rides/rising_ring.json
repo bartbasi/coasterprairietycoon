@@ -1,0 +1,49 @@
+{
+	"id": "rising_ring",
+	"name": "Rising Ring",
+	"blurb": "A wheel of gondolas that spins and tilts up toward vertical.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 16,
+	"build_cost": 1100000,
+	"run_cost": 9000,
+	"excitement": 460,
+	"intensity": 580,
+	"nausea": 540,
+	"small_riders": false,
+	"seats": 40,
+	"cycle_s": 130,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "rising_ring",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Ring",
+		"Seats",
+		"Trim",
+		"Tower"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

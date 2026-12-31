@@ -1,0 +1,49 @@
+{
+	"id": "lantern_wheel",
+	"name": "Lantern Wheel",
+	"blurb": "A great wheel of paper lanterns that stay level as it turns.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		7,
+		4
+	],
+	"clearance": 36,
+	"build_cost": 1500000,
+	"run_cost": 11500,
+	"excitement": 524,
+	"intensity": 320,
+	"nausea": 176,
+	"small_riders": true,
+	"seats": 40,
+	"cycle_s": 180,
+	"mode": "timed",
+	"duration_min": 120,
+	"duration_max": 300,
+	"duration_default": 150,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "lantern_wheel",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Lanterns",
+		"Dragons",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

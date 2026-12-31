@@ -1,0 +1,20 @@
+{
+	"id": "candy_edge_icing",
+	"name": "Icing Trim",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 1400,
+	"value": 1,
+	"clearance": 1,
+	"model": "candy_edge_icing",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"cap": true,
+	"paint_slots": [
+		"Trim"
+	]
+}

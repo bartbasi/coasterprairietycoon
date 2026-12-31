@@ -1,0 +1,19 @@
+{
+	"id": "fair_wall_canvas",
+	"name": "Striped Canvas Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "fairground",
+	"phase": 3,
+	"build_cost": 2000,
+	"value": 2,
+	"clearance": 3,
+	"model": "fair_wall_canvas",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

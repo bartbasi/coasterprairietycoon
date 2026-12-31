@@ -1,0 +1,29 @@
+{
+	"id": "balloon_shop",
+	"name": "Balloons",
+	"blurb": "Balloons on strings. Guests carry them round the park all day.",
+	"kind": "shop",
+	"phase": 4,
+	"build_cost": 70000,
+	"run_cost": 1500,
+	"item_name": "Balloon",
+	"stock_cost": 120,
+	"base_price": 500,
+	"hunger": 0,
+	"thirst": 0,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "balloon_shop",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	]
+}

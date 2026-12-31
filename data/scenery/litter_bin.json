@@ -1,0 +1,19 @@
+{
+	"id": "litter_bin",
+	"name": "Litter Bin",
+	"kind": "path_item",
+	"role": "bin",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 5000,
+	"value": 0,
+	"clearance": 1,
+	"model": "litter_bin",
+	"model_params": {
+		"piece": "bin",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Bin"
+	]
+}

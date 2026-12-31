@@ -1,0 +1,135 @@
+{
+	"id": "storm_launch",
+	"name": "Multi Launch Coaster",
+	"blurb": "Launched again and again on one lap: up, back down and over the top.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 14000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 84,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B5",
+		"B7"
+	],
+	"model": "storm_launch",
+	"model_params": {
+		"track_look": "storm_rail",
+		"train_look": "storm_car",
+		"colors": [
+			"royal",
+			"steel",
+			"sun"
+		]
+	},
+	"research_tier": 4,
+	"paint_slots": [
+		"Rails",
+		"Spine",
+		"Pylons",
+		"Cars"
+	],
+	"track": {
+		"track_price": 7200,
+		"support_price": 120,
+		"max_height": 60,
+		"max_speed": 40,
+		"lift_min": 3,
+		"lift_max": 5,
+		"launch_min": 10,
+		"launch_max": 38,
+		"launch_default": 26,
+		"run_cost_per_car": 1500,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"long_slope",
+			"vertical_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"vertical_loop",
+			"inline_roll",
+			"half_loop",
+			"launch",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"vertical_slope",
+			"helix",
+			"vertical_loop",
+			"half_loop",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"launch",
+			"half_loop"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 3,
+		"cars_max": 6,
+		"cars_default": 5,
+		"car_price": 85000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 2,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 1.5,
+		"a_i": 1,
+		"b_i": 1,
+		"a_n": 1,
+		"b_n": 0.2,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		},
+		"launch_push": 14
+	},
+	"train_styles": [
+		"storm_car",
+		"sleek",
+		"launch_rocket",
+		"hyper"
+	]
+}

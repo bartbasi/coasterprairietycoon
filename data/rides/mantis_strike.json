@@ -1,0 +1,49 @@
+{
+	"id": "mantis_strike",
+	"name": "Mantis Strike",
+	"blurb": "A green mantis grabs cars in its arms, twists them and throws them.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		6,
+		5
+	],
+	"clearance": 20,
+	"build_cost": 2300000,
+	"run_cost": 17500,
+	"excitement": 640,
+	"intensity": 647,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 85,
+	"mode": "power",
+	"duration_min": 65,
+	"duration_max": 180,
+	"duration_default": 65,
+	"reliability": 87,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "mantis_strike",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Body",
+		"Cars",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

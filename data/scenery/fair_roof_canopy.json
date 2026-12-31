@@ -1,0 +1,20 @@
+{
+	"id": "fair_roof_canopy",
+	"name": "Striped Canopy Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "fairground",
+	"phase": 3,
+	"build_cost": 3500,
+	"value": 3,
+	"clearance": 4,
+	"over_path": true,
+	"model": "fair_roof_canopy",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

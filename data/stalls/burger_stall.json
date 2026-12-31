@@ -1,0 +1,34 @@
+{
+	"id": "burger_stall",
+	"name": "Burgers",
+	"blurb": "A big burger in a bun. The proper meal a hungry guest is hoping for.",
+	"kind": "food",
+	"phase": 2,
+	"build_cost": 120000,
+	"run_cost": 2500,
+	"item_name": "Burger",
+	"stock_cost": 220,
+	"base_price": 700,
+	"hunger": -550,
+	"thirst": 80,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "wrapper",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "burger_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning",
+		"Roof"
+	],
+	"recipes": [
+		"standard",
+		"big"
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"id": "poster_pirate",
+	"name": "Treasure Map Poster",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 3,
+	"build_cost": 2000,
+	"value": 2,
+	"clearance": 3,
+	"face": true,
+	"model": "poster_pirate",
+	"model_params": {
+		"piece": "poster",
+		"size": "E",
+		"picture": "ship"
+	}
+}

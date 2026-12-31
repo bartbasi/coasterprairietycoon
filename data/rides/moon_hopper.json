@@ -1,0 +1,47 @@
+{
+	"id": "moon_hopper",
+	"name": "Moon Hopper",
+	"blurb": "Six moon buggies bound in long arcs round a giant cratered moon.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 12,
+	"build_cost": 600000,
+	"run_cost": 4500,
+	"excitement": 363,
+	"intensity": 332,
+	"nausea": 183,
+	"seats": 18,
+	"cycle_s": 110,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 93,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "moon_hopper",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Buggies",
+		"Landing craft",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

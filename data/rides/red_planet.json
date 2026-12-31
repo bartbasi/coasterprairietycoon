@@ -1,0 +1,49 @@
+{
+	"id": "red_planet",
+	"name": "Red Planet",
+	"blurb": "A Mars base drum spins, tips up on its edge and the floor drops away.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 15,
+	"build_cost": 2200000,
+	"run_cost": 16500,
+	"excitement": 627,
+	"intensity": 641,
+	"nausea": 449,
+	"small_riders": false,
+	"seats": 32,
+	"cycle_s": 114,
+	"mode": "power",
+	"duration_min": 90,
+	"duration_max": 180,
+	"duration_default": 104,
+	"reliability": 88,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "red_planet",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Drum",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,48 @@
+{
+	"id": "spin_drum",
+	"name": "Spin Drum",
+	"blurb": "A drum spins, riders are held to the wall and the floor drops away.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 8,
+	"build_cost": 700000,
+	"run_cost": 5500,
+	"excitement": 360,
+	"intensity": 520,
+	"nausea": 600,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "timed",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 91,
+	"wear": 2,
+	"covered": true,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "spin_drum",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Drum",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"id": "bridge_ruin",
+	"name": "Stone Bridge Ruin",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 20000,
+	"value": 6,
+	"clearance": 5,
+	"model": "bridge_ruin",
+	"model_params": {
+		"piece": "prop",
+		"size": "2x2"
+	}
+}

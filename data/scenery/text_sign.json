@@ -1,0 +1,20 @@
+{
+	"id": "text_sign",
+	"name": "Sign with Your Words",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 4000,
+	"value": 2,
+	"clearance": 3,
+	"model": "text_sign",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Board",
+		"Post"
+	]
+}

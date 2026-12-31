@@ -1,0 +1,49 @@
+{
+	"id": "clockwork_titan",
+	"name": "Clockwork Titan",
+	"blurb": "A brass giant lifts two baskets of riders high overhead, and spins them.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		7,
+		7
+	],
+	"clearance": 34,
+	"build_cost": 3750000,
+	"run_cost": 28000,
+	"excitement": 800,
+	"intensity": 709,
+	"nausea": 390,
+	"small_riders": false,
+	"seats": 32,
+	"cycle_s": 101,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 61,
+	"reliability": 84,
+	"wear": 5,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "clockwork_titan",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Body",
+		"Trim",
+		"Seats",
+		"Glow"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

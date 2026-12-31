@@ -1,0 +1,49 @@
+{
+	"id": "whale_tail",
+	"name": "Whale Tail",
+	"blurb": "Ride the flukes of a great blue whale as its tail sweeps up and down.",
+	"small_riders": false,
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		4
+	],
+	"clearance": 12,
+	"build_cost": 1000000,
+	"run_cost": 7500,
+	"excitement": 443,
+	"intensity": 390,
+	"nausea": 215,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 91,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "whale_tail",
+	"model_params": {
+		"gate_look": "water"
+	},
+	"paint_slots": [
+		"Whale",
+		"Seats",
+		"Trim",
+		"Sea"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

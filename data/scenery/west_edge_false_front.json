@@ -1,0 +1,20 @@
+{
+	"id": "west_edge_false_front",
+	"name": "False Front Trim",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 1400,
+	"value": 1,
+	"clearance": 1,
+	"model": "west_edge_false_front",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"cap": true,
+	"paint_slots": [
+		"Trim"
+	]
+}

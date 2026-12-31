@@ -1,0 +1,82 @@
+{
+	"back": [],
+	"box": [
+		0,
+		-13,
+		13,
+		3
+	],
+	"built_in": true,
+	"cars": 3,
+	"cost": 562500,
+	"excitement": 293,
+	"format": 1,
+	"front": [
+		"slope_0_1:lift",
+		"slope_1_1:lift",
+		"slope_1_0:lift",
+		"curve_small_r",
+		"slope_0_m1",
+		"slope_m1_0",
+		"slope_0_1",
+		"slope_1_0",
+		"curve_small_r",
+		"slope_0_m1",
+		"slope_m1_m1",
+		"slope_m1_0",
+		"slope_0_1",
+		"slope_1_0",
+		"straight",
+		"curve_medium_r",
+		"slope_0_m1",
+		"slope_m1_0",
+		"straight:brake:70",
+		"straight:brake:70",
+		"straight:brake:70",
+		"curve_medium_r"
+	],
+	"gates": [
+		{
+			"dir": 3,
+			"station": 0,
+			"which": "entrance",
+			"x": -1,
+			"y": -1
+		},
+		{
+			"dir": 3,
+			"station": 0,
+			"which": "exit",
+			"x": -1,
+			"y": -4
+		}
+	],
+	"high": 7,
+	"id": "wooden_coaster_picket_square",
+	"intensity": 264,
+	"laps": 1,
+	"lift": 50,
+	"load_rule": 2,
+	"low": 0,
+	"max_wait_s": 40,
+	"min_wait_s": 10,
+	"name": "Picket Square",
+	"nausea": 161,
+	"ride": "wooden_coaster",
+	"station_length": 6,
+	"stats": {
+		"airtime": 0,
+		"average_speed": 510,
+		"biggest_drop": 700,
+		"drops": 3,
+		"g_lateral": 59,
+		"g_vertical_max": 172,
+		"g_vertical_min": 49,
+		"inversions": 0,
+		"lap_time": 4456,
+		"length": 22727,
+		"max_height": 700,
+		"top_speed": 1186
+	},
+	"trains": 1
+}

@@ -1,0 +1,44 @@
+{
+	"id": "mini_golf",
+	"name": "Mini Golf",
+	"blurb": "A little putting course of odd, tricky holes. Easy to play, hard to win.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 2,
+	"build_cost": 300000,
+	"run_cost": 2000,
+	"excitement": 190,
+	"intensity": 30,
+	"nausea": 10,
+	"seats": 12,
+	"cycle_s": 180,
+	"mode": "walkthrough",
+	"duration_min": 0,
+	"duration_max": 0,
+	"duration_default": 0,
+	"reliability": 98,
+	"wear": 1,
+	"covered": false,
+	"breakdowns": [
+		"B2"
+	],
+	"research_tier": 1,
+	"model": "mini_golf",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Edging",
+		"Flags",
+		"Obstacles"
+	],
+	"extras": [
+		"lights",
+		"effects"
+	]
+}

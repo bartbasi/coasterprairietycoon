@@ -1,0 +1,49 @@
+{
+	"id": "music_box",
+	"name": "Music Box",
+	"blurb": "A dancer turns on a jewel box while cushions rise in waves.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 17,
+	"build_cost": 500000,
+	"run_cost": 4000,
+	"excitement": 338,
+	"intensity": 315,
+	"nausea": 173,
+	"small_riders": true,
+	"seats": 16,
+	"cycle_s": 100,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 94,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "music_box",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Box",
+		"Velvet",
+		"Gold",
+		"Pearl"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

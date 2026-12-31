@@ -1,0 +1,49 @@
+{
+	"id": "twisting_arm",
+	"name": "Twisting Arm",
+	"blurb": "A long arm with a seat pod at each end, turning over and over.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		3
+	],
+	"clearance": 16,
+	"build_cost": 1200000,
+	"run_cost": 10000,
+	"excitement": 500,
+	"intensity": 660,
+	"nausea": 650,
+	"small_riders": false,
+	"seats": 16,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "twisting_arm",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Arm",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

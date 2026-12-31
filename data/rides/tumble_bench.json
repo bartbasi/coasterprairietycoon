@@ -1,0 +1,49 @@
+{
+	"id": "tumble_bench",
+	"name": "Tumble Bench",
+	"blurb": "A long bench between two totem towers turns over and over.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		3
+	],
+	"clearance": 22,
+	"build_cost": 1900000,
+	"run_cost": 14500,
+	"excitement": 573,
+	"intensity": 621,
+	"nausea": 342,
+	"small_riders": false,
+	"seats": 28,
+	"cycle_s": 105,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 65,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "tumble_bench",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Totems",
+		"Bench",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

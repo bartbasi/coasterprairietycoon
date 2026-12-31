@@ -1,0 +1,19 @@
+{
+	"id": "west_wall_plank",
+	"name": "Rough Plank Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 1800,
+	"value": 2,
+	"clearance": 3,
+	"model": "west_wall_plank",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

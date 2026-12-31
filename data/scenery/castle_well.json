@@ -1,0 +1,16 @@
+{
+	"id": "castle_well",
+	"name": "Stone Well",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 8000,
+	"value": 4,
+	"clearance": 3,
+	"model": "castle_well",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

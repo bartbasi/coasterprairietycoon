@@ -1,0 +1,49 @@
+{
+	"id": "canyon_swing",
+	"name": "Canyon Swing",
+	"blurb": "Riders swing out between sandstone towers high above the gorge.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		9,
+		5
+	],
+	"clearance": 46,
+	"build_cost": 3450000,
+	"run_cost": 26000,
+	"excitement": 773,
+	"intensity": 699,
+	"nausea": 384,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 76,
+	"mode": "power",
+	"duration_min": 46,
+	"duration_max": 180,
+	"duration_default": 46,
+	"reliability": 85,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "canyon_swing",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Rock",
+		"Steel",
+		"Seats",
+		"Trim"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

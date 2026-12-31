@@ -1,0 +1,35 @@
+{
+	"id": "hot_chocolate_stall",
+	"name": "Hot Chocolate",
+	"blurb": "Hot chocolate. Quenches thirst, and sells best on cold days.",
+	"kind": "drink",
+	"phase": 4,
+	"build_cost": 100000,
+	"run_cost": 2000,
+	"item_name": "Hot chocolate",
+	"stock_cost": 100,
+	"base_price": 480,
+	"hunger": -80,
+	"thirst": -350,
+	"restroom": 150,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "cup",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 2,
+	"weather": "hot",
+	"model": "hot_chocolate_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning",
+		"Roof"
+	],
+	"recipes": [
+		"standard",
+		"sweet"
+	]
+}

@@ -1,0 +1,104 @@
+{
+	"id": "river_rapids",
+	"name": "River Rapids",
+	"blurb": "Round rafts spin down a rough river of rapids and waterfalls.",
+	"category": "water",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 6000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 150,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 91,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B4",
+		"B8"
+	],
+	"model": "river_rapids",
+	"model_params": {
+		"track_look": "rapids_channel",
+		"train_look": "raft",
+		"colors": [
+			"coral",
+			"sky",
+			"white"
+		],
+		"gate_look": "water"
+	},
+	"research_tier": 2,
+	"track": {
+		"fx": ["jets", "fog", "sound"],
+		"track_price": 4000,
+		"support_price": 80,
+		"max_height": 10,
+		"max_speed": 15,
+		"lift_min": 2,
+		"lift_max": 3,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 600,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"curve_small",
+			"curve_medium",
+			"chain_lift",
+			"station"
+		],
+		"families_research": [],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"small",
+			"medium"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 70000,
+		"seats_per_car": 8,
+		"seat_layout": "8 in a ring",
+		"trains_max": 10,
+		"trains_default": 4,
+		"a_e": 1,
+		"b_e": 1,
+		"a_i": 0.8,
+		"b_i": 1,
+		"a_n": 0.9,
+		"b_n": 1.1,
+		"no_dull_check": true,
+		"clearances": {
+			"above": 2,
+			"below": 0.5,
+			"side": 0
+		},
+		"drive": "current",
+		"drive_min": 2.5,
+		"drive_max": 3.5,
+		"spacing": 8,
+		"climb_max": 1
+	},
+	"paint_slots": [
+		"Channel",
+		"Rails",
+		"Supports",
+		"Rafts"
+	]
+}

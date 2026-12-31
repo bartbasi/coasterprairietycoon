@@ -1,0 +1,48 @@
+{
+	"id": "bumper_boats",
+	"name": "Bumper Boats",
+	"blurb": "Round motor boats that bump in their own pool.",
+	"category": "water",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 3,
+	"build_cost": 600000,
+	"run_cost": 5000,
+	"excitement": 220,
+	"intensity": 160,
+	"nausea": 80,
+	"seats": 10,
+	"cycle_s": 90,
+	"mode": "timed",
+	"duration_min": 60,
+	"duration_max": 180,
+	"duration_default": 60,
+	"reliability": 94,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6",
+		"B8"
+	],
+	"research_tier": 2,
+	"model": "bumper_boats",
+	"model_params": {
+		"gate_look": "water"
+	},
+	"paint_slots": [
+		"Pool edge",
+		"Bumpers",
+		"Trim",
+		"Boats"
+	],
+	"extras": [
+		"lights",
+		"seats",
+		"splash"
+	]
+}

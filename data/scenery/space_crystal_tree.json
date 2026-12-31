@@ -1,0 +1,16 @@
+{
+	"id": "space_crystal_tree",
+	"name": "Crystal Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 6000,
+	"value": 5,
+	"clearance": 8,
+	"model": "space_crystal_tree",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

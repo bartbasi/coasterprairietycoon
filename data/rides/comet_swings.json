@@ -1,0 +1,49 @@
+{
+	"id": "comet_swings",
+	"name": "Comet Swings",
+	"blurb": "Chair swings under a night sky crown that tips and turns.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 15,
+	"build_cost": 1300000,
+	"run_cost": 10000,
+	"excitement": 459,
+	"intensity": 402,
+	"nausea": 281,
+	"small_riders": false,
+	"seats": 32,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "comet_swings",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Canopy",
+		"Chairs",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

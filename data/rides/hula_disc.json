@@ -1,0 +1,49 @@
+{
+	"id": "hula_disc",
+	"name": "Hula Disc",
+	"blurb": "A flower disc wobbles round a smoking volcano. Riders sit in blossoms.",
+	"small_riders": false,
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 9,
+	"build_cost": 1050000,
+	"run_cost": 8000,
+	"excitement": 427,
+	"intensity": 379,
+	"nausea": 265,
+	"seats": 28,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 91,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "hula_disc",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Disc",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

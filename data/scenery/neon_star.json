@@ -1,0 +1,20 @@
+{
+	"id": "neon_star",
+	"name": "Neon Star",
+	"kind": "scenery",
+	"role": "neon",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 4500,
+	"value": 3,
+	"clearance": 3,
+	"face": true,
+	"model": "neon_star",
+	"model_params": {
+		"piece": "neon",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Board"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"id": "space_rocket",
+	"name": "Rocket on Its Pad",
+	"kind": "scenery",
+	"role": "",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 40000,
+	"value": 10,
+	"clearance": 3,
+	"model": "space_rocket",
+	"model_params": {
+		"piece": "prop",
+		"size": "2x2"
+	}
+}

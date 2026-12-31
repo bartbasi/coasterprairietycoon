@@ -1,0 +1,16 @@
+{
+	"id": "west_cactus",
+	"name": "Tall Cactus",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 2500,
+	"value": 3,
+	"clearance": 8,
+	"model": "west_cactus",
+	"model_params": {
+		"piece": "tree",
+		"size": "Q"
+	}
+}

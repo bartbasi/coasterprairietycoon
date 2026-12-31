@@ -1,0 +1,121 @@
+{
+	"id": "trapdoor_coaster",
+	"name": "Trapdoor Coaster",
+	"blurb": "A platform high up tips from flat to straight down, and the train falls through.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 12000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 85,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "trapdoor_coaster",
+	"model_params": {
+		"track_look": "trapdoor_rail",
+		"train_look": "trapdoor_car",
+		"colors": [
+			"rust",
+			"steel_dark",
+			"yellow"
+		]
+	},
+	"research_tier": 4,
+	"paint_slots": [
+		"Rails",
+		"Spine",
+		"Towers",
+		"Cars"
+	],
+	"track": {
+		"track_price": 6200,
+		"support_price": 130,
+		"max_height": 80,
+		"max_speed": 42,
+		"lift_min": 3,
+		"lift_max": 6,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1500,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"long_slope",
+			"steep_drop",
+			"vertical_slope",
+			"tilt",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"vertical_slope",
+			"tilt",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"tilt"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 2,
+		"cars_max": 4,
+		"cars_default": 3,
+		"car_price": 90000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 2,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 3.3,
+		"a_i": 1,
+		"b_i": 2.1,
+		"a_n": 1,
+		"b_n": 1.2,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	}
+}

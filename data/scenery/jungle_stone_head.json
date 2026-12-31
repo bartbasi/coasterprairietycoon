@@ -1,0 +1,16 @@
+{
+	"id": "jungle_stone_head",
+	"name": "Giant Stone Head",
+	"kind": "scenery",
+	"role": "",
+	"theme": "jungle",
+	"phase": 4,
+	"build_cost": 20000,
+	"value": 7,
+	"clearance": 3,
+	"model": "jungle_stone_head",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

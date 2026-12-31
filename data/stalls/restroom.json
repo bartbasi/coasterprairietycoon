@@ -1,0 +1,28 @@
+{
+	"id": "restroom",
+	"name": "Restrooms",
+	"blurb": "Guests who cannot find one get unhappy fast. Build them early.",
+	"kind": "restroom",
+	"phase": 2,
+	"build_cost": 120000,
+	"run_cost": 5000,
+	"item_name": "",
+	"stock_cost": 0,
+	"base_price": 0,
+	"hunger": 0,
+	"thirst": 0,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "",
+	"serve_s": 10,
+	"places": 4,
+	"clearance": 4,
+	"model": "restroom",
+	"model_params": {},
+	"paint_slots": [
+		"Walls",
+		"Roof"
+	]
+}

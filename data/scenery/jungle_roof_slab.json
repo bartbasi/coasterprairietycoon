@@ -1,0 +1,20 @@
+{
+	"id": "jungle_roof_slab",
+	"name": "Stone Slab Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "jungle",
+	"phase": 4,
+	"build_cost": 4000,
+	"value": 3,
+	"clearance": 4,
+	"over_path": true,
+	"model": "jungle_roof_slab",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

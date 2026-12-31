@@ -1,0 +1,16 @@
+{
+	"id": "fair_tree_cone",
+	"name": "Clipped Cone Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "fairground",
+	"phase": 3,
+	"build_cost": 4000,
+	"value": 4,
+	"clearance": 8,
+	"model": "fair_tree_cone",
+	"model_params": {
+		"piece": "tree",
+		"size": "Q"
+	}
+}

@@ -1,0 +1,45 @@
+{
+	"id": "fun_house",
+	"name": "Fun House",
+	"blurb": "A walk-through with moving floors, mirrors and a slide.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 8,
+	"build_cost": 450000,
+	"run_cost": 3500,
+	"excitement": 220,
+	"intensity": 140,
+	"nausea": 100,
+	"seats": 20,
+	"cycle_s": 90,
+	"mode": "walkthrough",
+	"duration_min": 0,
+	"duration_max": 0,
+	"duration_default": 0,
+	"reliability": 95,
+	"wear": 2,
+	"covered": true,
+	"breakdowns": [
+		"B2"
+	],
+	"research_tier": 1,
+	"model": "fun_house",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Face",
+		"Stripes",
+		"Trim",
+		"Roof"
+	],
+	"extras": [
+		"lights",
+		"effects"
+	]
+}

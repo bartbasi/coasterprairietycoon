@@ -1,0 +1,47 @@
+{
+	"id": "carousel",
+	"name": "Carousel",
+	"blurb": "Painted horses go round and up and down.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 2,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 7,
+	"build_cost": 450000,
+	"run_cost": 3000,
+	"excitement": 160,
+	"intensity": 40,
+	"nausea": 20,
+	"seats": 30,
+	"cycle_s": 100,
+	"mode": "timed",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 60,
+	"reliability": 97,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "carousel",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Canopy",
+		"Horses",
+		"Poles",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,49 @@
+{
+	"id": "storm_king",
+	"name": "Storm King",
+	"blurb": "A crowned storm giant whirls four crowns of riders in thunder.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		11,
+		11
+	],
+	"clearance": 64,
+	"build_cost": 4800000,
+	"run_cost": 36000,
+	"excitement": 880,
+	"intensity": 740,
+	"nausea": 407,
+	"small_riders": false,
+	"seats": 64,
+	"cycle_s": 150,
+	"mode": "power",
+	"duration_min": 90,
+	"duration_max": 180,
+	"duration_default": 120,
+	"reliability": 82,
+	"wear": 5,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "storm_king",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Cloud",
+		"Seats",
+		"Trim",
+		"Rock"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

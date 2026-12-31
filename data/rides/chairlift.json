@@ -1,0 +1,102 @@
+{
+	"id": "chairlift",
+	"name": "Chairlift",
+	"blurb": "Two-seat chairs float on a cable between stations. High, quiet and slow.",
+	"category": "transport",
+	"kind": "tracked",
+	"phase": 3,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 4000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "transport",
+	"duration_min": 1,
+	"duration_max": 1,
+	"duration_default": 1,
+	"reliability": 94,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B3",
+		"B4"
+	],
+	"model": "chairlift",
+	"model_params": {
+		"track_look": "cable",
+		"train_look": "chair",
+		"colors": [
+			"red",
+			"silver",
+			"white"
+		],
+		"gate_look": "garden"
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 3000,
+		"support_price": 120,
+		"max_height": 40,
+		"max_speed": 4,
+		"lift_min": 2,
+		"lift_max": 3,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 100,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"station",
+			"platform"
+		],
+		"families_research": [],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 15000,
+		"seats_per_car": 2,
+		"seat_layout": "1 row of 2",
+		"trains_max": 80,
+		"trains_default": 80,
+		"a_e": 1,
+		"b_e": 0.7,
+		"a_i": 0.5,
+		"b_i": 0.1,
+		"a_n": 0.3,
+		"b_n": 0,
+		"no_dull_check": true,
+		"clearances": {
+			"above": 1,
+			"below": 4,
+			"side": 0
+		},
+		"hang": true,
+		"line": true,
+		"drive": "powered",
+		"drive_min": 2,
+		"drive_max": 3,
+		"spacing": 9.5,
+		"curve_g": 0,
+		"climb_max": 2
+	},
+	"paint_slots": [
+		"Cable",
+		"Wheels",
+		"Towers",
+		"Chairs"
+	]
+}

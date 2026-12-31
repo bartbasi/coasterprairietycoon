@@ -1,0 +1,16 @@
+{
+	"id": "queue_mister",
+	"name": "Mister",
+	"kind": "path_item",
+	"role": "mister",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 35000,
+	"value": 0,
+	"clearance": 3,
+	"model": "queue_mister",
+	"model_params": {
+		"piece": "screen",
+		"size": "E"
+	}
+}

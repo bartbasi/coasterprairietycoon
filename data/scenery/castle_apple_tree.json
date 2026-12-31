@@ -1,0 +1,16 @@
+{
+	"id": "castle_apple_tree",
+	"name": "Apple Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 4500,
+	"value": 4,
+	"clearance": 8,
+	"model": "castle_apple_tree",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"id": "spooky_twisted_tree",
+	"name": "Twisted Bare Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 4000,
+	"value": 4,
+	"clearance": 8,
+	"model": "spooky_twisted_tree",
+	"model_params": {
+		"piece": "tree",
+		"size": "F"
+	}
+}

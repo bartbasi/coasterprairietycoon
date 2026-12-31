@@ -1,0 +1,45 @@
+{
+	"id": "circus_tent",
+	"name": "Circus Show Tent",
+	"blurb": "Acrobats and clowns under a big top. Covered.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		4,
+		4
+	],
+	"clearance": 10,
+	"build_cost": 650000,
+	"run_cost": 5500,
+	"excitement": 200,
+	"intensity": 50,
+	"nausea": 10,
+	"seats": 60,
+	"cycle_s": 240,
+	"mode": "show",
+	"duration_min": 240,
+	"duration_max": 480,
+	"duration_default": 240,
+	"reliability": 97,
+	"wear": 1,
+	"covered": true,
+	"breakdowns": [
+		"B2"
+	],
+	"research_tier": 2,
+	"model": "circus_tent",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Tent",
+		"Stripes",
+		"Flags",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects"
+	]
+}

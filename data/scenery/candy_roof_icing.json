@@ -1,0 +1,20 @@
+{
+	"id": "candy_roof_icing",
+	"name": "Icing Roof",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 3500,
+	"value": 3,
+	"clearance": 4,
+	"over_path": true,
+	"model": "candy_roof_icing",
+	"model_params": {
+		"piece": "roof",
+		"size": "F"
+	},
+	"paint_slots": [
+		"Roof"
+	]
+}

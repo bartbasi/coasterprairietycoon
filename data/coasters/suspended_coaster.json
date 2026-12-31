@@ -1,0 +1,111 @@
+{
+	"id": "suspended_coaster",
+	"name": "Swinging Suspended Coaster",
+	"blurb": "Cars hang below the rail and swing out in the turns.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 8000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 89,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "suspended_coaster",
+	"model_params": {
+		"track_look": "inverted",
+		"train_look": "suspended",
+		"colors": [
+			"teal",
+			"white",
+			"orange"
+		],
+		"car_motion": "swing"
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 5000,
+		"support_price": 130,
+		"max_height": 36,
+		"max_speed": 28,
+		"lift_min": 3,
+		"lift_max": 5,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1000,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"s_bend",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo",
+			"long_slope"
+		],
+		"families_research": [
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 3,
+		"cars_max": 8,
+		"cars_default": 6,
+		"car_price": 55000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 3,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 1.2,
+		"a_i": 0.85,
+		"b_i": 0,
+		"a_n": 1,
+		"b_n": 0.1,
+		"clearances": {
+			"above": 1,
+			"below": 4,
+			"side": 0
+		},
+		"hang": true,
+		"swing": true
+	},
+	"train_styles": [
+		"suspended",
+		"inverted"
+	]
+}

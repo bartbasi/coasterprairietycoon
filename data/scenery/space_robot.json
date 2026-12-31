@@ -1,0 +1,16 @@
+{
+	"id": "space_robot",
+	"name": "Robot Statue",
+	"kind": "scenery",
+	"role": "",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 9000,
+	"value": 5,
+	"clearance": 3,
+	"model": "space_robot",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

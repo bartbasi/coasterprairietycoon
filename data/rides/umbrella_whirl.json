@@ -1,0 +1,49 @@
+{
+	"id": "umbrella_whirl",
+	"name": "Umbrella Whirl",
+	"blurb": "Striped umbrellas lean out and twirl round a fountain of glass.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 8,
+	"build_cost": 450000,
+	"run_cost": 3500,
+	"excitement": 322,
+	"intensity": 303,
+	"nausea": 212,
+	"small_riders": false,
+	"seats": 16,
+	"cycle_s": 100,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 110,
+	"duration_default": 70,
+	"reliability": 93,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "umbrella_whirl",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Umbrellas",
+		"Cream",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

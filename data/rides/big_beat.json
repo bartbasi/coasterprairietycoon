@@ -1,0 +1,49 @@
+{
+	"id": "big_beat",
+	"name": "Big Beat",
+	"blurb": "Sit on a drum head that jumps to the beat while the cymbals crash.",
+	"small_riders": false,
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		4
+	],
+	"clearance": 10,
+	"build_cost": 1000000,
+	"run_cost": 7500,
+	"excitement": 435,
+	"intensity": 385,
+	"nausea": 154,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 91,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "big_beat",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Drums",
+		"Heads",
+		"Trim",
+		"Stage"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

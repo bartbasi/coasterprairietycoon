@@ -1,0 +1,17 @@
+{
+	"id": "lighthouse",
+	"name": "Lighthouse",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 70000,
+	"value": 10,
+	"clearance": 11,
+	"model": "lighthouse",
+	"model_params": {
+		"anim": "lighthouse",
+		"piece": "prop",
+		"size": "F"
+	}
+}

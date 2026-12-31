@@ -1,0 +1,20 @@
+{
+	"id": "signpost",
+	"name": "Signpost",
+	"kind": "path_item",
+	"role": "signpost",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 3000,
+	"value": 1,
+	"clearance": 3,
+	"model": "signpost",
+	"model_params": {
+		"piece": "signpost",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Post",
+		"Arrows"
+	]
+}

@@ -1,0 +1,49 @@
+{
+	"id": "whirlwind_tower",
+	"name": "Whirlwind Tower",
+	"blurb": "A ring of riders climbs a twisted tower, tips its seats and spins down",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 55,
+	"build_cost": 2850000,
+	"run_cost": 21500,
+	"excitement": 707,
+	"intensity": 673,
+	"nausea": 370,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 80,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 150,
+	"duration_default": 40,
+	"reliability": 86,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "whirlwind_tower",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Funnel",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

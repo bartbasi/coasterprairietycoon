@@ -1,0 +1,20 @@
+{
+	"id": "castle_edge_eave",
+	"name": "Parapet Trim",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 1600,
+	"value": 1,
+	"clearance": 1,
+	"model": "castle_edge_eave",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"cap": true,
+	"paint_slots": [
+		"Trim"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"id": "rowing_boat",
+	"name": "Rowing Boat",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 4000,
+	"value": 2,
+	"clearance": 1,
+	"model": "rowing_boat",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

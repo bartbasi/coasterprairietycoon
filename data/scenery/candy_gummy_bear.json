@@ -1,0 +1,16 @@
+{
+	"id": "candy_gummy_bear",
+	"name": "Gummy Bear Statue",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 6000,
+	"value": 4,
+	"clearance": 3,
+	"model": "candy_gummy_bear",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

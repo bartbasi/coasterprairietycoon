@@ -1,0 +1,52 @@
+# Godot cache and generated Android project. Godot keeps export credentials in .godot/export_credentials.cfg.
+.godot/
+/android/
+
+# Build output
+/build/
+*.apk
+*.aab
+*.idsig
+*.exe
+*.pck
+
+# Signing keys and export credentials never go in git
+*.keystore
+*-password.txt
+*.jks
+*.p12
+*.pfx
+*.pk8
+*.pem
+*.key
+*.password
+*.csr
+keystore.properties
+export_credentials.cfg
+
+# Local Claude Code settings and agent worktrees
+.claude/settings.local.json
+.claude/worktrees/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Soak, benchmark and bot raw output. Reports in docs/ keep the seeds that rebuild it.
+/docs/soak/raw/
+/docs/bench/raw/
+
+# The owner's kickoff prompt as he dropped it in the folder. docs/BRIEF.md is the tracked copy.
+/COASTER_KICKOFF_PROMPT.md
+
+# Pictures the capture tools write. They are made again in seconds.
+/docs/art/beta/
+/docs/art/bench/
+/docs/art/crowd/
+/docs/art/designs/
+/docs/art/front_door/
+/docs/art/land/
+/docs/art/moments/
+/docs/art/park_look/
+/docs/art/trains/

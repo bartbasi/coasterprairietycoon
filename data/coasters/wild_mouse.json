@@ -1,0 +1,107 @@
+{
+	"id": "wild_mouse",
+	"name": "Wild Mouse",
+	"blurb": "Single cars whip round tight hairpins that seem to end in midair.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 5000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "wild_mouse",
+	"model_params": {
+		"track_look": "mouse",
+		"train_look": "mouse_car",
+		"colors": [
+			"pink",
+			"white",
+			"royal"
+		]
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 3000,
+		"support_price": 80,
+		"max_height": 20,
+		"max_speed": 21,
+		"lift_min": 2,
+		"lift_max": 4,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 800,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_tight",
+			"curve_small",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"curve_tight",
+			"block_brakes"
+		],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"tight",
+			"small"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 45000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 10,
+		"trains_default": 4,
+		"a_e": 1.1,
+		"b_e": 1,
+		"a_i": 1.0,
+		"b_i": 0.6,
+		"a_n": 1.0,
+		"b_n": 0.5,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"paint_slots": [
+		"Track",
+		"Rails",
+		"Supports",
+		"Cars"
+	]
+}

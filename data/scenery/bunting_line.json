@@ -1,0 +1,17 @@
+{
+	"id": "bunting_line",
+	"name": "Bunting Line",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 2500,
+	"value": 2,
+	"clearance": 4,
+	"model": "bunting_line",
+	"model_params": {
+		"anim": "bunting",
+		"piece": "fence",
+		"size": "E"
+	}
+}

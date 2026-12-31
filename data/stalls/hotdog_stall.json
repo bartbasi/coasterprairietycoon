@@ -1,0 +1,34 @@
+{
+	"id": "hotdog_stall",
+	"name": "Hot Dogs",
+	"blurb": "Hot dogs with mustard. Filling, a little salty, easy to eat in a queue.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 100000,
+	"run_cost": 2000,
+	"item_name": "Hot dog",
+	"stock_cost": 160,
+	"base_price": 560,
+	"hunger": -400,
+	"thirst": 120,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": true,
+	"container": "wrapper",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "hotdog_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"salty",
+		"big"
+	]
+}

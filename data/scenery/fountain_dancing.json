@@ -1,0 +1,17 @@
+{
+	"id": "fountain_dancing",
+	"name": "Dancing Fountain",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 90000,
+	"value": 11,
+	"clearance": 4,
+	"model": "fountain_dancing",
+	"model_params": {
+		"anim": "fountain",
+		"piece": "fountain",
+		"size": "F"
+	}
+}

@@ -1,0 +1,47 @@
+{
+	"id": "spinning_cups",
+	"name": "Spinning Cups",
+	"blurb": "Riders spin their own cup as fast as they dare. Dizzy is the point.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 2,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 4,
+	"build_cost": 400000,
+	"run_cost": 3000,
+	"excitement": 200,
+	"intensity": 240,
+	"nausea": 320,
+	"seats": 24,
+	"cycle_s": 100,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 60,
+	"reliability": 95,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "spinning_cups",
+	"model_params": {
+		"gate_look": "circus"
+	},
+	"paint_slots": [
+		"Cups",
+		"Saucers",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

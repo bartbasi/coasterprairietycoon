@@ -1,0 +1,16 @@
+{
+	"id": "candy_lollipop",
+	"name": "Giant Lollipop",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 4500,
+	"value": 4,
+	"clearance": 3,
+	"model": "candy_lollipop",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

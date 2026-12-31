@@ -1,0 +1,46 @@
+{
+	"id": "cinema_3d",
+	"name": "3D Cinema",
+	"blurb": "A film that leaps off the screen at you. Covered, so it fills in rain.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 8,
+	"build_cost": 700000,
+	"run_cost": 5000,
+	"excitement": 240,
+	"intensity": 100,
+	"nausea": 120,
+	"seats": 40,
+	"cycle_s": 150,
+	"mode": "show",
+	"duration_min": 150,
+	"duration_max": 300,
+	"duration_default": 150,
+	"reliability": 96,
+	"wear": 1,
+	"covered": true,
+	"breakdowns": [
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "cinema_3d",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Walls",
+		"Roof",
+		"Trim",
+		"Sign"
+	],
+	"extras": [
+		"lights",
+		"effects"
+	]
+}

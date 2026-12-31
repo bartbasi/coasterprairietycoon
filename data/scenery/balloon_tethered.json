@@ -1,0 +1,17 @@
+{
+	"id": "balloon_tethered",
+	"name": "Tethered Balloon",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 90000,
+	"value": 9,
+	"clearance": 12,
+	"model": "balloon_tethered",
+	"model_params": {
+		"anim": "balloon",
+		"piece": "prop",
+		"size": "2x2"
+	}
+}

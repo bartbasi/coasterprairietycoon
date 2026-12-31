@@ -1,0 +1,16 @@
+{
+	"id": "hedge",
+	"name": "Hedge",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 2,
+	"build_cost": 1200,
+	"value": 1,
+	"clearance": 2,
+	"model": "hedge",
+	"model_params": {
+		"piece": "plant",
+		"size": "E"
+	}
+}

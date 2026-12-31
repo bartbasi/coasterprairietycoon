@@ -1,0 +1,33 @@
+{
+	"id": "fries_stall",
+	"name": "Fries",
+	"blurb": "Salted fries in a box. Filling, and they make guests thirsty.",
+	"kind": "food",
+	"phase": 2,
+	"build_cost": 100000,
+	"run_cost": 2000,
+	"item_name": "Fries",
+	"stock_cost": 100,
+	"base_price": 440,
+	"hunger": -300,
+	"thirst": 220,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": true,
+	"container": "box",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "fries_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"salty"
+	]
+}

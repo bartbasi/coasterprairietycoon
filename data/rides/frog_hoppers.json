@@ -1,0 +1,49 @@
+{
+	"id": "frog_hoppers",
+	"name": "Lily Pad Leap",
+	"blurb": "Eight little frogs leap and croak round one giant grinning frog.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		2,
+		2
+	],
+	"clearance": 9,
+	"build_cost": 300000,
+	"run_cost": 2500,
+	"excitement": 290,
+	"intensity": 280,
+	"nausea": 112,
+	"small_riders": false,
+	"seats": 8,
+	"cycle_s": 60,
+	"mode": "power",
+	"duration_min": 30,
+	"duration_max": 100,
+	"duration_default": 30,
+	"reliability": 93,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 1,
+	"model": "frog_hoppers",
+	"model_params": {
+		"gate_look": "water"
+	},
+	"paint_slots": [
+		"Frogs",
+		"Pads",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

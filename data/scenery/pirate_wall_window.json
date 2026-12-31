@@ -1,0 +1,19 @@
+{
+	"id": "pirate_wall_window",
+	"name": "Stern Window Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 4,
+	"build_cost": 2600,
+	"value": 2,
+	"clearance": 3,
+	"model": "pirate_wall_window",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

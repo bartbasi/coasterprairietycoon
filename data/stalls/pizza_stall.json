@@ -1,0 +1,33 @@
+{
+	"id": "pizza_stall",
+	"name": "Pizza",
+	"blurb": "A filling slice of pizza, folded and eaten on the way to the next ride.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 130000,
+	"run_cost": 2500,
+	"item_name": "Pizza slice",
+	"stock_cost": 180,
+	"base_price": 600,
+	"hunger": -450,
+	"thirst": 60,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "box",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "pizza_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"big"
+	]
+}

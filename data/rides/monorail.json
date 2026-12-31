@@ -1,0 +1,105 @@
+{
+	"id": "monorail",
+	"name": "Monorail",
+	"blurb": "Sleek cars glide along a raised beam with the park spread out below.",
+	"category": "transport",
+	"kind": "tracked",
+	"phase": 3,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 6000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "transport",
+	"duration_min": 1,
+	"duration_max": 1,
+	"duration_default": 1,
+	"reliability": 94,
+	"wear": 2,
+	"covered": false,
+	"breakdowns": [
+		"B2",
+		"B3"
+	],
+	"model": "monorail",
+	"model_params": {
+		"track_look": "monorail_beam",
+		"train_look": "monorail",
+		"colors": [
+			"white",
+			"royal",
+			"magenta"
+		],
+		"gate_look": "space"
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 3500,
+		"support_price": 100,
+		"max_height": 24,
+		"max_speed": 11,
+		"lift_min": 2,
+		"lift_max": 3,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1000,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"station",
+			"platform"
+		],
+		"families_research": [],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 2,
+		"cars_max": 6,
+		"cars_default": 3,
+		"car_price": 90000,
+		"seats_per_car": 8,
+		"seat_layout": "4 rows of 2",
+		"trains_max": 3,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 0.5,
+		"a_i": 0.5,
+		"b_i": 0,
+		"a_n": 0.4,
+		"b_n": 0,
+		"no_dull_check": true,
+		"clearances": {
+			"above": 1,
+			"below": 3,
+			"side": 0
+		},
+		"drive": "powered",
+		"drive_min": 3,
+		"drive_max": 10,
+		"spacing": 12,
+		"curve_g": 0.3,
+		"hang": false
+	},
+	"paint_slots": [
+		"Beam",
+		"Rails",
+		"Supports",
+		"Train"
+	]
+}

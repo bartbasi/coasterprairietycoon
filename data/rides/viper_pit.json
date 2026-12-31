@@ -1,0 +1,49 @@
+{
+	"id": "viper_pit",
+	"name": "Viper Pit",
+	"blurb": "Five vipers rise from a stone pit and whip riders round each other.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		6,
+		6
+	],
+	"clearance": 16,
+	"build_cost": 2500000,
+	"run_cost": 19000,
+	"excitement": 667,
+	"intensity": 657,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 30,
+	"cycle_s": 104,
+	"mode": "power",
+	"duration_min": 74,
+	"duration_max": 180,
+	"duration_default": 74,
+	"reliability": 87,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "viper_pit",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Vipers",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

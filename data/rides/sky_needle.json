@@ -1,0 +1,49 @@
+{
+	"id": "sky_needle",
+	"name": "Sky Needle",
+	"blurb": "Two rings climb a needle above the clouds, one climbs and one drops.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		7,
+		7
+	],
+	"clearance": 112,
+	"build_cost": 5750000,
+	"run_cost": 43000,
+	"excitement": 867,
+	"intensity": 735,
+	"nausea": 294,
+	"small_riders": false,
+	"seats": 36,
+	"cycle_s": 108,
+	"mode": "power",
+	"duration_min": 78,
+	"duration_max": 180,
+	"duration_default": 78,
+	"reliability": 83,
+	"wear": 5,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "sky_needle",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Needle",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

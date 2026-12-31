@@ -1,0 +1,43 @@
+{
+	"id": "hedge_maze",
+	"name": "Hedge Maze",
+	"blurb": "A maze of tall hedges round a little gazebo. Getting lost is the fun.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		5
+	],
+	"clearance": 2,
+	"build_cost": 250000,
+	"run_cost": 1000,
+	"excitement": 180,
+	"intensity": 40,
+	"nausea": 10,
+	"seats": 20,
+	"cycle_s": 60,
+	"mode": "walkthrough",
+	"duration_min": 0,
+	"duration_max": 0,
+	"duration_default": 0,
+	"reliability": 99,
+	"wear": 1,
+	"covered": false,
+	"breakdowns": [
+		"B2"
+	],
+	"research_tier": 1,
+	"model": "hedge_maze",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Edging",
+		"Gazebo"
+	],
+	"extras": [
+		"lights",
+		"effects"
+	]
+}

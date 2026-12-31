@@ -1,0 +1,16 @@
+{
+	"id": "pirate_anchor",
+	"name": "Anchor",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 4,
+	"build_cost": 4000,
+	"value": 3,
+	"clearance": 3,
+	"model": "pirate_anchor",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

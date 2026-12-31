@@ -1,0 +1,49 @@
+{
+	"id": "great_pendulum",
+	"name": "Great Pendulum",
+	"blurb": "A giant swinging arm with a round spinning gondola at its end.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		6,
+		6
+	],
+	"clearance": 26,
+	"build_cost": 2200000,
+	"run_cost": 16000,
+	"excitement": 600,
+	"intensity": 740,
+	"nausea": 620,
+	"small_riders": false,
+	"seats": 40,
+	"cycle_s": 150,
+	"mode": "power",
+	"duration_min": 90,
+	"duration_max": 180,
+	"duration_default": 120,
+	"reliability": 85,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "great_pendulum",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Base",
+		"Frame",
+		"Trim",
+		"Arm"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

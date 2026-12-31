@@ -1,0 +1,123 @@
+{
+	"id": "standup_coaster",
+	"name": "Stand-up Coaster",
+	"blurb": "Riders stand in the cars through loops and rolls.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 9000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 87,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "standup_coaster",
+	"model_params": {
+		"track_look": "steel_tube",
+		"train_look": "stand_up",
+		"colors": [
+			"coral",
+			"navy",
+			"sky"
+		]
+	},
+	"research_tier": 3,
+	"track": {
+		"track_price": 5200,
+		"support_price": 100,
+		"max_height": 44,
+		"max_speed": 31,
+		"lift_min": 3,
+		"lift_max": 6,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1200,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"vertical_loop",
+			"corkscrew",
+			"inline_roll",
+			"half_loop",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo",
+			"long_slope"
+		],
+		"families_research": [
+			"helix",
+			"corkscrew",
+			"inline_roll",
+			"half_loop",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"vertical_loop"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 4,
+		"cars_max": 8,
+		"cars_default": 6,
+		"car_price": 60000,
+		"seats_per_car": 4,
+		"seat_layout": "1 row of 4",
+		"trains_max": 3,
+		"trains_default": 1,
+		"a_e": 1,
+		"b_e": 0.2,
+		"a_i": 1,
+		"b_i": 0.5,
+		"a_n": 1.05,
+		"b_n": 0.4,
+		"clearances": {
+			"above": 3.5,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"train_styles": [
+		"stand_up",
+		"sleek"
+	]
+}

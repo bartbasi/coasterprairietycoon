@@ -1,0 +1,29 @@
+{
+	"id": "sunglasses_shop",
+	"name": "Sunglasses",
+	"blurb": "Sunglasses. They sell best when the sun is out.",
+	"kind": "shop",
+	"phase": 4,
+	"build_cost": 90000,
+	"run_cost": 1500,
+	"item_name": "Sunglasses",
+	"stock_cost": 300,
+	"base_price": 1000,
+	"hunger": 0,
+	"thirst": 0,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 0,
+	"salty": false,
+	"container": "",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 2,
+	"model": "sunglasses_shop",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	]
+}

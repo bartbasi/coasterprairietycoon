@@ -1,0 +1,340 @@
+{
+	"id": "s12_frostline_lodge",
+	"name": "Frostline Lodge",
+	"blurb": "A mountain valley with a cold lake and a stream from the snowy slopes. Winters are long, so covered rides and hot drinks get you through, and coasters can tunnel under the mountains. Pay off the loan without letting the crowds drift away.",
+	"difficulty": 4,
+	"map_size": [96, 96],
+	"map": {
+		"base": 14,
+		"hills": [
+			{"x": -30, "y": -30, "r": 60, "h": 44},
+			{"x": -10, "y": 126, "r": 60, "h": 44},
+			{"x": 10, "y": -30, "r": 60, "h": 44},
+			{"x": 30, "y": 126, "r": 60, "h": 44},
+			{"x": 50, "y": -30, "r": 60, "h": 44},
+			{"x": 70, "y": 126, "r": 60, "h": 44},
+			{"x": 90, "y": -30, "r": 60, "h": 44},
+			{"x": 110, "y": 126, "r": 60, "h": 44},
+			{"x": 16, "y": -1, "r": 8, "h": 14},
+			{"x": 46, "y": -3, "r": 9, "h": 16},
+			{"x": 80, "y": -1, "r": 7, "h": 12},
+			{"x": 26, "y": 97, "r": 7, "h": 12},
+			{"x": 60, "y": 99, "r": 9, "h": 16},
+			{"x": 90, "y": 97, "r": 8, "h": 14},
+			{"x": 68, "y": 48, "r": 9, "h": -6},
+			{"x": 62, "y": 51, "r": 5, "h": -4},
+			{"x": 74, "y": 45, "r": 5, "h": -4},
+			{"x": 66, "y": 43, "r": 4, "h": -3},
+			{"x": 71, "y": 53, "r": 4, "h": -3},
+			{"x": 30, "y": 36, "r": 6, "h": 4},
+			{"x": 44, "y": 62, "r": 6, "h": 4},
+			{"x": 83, "y": 58, "r": 3, "h": 6}
+		],
+		"water": [
+			{"level": 13, "ellipse": [68, 48, 12, 10], "wander": 1, "seed": 1219},
+			{
+				"level": 13,
+				"line": [
+					[57, 13, 2], [58, 20, 2], [60, 27, 2], [62, 33, 2], [65, 39, 2], [66, 43, 2]
+				],
+				"wander": 1,
+				"seed": 1240
+			}
+		],
+		"owned": [8, 24, 87, 71],
+		"gate": {
+			"x": 8,
+			"y": 48,
+			"dir": 3
+		},
+		"road_from": [0, 48],
+		"trees": [
+			{"def": "tree_pine", "count": 320, "seed": 1212, "inside_owned": false},
+			{"def": "tree_birch", "count": 30, "seed": 1214, "inside_owned": false}
+		],
+		"start_path": [
+			[9, 48], [10, 48], [11, 48], [12, 48], [13, 48], [14, 48], [15, 48], [16, 48], [17, 48], [18, 48], [19, 48], [20, 48],
+			[21, 48], [22, 48], [22, 47], [22, 46], [22, 45], [22, 44], [22, 43], [22, 42], [22, 49], [22, 50], [22, 51], [22, 52],
+			[22, 53], [22, 54]
+		],
+		"paint": [
+			{
+				"paint": "short_grass",
+				"line": [
+					[-8, 3, 18], [30, 4, 20], [60, 3, 18], [104, 4, 20]
+				],
+				"wander": 3,
+				"seed": 1221
+			},
+			{
+				"paint": "short_grass",
+				"line": [
+					[-8, 93, 18], [30, 92, 20], [60, 93, 18], [104, 92, 20]
+				],
+				"wander": 3,
+				"seed": 1222
+			},
+			{"paint": "rock", "ellipse": [16, -1, 5, 4], "wander": 3, "seed": 1230},
+			{"paint": "rock", "ellipse": [46, -3, 5, 4], "wander": 3, "seed": 1231},
+			{"paint": "rock", "ellipse": [80, -1, 5, 4], "wander": 3, "seed": 1232},
+			{"paint": "rock", "ellipse": [26, 97, 5, 4], "wander": 3, "seed": 1233},
+			{"paint": "rock", "ellipse": [60, 99, 5, 4], "wander": 3, "seed": 1234},
+			{"paint": "rock", "ellipse": [90, 97, 5, 4], "wander": 3, "seed": 1235},
+			{"paint": "rock", "ellipse": [83, 58, 2, 2], "wander": 1, "seed": 1241}
+		],
+		"seed": 1212,
+		"scatter": [
+			{"def": "tree_pine", "area": [0, 46, 7, 46], "density": 90, "path_gap": 1},
+			{"def": "tree_pine", "area": [0, 50, 7, 50], "density": 90, "path_gap": 1},
+			{
+				"mix": [
+					["tree_pine", 4], ["tree_birch", 2], ["rock_small", 1]
+				],
+				"ellipse": [2, 38, 4, 7],
+				"density": 60,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["tree_pine", 4], ["tree_birch", 2], ["rock_small", 1]
+				],
+				"ellipse": [2, 58, 4, 7],
+				"density": 60,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			},
+			{
+				"mix": [
+					["tree_pine", 4], ["tree_birch", 1], ["rock_small", 1]
+				],
+				"ellipse": [30, 36, 4, 3],
+				"density": 55,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1242
+			},
+			{
+				"mix": [
+					["tree_pine", 4], ["tree_birch", 1], ["rock_small", 1]
+				],
+				"ellipse": [44, 62, 4, 3],
+				"density": 55,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1243
+			},
+			{
+				"mix": [
+					["tree_pine", 4], ["tree_birch", 1], ["rock_small", 1]
+				],
+				"ellipse": [84, 32, 4, 3],
+				"density": 55,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1244
+			},
+			{
+				"mix": [
+					["tree_pine", 4], ["tree_birch", 1], ["rock_small", 1]
+				],
+				"ellipse": [16, 64, 3, 3],
+				"density": 55,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1245
+			},
+			{
+				"mix": [
+					["tree_pine", 4], ["tree_birch", 1], ["rock_small", 1]
+				],
+				"ellipse": [50, 30, 3, 2],
+				"density": 55,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1246
+			},
+			{
+				"mix": [
+					["rock_large", 2], ["rock_small", 1], ["tree_pine", 1]
+				],
+				"ellipse": [83, 58, 3, 3],
+				"density": 50,
+				"wander": 1,
+				"seed": 1247
+			},
+			{
+				"mix": [
+					["tree_birch", 2], ["reeds", 2], ["rock_small", 1]
+				],
+				"line": [
+					[59, 25, 4], [62, 33, 4], [65, 40, 4]
+				],
+				"density": 25,
+				"water_gap": 0,
+				"seed": 1248
+			}
+		],
+		"terraces": [
+			{
+				"z": 20,
+				"line": [
+					[-6, 15, 6], [0, 15, 6], [6, 15, 6], [12, 15, 6], [18, 15, 4], [24, 15, 4], [30, 16, 5], [36, 15, 4], [42, 15, 4], [48, 15, 6], [54, 15, 6], [60, 15, 6],
+					[66, 16, 5], [72, 15, 4], [78, 16, 5], [84, 15, 5], [90, 15, 7], [96, 14, 6], [102, 14, 6]
+				],
+				"wander": 1,
+				"seed": 1240
+			},
+			{
+				"z": 30,
+				"line": [
+					[-6, 8, 5], [0, 8, 5], [6, 7, 4], [12, 8, 3], [18, 8, 4], [24, 8, 4], [30, 9, 5], [36, 8, 4], [42, 8, 5], [48, 7, 4], [54, 7, 4], [60, 8, 5],
+					[66, 8, 4], [72, 9, 5], [78, 8, 4], [84, 7, 4], [90, 6, 6], [96, 4, 6], [102, 4, 6]
+				],
+				"wander": 1,
+				"seed": 1241
+			},
+			{
+				"z": 42,
+				"line": [
+					[-6, 2, 3], [0, 2, 3], [6, 1, 2], [12, 4, 1], [18, 4, 2], [24, 2, 4], [30, 3, 3], [36, 2, 4], [42, 3, 2], [48, 4, 1], [54, 1, 2], [60, 2, 3],
+					[66, 2, 4], [72, 3, 3], [78, 4, 1], [84, 3, 2], [90, 1, 1], [96, 0, 1], [102, 0, 1]
+				],
+				"wander": 1,
+				"seed": 1242
+			},
+			{
+				"z": 20,
+				"line": [
+					[-6, 81, 6], [0, 81, 6], [6, 81, 5], [12, 81, 4], [18, 81, 5], [24, 82, 5], [30, 82, 7], [36, 82, 5], [42, 81, 5], [48, 81, 4], [54, 81, 5], [60, 81, 6],
+					[66, 81, 6], [72, 81, 6], [78, 81, 4], [84, 81, 4], [90, 81, 5], [96, 81, 4], [102, 81, 4]
+				],
+				"wander": 1,
+				"seed": 1243
+			},
+			{
+				"z": 30,
+				"line": [
+					[-6, 89, 5], [0, 89, 5], [6, 88, 4], [12, 88, 5], [18, 88, 4], [24, 89, 4], [30, 89, 5], [36, 89, 4], [42, 88, 4], [48, 88, 5], [54, 88, 4], [60, 89, 5],
+					[66, 89, 4], [72, 90, 5], [78, 89, 5], [84, 88, 4], [90, 88, 5], [96, 88, 4], [102, 88, 4]
+				],
+				"wander": 1,
+				"seed": 1244
+			},
+			{
+				"z": 42,
+				"line": [
+					[-6, 95, 3], [0, 95, 3], [6, 94, 4], [12, 94, 3], [18, 95, 3], [24, 93, 2], [30, 93, 2], [36, 95, 3], [42, 95, 3], [48, 94, 3], [54, 93, 2], [60, 93, 1],
+					[66, 94, 3], [72, 95, 2], [78, 95, 3], [84, 92, 2], [90, 92, 1], [96, 92, 2], [102, 92, 2]
+				],
+				"wander": 1,
+				"seed": 1245
+			},
+			{
+				"z": 12,
+				"line": [
+					[57, 13, 2], [58, 20, 2], [60, 27, 2], [62, 33, 2], [65, 39, 2], [66, 43, 2]
+				],
+				"slope": 1,
+				"wander": 1,
+				"seed": 1240
+			}
+		]
+	},
+	"start_month": 2,
+	"climate": "highland",
+	"cash": 3000000,
+	"loan": 800000,
+	"max_loan": 2400000,
+	"loan_rate": 800,
+	"guest_cash_min": 8000,
+	"guest_cash_max": 20000,
+	"admission": "both",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": true,
+	"night": true,
+	"gardens": true,
+	"groups": true,
+	"underground": true,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "bobsled_coaster", "mine_train", "wooden_coaster", "chairlift", "observation_tower", "carousel", "spinning_cups", "cinema_3d", "haunted_house", "coffee_stall", "hot_chocolate_stall", "noodle_stall", "pretzel_stall", "soft_drink_stall", "info_kiosk", "first_aid", "theme_castle", "ice_swan", "snow_sleds", "toboggan_run", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["hybrid_coaster", "thunder_claw", "story_ride", "clockwork_whirl", "motion_simulator", "circus_tent", "comet_swings", "outrider_coaster", "ice_breaker", "bumper_cars", "trapdoor_coaster", "spin_drum", "super_hybrid", "cash_machine", "tshirt_shop", "plush_shop", "helix", "block_brakes", "inline_roll", "half_loop", "theme_spooky", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "stage_small", "windmill_farm", "lighthouse", "clock_tower", "balloon_tethered", "fountain_dancing", "on_ride_photo", "photo_booth"],
+	"objective": {
+		"kind": "repay_loan",
+		"guests": 160,
+		"deadline_months": 46,
+		"text": "Pay off the whole loan while 160 or more guests are in the park, by the end of December, Year 4."
+	},
+	"milestones": [
+		{"kind": "monthly_profit", "target": 100, "months": [11, 0, 1], "text": "Make a profit in a winter month."},
+		{"kind": "loan_repaid", "target": 300000, "text": "Repay $3,000 of the loan."},
+		{"kind": "loan_repaid", "target": 600000, "text": "Repay $6,000 of the loan."},
+		{"kind": "guests", "target": 120, "text": "Reach 120 guests in the park."},
+		{"kind": "open_ride_type", "target": 1, "def": "chairlift", "text": "Open a chairlift up the valley side."}
+	],
+	"existing": {
+		"items": [
+			{"def": "lamp", "edge": 0, "x": 13, "y": 48},
+			{"def": "lamp", "edge": 2, "x": 20, "y": 48}
+		],
+		"scenery": [
+			{"def": "castle_well", "x": 13, "y": 47, "rot": 0},
+			{"def": "spooky_lantern", "x": 11, "y": 47, "rot": 0},
+			{"def": "spooky_lantern", "x": 15, "y": 47, "rot": 0},
+			{"def": "tree_pine", "x": 10, "y": 43, "rot": 0},
+			{"def": "tree_pine", "x": 12, "y": 42, "rot": 0},
+			{"def": "tree_pine", "x": 15, "y": 42, "rot": 0},
+			{"def": "tree_pine", "x": 17, "y": 44, "rot": 0},
+			{"def": "rock_small", "x": 17, "y": 46, "rot": 0},
+			{"def": "ice_swan", "x": 13, "y": 50, "rot": 0},
+			{"def": "castle_wall_slit", "x": 15, "y": 48, "side": 2},
+			{"def": "castle_wall_gate", "x": 16, "y": 48, "side": 2},
+			{"def": "castle_wall_slit", "x": 17, "y": 48, "side": 2},
+			{"def": "castle_wall_timber", "x": 18, "y": 48, "side": 2},
+			{"def": "castle_wall_timber", "x": 19, "y": 49, "side": 3},
+			{"def": "castle_wall_slit", "x": 19, "y": 50, "side": 3},
+			{"def": "castle_wall_timber", "x": 19, "y": 51, "side": 3},
+			{"def": "castle_wall_timber", "x": 15, "y": 52, "side": 0},
+			{"def": "castle_wall_timber", "x": 16, "y": 52, "side": 0},
+			{"def": "castle_wall_slit", "x": 17, "y": 52, "side": 0},
+			{"def": "castle_wall_timber", "x": 18, "y": 52, "side": 0},
+			{"def": "castle_wall_timber", "x": 14, "y": 49, "side": 1},
+			{"def": "castle_wall_slit", "x": 14, "y": 50, "side": 1},
+			{"def": "castle_wall_timber", "x": 14, "y": 51, "side": 1},
+			{"def": "castle_wall_timber", "x": 15, "y": 48, "side": 2},
+			{"def": "castle_wall_slit", "x": 16, "y": 48, "side": 2},
+			{"def": "castle_wall_timber", "x": 17, "y": 48, "side": 2},
+			{"def": "castle_wall_slit", "x": 18, "y": 48, "side": 2},
+			{"def": "castle_wall_timber", "x": 19, "y": 49, "side": 3},
+			{"def": "castle_wall_slit", "x": 19, "y": 50, "side": 3},
+			{"def": "castle_wall_timber", "x": 19, "y": 51, "side": 3},
+			{"def": "castle_wall_timber", "x": 15, "y": 52, "side": 0},
+			{"def": "castle_wall_slit", "x": 16, "y": 52, "side": 0},
+			{"def": "castle_wall_timber", "x": 17, "y": 52, "side": 0},
+			{"def": "castle_wall_slit", "x": 18, "y": 52, "side": 0},
+			{"def": "castle_wall_timber", "x": 14, "y": 49, "side": 1},
+			{"def": "castle_wall_slit", "x": 14, "y": 50, "side": 1},
+			{"def": "castle_wall_timber", "x": 14, "y": 51, "side": 1},
+			{"def": "flower_bed", "x": 14, "y": 49, "rot": 0},
+			{"def": "flower_bed", "x": 19, "y": 49, "rot": 0},
+			{"def": "tree_pine", "x": 14, "y": 52, "rot": 0},
+			{"def": "tree_pine", "x": 19, "y": 52, "rot": 1},
+			{"def": "castle_roof_tile", "x": 15, "y": 49, "rot": 0},
+			{"def": "castle_roof_tile", "x": 16, "y": 49, "rot": 0},
+			{"def": "castle_roof_tile", "x": 17, "y": 49, "rot": 0},
+			{"def": "castle_roof_tile", "x": 18, "y": 49, "rot": 0},
+			{"def": "castle_roof_tile", "x": 15, "y": 50, "rot": 0},
+			{"def": "castle_roof_tile", "x": 16, "y": 50, "rot": 0},
+			{"def": "castle_roof_tile", "x": 17, "y": 50, "rot": 0},
+			{"def": "castle_roof_tile", "x": 18, "y": 50, "rot": 0},
+			{"def": "castle_roof_tile", "x": 15, "y": 51, "rot": 0},
+			{"def": "castle_roof_tile", "x": 16, "y": 51, "rot": 0},
+			{"def": "castle_roof_tile", "x": 17, "y": 51, "rot": 0},
+			{"def": "castle_roof_tile", "x": 18, "y": 51, "rot": 0}
+		]
+	}
+}

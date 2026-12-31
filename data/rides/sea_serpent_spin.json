@@ -1,0 +1,49 @@
+{
+	"id": "sea_serpent_spin",
+	"name": "Sea Serpent Spin",
+	"blurb": "Four coils of a sea serpent turn and roll riders over a ship.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		9,
+		7
+	],
+	"clearance": 28,
+	"build_cost": 4100000,
+	"run_cost": 31000,
+	"excitement": 827,
+	"intensity": 719,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 40,
+	"cycle_s": 123,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 73,
+	"reliability": 83,
+	"wear": 5,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "sea_serpent_spin",
+	"model_params": {
+		"gate_look": "pirate"
+	},
+	"paint_slots": [
+		"Scales",
+		"Seats",
+		"Trim",
+		"Harbor"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

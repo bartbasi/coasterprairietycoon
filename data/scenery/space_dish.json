@@ -1,0 +1,16 @@
+{
+	"id": "space_dish",
+	"name": "Radio Dish",
+	"kind": "scenery",
+	"role": "",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 14000,
+	"value": 6,
+	"clearance": 3,
+	"model": "space_dish",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

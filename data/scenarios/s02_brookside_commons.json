@@ -1,0 +1,175 @@
+{
+	"id": "s02_brookside_commons",
+	"name": "Brookside Commons",
+	"blurb": "A brook winds through a quiet village common, past a duck pond with a willow on its island. New here: seasons, weather and a bank loan you can repay or add to. Make your rides pay: sell plenty of tickets in one good month.",
+	"difficulty": 1,
+	"map_size": [64, 48],
+	"map": {
+		"base": 12,
+		"hills": [
+			{"x": -2, "y": 13, "r": 3, "h": -3},
+			{"x": 0, "y": 13, "r": 3, "h": -3},
+			{"x": 2, "y": 13, "r": 3, "h": -3},
+			{"x": 4, "y": 14, "r": 3, "h": -3},
+			{"x": 6, "y": 14, "r": 3, "h": -3},
+			{"x": 8, "y": 14, "r": 3, "h": -3},
+			{"x": 10, "y": 14, "r": 3, "h": -3},
+			{"x": 12, "y": 15, "r": 3, "h": -3},
+			{"x": 14, "y": 15, "r": 3, "h": -3},
+			{"x": 16, "y": 16, "r": 3, "h": -3},
+			{"x": 18, "y": 16, "r": 3, "h": -3},
+			{"x": 20, "y": 17, "r": 3, "h": -3},
+			{"x": 22, "y": 18, "r": 3, "h": -3},
+			{"x": 24, "y": 18, "r": 3, "h": -3},
+			{"x": 26, "y": 19, "r": 3, "h": -3},
+			{"x": 28, "y": 19, "r": 3, "h": -3},
+			{"x": 30, "y": 20, "r": 3, "h": -3},
+			{"x": 32, "y": 20, "r": 3, "h": -3},
+			{"x": 34, "y": 20, "r": 3, "h": -3},
+			{"x": 36, "y": 19, "r": 3, "h": -3},
+			{"x": 38, "y": 19, "r": 3, "h": -3},
+			{"x": 40, "y": 19, "r": 3, "h": -3},
+			{"x": 42, "y": 18, "r": 3, "h": -3},
+			{"x": 44, "y": 18, "r": 3, "h": -3},
+			{"x": 46, "y": 17, "r": 3, "h": -3},
+			{"x": 48, "y": 17, "r": 3, "h": -3},
+			{"x": 50, "y": 16, "r": 3, "h": -3},
+			{"x": 52, "y": 17, "r": 3, "h": -3},
+			{"x": 54, "y": 17, "r": 3, "h": -3},
+			{"x": 56, "y": 18, "r": 3, "h": -3},
+			{"x": 58, "y": 18, "r": 3, "h": -3},
+			{"x": 60, "y": 19, "r": 3, "h": -3},
+			{"x": 62, "y": 20, "r": 3, "h": -3},
+			{"x": 64, "y": 20, "r": 3, "h": -3},
+			{"x": 66, "y": 21, "r": 3, "h": -3},
+			{"x": 60, "y": 46, "r": 7, "h": 7},
+			{"x": 0, "y": 0, "r": 9, "h": 10},
+			{"x": 40, "y": 0, "r": 6, "h": 6},
+			{"x": 40, "y": 25, "r": 6, "h": -4},
+			{"x": 44, "y": 26, "r": 4, "h": -3},
+			{"x": 40, "y": 25, "r": 3, "h": 5}
+		],
+		"water": [
+			{"level": 11, "area": [0, 6, 63, 26]},
+			{"level": 11, "ellipse": [41, 25, 8, 7]}
+		],
+		"owned": [3, 3, 60, 44],
+		"gate": {
+			"x": 3,
+			"y": 34,
+			"dir": 3
+		},
+		"road_from": [0, 34],
+		"trees": [
+			{"def": "tree_birch", "count": 24, "seed": 202, "inside_owned": false},
+			{"def": "tree_maple", "count": 18, "seed": 203, "inside_owned": false},
+			{"def": "tree_birch", "count": 8, "seed": 204, "inside_owned": true},
+			{"def": "tree_oak", "count": 30, "seed": 205, "inside_owned": false}
+		],
+		"start_path": [
+			[4, 34], [5, 34], [6, 34], [7, 34], [8, 34], [9, 34], [10, 34], [11, 34], [12, 34], [13, 34], [14, 34], [15, 34],
+			[16, 34], [17, 34], [18, 34], [18, 33], [18, 32], [18, 31], [18, 30], [18, 29], [18, 28], [18, 27], [18, 35], [18, 36],
+			[18, 37], [18, 38], [18, 39], [18, 40]
+		],
+		"paint": [
+			{"paint": "short_grass", "ellipse": [12, 36, 10, 7], "wander": 2}
+		],
+		"seed": 202,
+		"scatter": [
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_maple", 2], ["bush_round", 3]
+				],
+				"ellipse": [0, 26, 1, 5],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["tree_oak", 3], ["tree_maple", 2], ["bush_round", 3]
+				],
+				"ellipse": [0, 42, 1, 5],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			},
+			{
+				"mix": [
+					["tree_oak", 2], ["bush_round", 2]
+				],
+				"ellipse": [6, 47, 9, 1],
+				"density": 50,
+				"wander": 1
+			},
+			{
+				"mix": [
+					["tree_birch", 3], ["bush_round", 3]
+				],
+				"line": [
+					[-2, 11, 4], [1, 12, 4]
+				],
+				"density": 40,
+				"water_gap": 0,
+				"seed": 203
+			},
+			{"def": "spooky_willow", "area": [39, 24, 39, 24], "density": 100, "seed": 206},
+			{
+				"mix": [
+					["reeds", 3], ["tree_birch", 1], ["bush_round", 1]
+				],
+				"ellipse": [41, 25, 7, 6],
+				"density": 30,
+				"wander": 1,
+				"seed": 207
+			}
+		]
+	},
+	"start_month": 3,
+	"climate": "temperate",
+	"cash": 3000000,
+	"loan": 800000,
+	"max_loan": 3000000,
+	"loan_rate": 600,
+	"guest_cash_min": 6000,
+	"guest_cash_max": 14000,
+	"admission": "rides",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": false,
+	"night": false,
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "carousel", "spinning_cups", "big_wheel", "swinging_ship", "mini_golf", "junior_coaster", "mine_train", "rowing_boats", "burger_stall", "hotdog_stall", "fries_stall", "soft_drink_stall", "lemonade_stall", "popcorn_stall", "balloon_shop", "theme_fairground", "frog_hoppers", "umbrella_whirl", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["soapbox_derby", "busy_bees", "steeple_chase", "windmill_wheel", "dragon_family", "balloon_rise"],
+	"research_funding": "none",
+	"objective": {
+		"kind": "ride_income",
+		"target": 200000,
+		"months": 1,
+		"deadline_months": 19,
+		"text": "Sell $2,000 of ride tickets in one month by the end of October, Year 2."
+	},
+	"milestones": [
+		{"kind": "open_rides", "target": 2, "text": "Open 2 rides."},
+		{"kind": "open_food_and_drink", "text": "Open a food stall and a drink stall."},
+		{"kind": "ride_income", "target": 50000, "text": "Sell $500 of ride tickets in a month."},
+		{"kind": "open_ride_category", "category": "coaster", "target": 1, "text": "Open a coaster."},
+		{"kind": "ride_income", "target": 120000, "text": "Sell $1,200 of ride tickets in a month."}
+	],
+	"existing": {
+		"scenery": [
+			{"def": "fountain_small", "x": 10, "y": 30, "rot": 0},
+			{"def": "flower_bed", "x": 8, "y": 30, "rot": 0},
+			{"def": "flower_bed", "x": 12, "y": 30, "rot": 0},
+			{"def": "flower_bed", "x": 10, "y": 28, "rot": 0},
+			{"def": "statue_plain", "x": 10, "y": 31, "rot": 0},
+			{"def": "tree_blossom", "x": 7, "y": 28, "rot": 0},
+			{"def": "tree_blossom", "x": 13, "y": 28, "rot": 0},
+			{"def": "bush_round", "x": 14, "y": 31, "rot": 0},
+			{"def": "giant_chair", "x": 16, "y": 27, "rot": 3}
+		]
+	}
+}

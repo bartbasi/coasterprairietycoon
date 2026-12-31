@@ -1,0 +1,20 @@
+{
+	"id": "fair_edge_valance",
+	"name": "Canvas Peak Trim",
+	"kind": "scenery",
+	"role": "",
+	"theme": "fairground",
+	"phase": 4,
+	"build_cost": 1200,
+	"value": 1,
+	"clearance": 1,
+	"model": "fair_edge_valance",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"cap": true,
+	"paint_slots": [
+		"Trim"
+	]
+}

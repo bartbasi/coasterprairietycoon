@@ -1,0 +1,49 @@
+{
+	"id": "freefall_tower",
+	"name": "Free Fall Tower",
+	"blurb": "Climbs slowly, stops at the very top, waits just long enough, then falls.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 62,
+	"build_cost": 1600000,
+	"run_cost": 13000,
+	"excitement": 560,
+	"intensity": 720,
+	"nausea": 280,
+	"small_riders": false,
+	"seats": 16,
+	"cycle_s": 110,
+	"mode": "timed",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 87,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "freefall_tower",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Tower",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

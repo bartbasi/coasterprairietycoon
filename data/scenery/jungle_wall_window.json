@@ -1,0 +1,19 @@
+{
+	"id": "jungle_wall_window",
+	"name": "Carved Window Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "jungle",
+	"phase": 4,
+	"build_cost": 2800,
+	"value": 3,
+	"clearance": 3,
+	"model": "jungle_wall_window",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

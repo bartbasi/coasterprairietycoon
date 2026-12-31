@@ -1,0 +1,49 @@
+{
+	"id": "orbit_works",
+	"name": "Orbit Works",
+	"blurb": "A clockwork solar system. Ride the planets and moons round the sun.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		8,
+		8
+	],
+	"clearance": 27,
+	"build_cost": 2000000,
+	"run_cost": 15000,
+	"excitement": 540,
+	"intensity": 460,
+	"nausea": 300,
+	"small_riders": false,
+	"seats": 48,
+	"cycle_s": 150,
+	"mode": "power",
+	"duration_min": 90,
+	"duration_max": 180,
+	"duration_default": 120,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "orbit_works",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Planets",
+		"Arms",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"id": "neon_bolt",
+	"name": "Neon Bolt",
+	"kind": "scenery",
+	"role": "neon",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 4500,
+	"value": 3,
+	"clearance": 3,
+	"face": true,
+	"model": "neon_bolt",
+	"model_params": {
+		"piece": "neon",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Board"
+	]
+}

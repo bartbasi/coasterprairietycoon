@@ -1,0 +1,109 @@
+{
+	"id": "treetop_cycles",
+	"name": "Treetop Cycles",
+	"blurb": "Two riders pedal a flying cycle along a slim rail above the trees.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 5200,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 94,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "treetop_cycles",
+	"model_params": {
+		"track_look": "treetop_rail",
+		"train_look": "treetop_cycle",
+		"colors": [
+			"yellow",
+			"timber_dark",
+			"orange"
+		]
+	},
+	"research_tier": 2,
+	"track": {
+		"track_price": 3800,
+		"support_price": 110,
+		"max_height": 16,
+		"max_speed": 19,
+		"lift_min": 2,
+		"lift_max": 4,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 700,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"s_bend",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [],
+		"banks": [
+			0
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 1,
+		"cars_max": 1,
+		"cars_default": 1,
+		"car_price": 26000,
+		"seats_per_car": 2,
+		"seat_layout": "1 row of 2",
+		"trains_max": 8,
+		"trains_default": 4,
+		"a_e": 0.9,
+		"b_e": 1.2,
+		"a_i": 1.15,
+		"b_i": 0,
+		"a_n": 1,
+		"b_n": 0.1,
+		"clearances": {
+			"above": 1,
+			"below": 4,
+			"side": 0
+		},
+		"hang": true
+	},
+	"paint_slots": [
+		"Rail",
+		"Hangers",
+		"Trunks",
+		"Cycles"
+	]
+}

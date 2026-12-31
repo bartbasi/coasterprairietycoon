@@ -1,0 +1,115 @@
+{
+	"id": "wooden_coaster",
+	"name": "Wooden Coaster",
+	"blurb": "Long timber hills out and back. It rattles, and riders love it.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 8000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 88,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B7"
+	],
+	"model": "wooden_coaster",
+	"model_params": {
+		"track_look": "wood",
+		"train_look": "classic_wood",
+		"colors": [
+			"gold",
+			"white",
+			"red"
+		]
+	},
+	"research_tier": 1,
+	"track": {
+		"track_price": 4500,
+		"support_price": 150,
+		"max_height": 60,
+		"max_speed": 37,
+		"lift_min": 3,
+		"lift_max": 5,
+		"launch_min": 0,
+		"launch_max": 0,
+		"run_cost_per_car": 1000,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"helix",
+			"chain_lift",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo",
+			"long_slope"
+		],
+		"families_research": [
+			"helix",
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 3,
+		"cars_max": 7,
+		"cars_default": 6,
+		"car_price": 50000,
+		"seats_per_car": 4,
+		"seat_layout": "2 rows of 2",
+		"trains_max": 3,
+		"trains_default": 1,
+		"a_e": 1.05,
+		"b_e": 0.3,
+		"a_i": 1,
+		"b_i": 0.4,
+		"a_n": 1,
+		"b_n": 0.2,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"train_styles": [
+		"classic_wood",
+		"sleek",
+		"mine_cart"
+	]
+}

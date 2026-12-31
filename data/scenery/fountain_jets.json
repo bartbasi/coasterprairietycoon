@@ -1,0 +1,16 @@
+{
+	"id": "fountain_jets",
+	"name": "Jumping Jets",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 4,
+	"build_cost": 60000,
+	"value": 9,
+	"clearance": 2,
+	"model": "fountain_jets",
+	"model_params": {
+		"piece": "fountain",
+		"size": "F"
+	}
+}

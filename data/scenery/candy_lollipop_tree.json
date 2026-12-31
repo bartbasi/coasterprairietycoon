@@ -1,0 +1,16 @@
+{
+	"id": "candy_lollipop_tree",
+	"name": "Lollipop Tree",
+	"kind": "scenery",
+	"role": "",
+	"theme": "candy",
+	"phase": 4,
+	"build_cost": 4000,
+	"value": 4,
+	"clearance": 8,
+	"model": "candy_lollipop_tree",
+	"model_params": {
+		"piece": "tree",
+		"size": "Q"
+	}
+}

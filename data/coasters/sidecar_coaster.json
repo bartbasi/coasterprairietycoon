@@ -1,0 +1,118 @@
+{
+	"id": "sidecar_coaster",
+	"name": "Sidecar Coaster",
+	"blurb": "Motorbikes with sidecars shoot off low launches and twist round.",
+	"category": "coaster",
+	"kind": "tracked",
+	"phase": 4,
+	"footprint": [
+		1,
+		1
+	],
+	"clearance": 0,
+	"build_cost": 0,
+	"run_cost": 8000,
+	"excitement": 0,
+	"intensity": 0,
+	"nausea": 0,
+	"small_riders": false,
+	"seats": 0,
+	"cycle_s": 100,
+	"mode": "circuit",
+	"duration_min": 1,
+	"duration_max": 3,
+	"duration_default": 1,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B3",
+		"B4",
+		"B5",
+		"B7"
+	],
+	"model": "sidecar_coaster",
+	"model_params": {
+		"track_look": "sidecar_track",
+		"train_look": "sidecar",
+		"colors": [
+			"tarmac",
+			"red",
+			"sun"
+		]
+	},
+	"research_tier": 3,
+	"track": {
+		"track_price": 4500,
+		"support_price": 110,
+		"max_height": 28,
+		"max_speed": 30,
+		"lift_min": 3,
+		"lift_max": 5,
+		"launch_min": 8,
+		"launch_max": 30,
+		"launch_default": 20,
+		"run_cost_per_car": 900,
+		"families": [
+			"straight",
+			"gentle_slope",
+			"steep_slope",
+			"curve_small",
+			"curve_medium",
+			"curve_large",
+			"banked_curve",
+			"lean_curve",
+			"s_bend",
+			"chain_lift",
+			"launch",
+			"brakes",
+			"block_brakes",
+			"station",
+			"on_ride_photo"
+		],
+		"families_research": [
+			"block_brakes",
+			"on_ride_photo"
+		],
+		"families_signature": [
+			"launch"
+		],
+		"banks": [
+			0,
+			1,
+			2
+		],
+		"curve_sizes": [
+			"small",
+			"medium",
+			"large"
+		],
+		"cars_min": 2,
+		"cars_max": 5,
+		"cars_default": 3,
+		"car_price": 42000,
+		"seats_per_car": 2,
+		"seat_layout": "bike and sidecar",
+		"trains_max": 3,
+		"trains_default": 2,
+		"a_e": 0.92,
+		"b_e": 1.4,
+		"a_i": 1,
+		"b_i": 0.6,
+		"a_n": 1,
+		"b_n": 0.2,
+		"clearances": {
+			"above": 3,
+			"below": 1,
+			"side": 0
+		}
+	},
+	"paint_slots": [
+		"Road",
+		"Kerb",
+		"Supports",
+		"Bikes"
+	]
+}

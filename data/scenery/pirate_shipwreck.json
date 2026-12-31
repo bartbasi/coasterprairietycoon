@@ -1,0 +1,16 @@
+{
+	"id": "pirate_shipwreck",
+	"name": "Shipwreck Bow",
+	"kind": "scenery",
+	"role": "",
+	"theme": "pirate",
+	"phase": 4,
+	"build_cost": 32000,
+	"value": 8,
+	"clearance": 3,
+	"model": "pirate_shipwreck",
+	"model_params": {
+		"piece": "prop",
+		"size": "2x2"
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"id": "wall_awning",
+	"name": "Striped Awning",
+	"kind": "scenery",
+	"role": "",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 3500,
+	"value": 2,
+	"clearance": 3,
+	"face": true,
+	"model": "wall_awning",
+	"model_params": {
+		"piece": "awning",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Stripes",
+		"Frame"
+	]
+}

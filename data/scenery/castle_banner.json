@@ -1,0 +1,16 @@
+{
+	"id": "castle_banner",
+	"name": "Banner Pole",
+	"kind": "scenery",
+	"role": "",
+	"theme": "castle",
+	"phase": 4,
+	"build_cost": 3500,
+	"value": 3,
+	"clearance": 3,
+	"model": "castle_banner",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

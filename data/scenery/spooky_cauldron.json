@@ -1,0 +1,16 @@
+{
+	"id": "spooky_cauldron",
+	"name": "Bubbling Cauldron",
+	"kind": "scenery",
+	"role": "",
+	"theme": "spooky",
+	"phase": 4,
+	"build_cost": 9000,
+	"value": 5,
+	"clearance": 3,
+	"model": "spooky_cauldron",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}

@@ -1,0 +1,49 @@
+{
+	"id": "gyro_rings",
+	"name": "Gyro Rings",
+	"blurb": "Three golden rings turn on three axes with riders at the heart.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		3,
+		3
+	],
+	"clearance": 12,
+	"build_cost": 700000,
+	"run_cost": 5500,
+	"excitement": 533,
+	"intensity": 605,
+	"nausea": 424,
+	"small_riders": false,
+	"seats": 8,
+	"cycle_s": 80,
+	"mode": "power",
+	"duration_min": 40,
+	"duration_max": 120,
+	"duration_default": 40,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 2,
+	"model": "gyro_rings",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Rings",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

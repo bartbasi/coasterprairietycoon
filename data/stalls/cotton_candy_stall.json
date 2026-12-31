@@ -1,0 +1,33 @@
+{
+	"id": "cotton_candy_stall",
+	"name": "Cotton Candy",
+	"blurb": "Spun sugar on a stick. A light snack that cheers guests up a little.",
+	"kind": "food",
+	"phase": 4,
+	"build_cost": 80000,
+	"run_cost": 1500,
+	"item_name": "Cotton candy",
+	"stock_cost": 60,
+	"base_price": 360,
+	"hunger": -120,
+	"thirst": 60,
+	"restroom": 0,
+	"energy": 0,
+	"happiness": 10,
+	"salty": false,
+	"container": "wrapper",
+	"serve_s": 2,
+	"places": 1,
+	"clearance": 4,
+	"research_tier": 1,
+	"model": "cotton_candy_stall",
+	"model_params": {},
+	"paint_slots": [
+		"Body",
+		"Awning"
+	],
+	"recipes": [
+		"standard",
+		"sweet"
+	]
+}

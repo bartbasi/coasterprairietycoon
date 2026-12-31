@@ -1,0 +1,49 @@
+{
+	"id": "deep_dive",
+	"name": "Deep Dive",
+	"blurb": "A yellow submarine plunges and climbs in a tank of fish and coral.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		5,
+		4
+	],
+	"clearance": 14,
+	"build_cost": 1200000,
+	"run_cost": 9000,
+	"excitement": 484,
+	"intensity": 419,
+	"nausea": 293,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 120,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 90,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "deep_dive",
+	"model_params": {
+		"gate_look": "water"
+	},
+	"paint_slots": [
+		"Hull",
+		"Brass",
+		"Coral",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

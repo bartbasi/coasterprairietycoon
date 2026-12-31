@@ -1,0 +1,86 @@
+{
+	"format": 1,
+	"name": "Double Needle",
+	"ride": "twin_spike",
+	"station_length": 6,
+	"front": [
+		"straight:launch",
+		"straight:launch",
+		"straight:launch",
+		"slope_0_1",
+		"slope_1_2",
+		"slope_2_3",
+		"slope_3_3"
+	],
+	"back": [
+		"straight:brake:30",
+		"straight:brake:30",
+		"straight:brake:30",
+		"straight:brake:30",
+		"straight:brake:30",
+		"straight:brake:30",
+		"straight:brake:30",
+		"bank_0_r1",
+		"bank_r1_r2",
+		"curve_large_r_b2",
+		"curve_large_r_b2",
+		"bank_r2_r1",
+		"bank_r1_0",
+		"slope_0_1",
+		"slope_1_2",
+		"slope_2_3",
+		"slope_3_3"
+	],
+	"trains": 1,
+	"cars": 4,
+	"gates": [
+		{
+			"which": "entrance",
+			"station": 0,
+			"x": -1,
+			"y": -1,
+			"dir": 3
+		},
+		{
+			"which": "exit",
+			"station": 0,
+			"x": -1,
+			"y": -4,
+			"dir": 3
+		}
+	],
+	"stats": {
+		"top_speed": 2310,
+		"average_speed": 684,
+		"g_vertical_max": 374,
+		"g_vertical_min": 9,
+		"g_lateral": 93,
+		"airtime": 26,
+		"biggest_drop": 2679,
+		"length": 24892,
+		"lap_time": 3638,
+		"max_height": 3899,
+		"drops": 2,
+		"inversions": 0
+	},
+	"excitement": 751,
+	"intensity": 745,
+	"nausea": 360,
+	"box": [
+		-9,
+		-16,
+		0,
+		14
+	],
+	"low": 0,
+	"high": 39,
+	"cost": 1191000,
+	"launch": 230,
+	"laps": 1,
+	"load_rule": 2,
+	"min_wait_s": 10,
+	"max_wait_s": 40,
+	"operation": "shuttle",
+	"id": "twin_spike_double_needle",
+	"built_in": true
+}

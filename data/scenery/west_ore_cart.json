@@ -1,0 +1,16 @@
+{
+	"id": "west_ore_cart",
+	"name": "Ore Cart on Rails",
+	"kind": "scenery",
+	"role": "",
+	"theme": "western",
+	"phase": 4,
+	"build_cost": 4000,
+	"value": 3,
+	"clearance": 3,
+	"model": "west_ore_cart",
+	"model_params": {
+		"piece": "prop",
+		"size": "Q"
+	}
+}

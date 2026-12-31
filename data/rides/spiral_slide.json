@@ -1,0 +1,45 @@
+{
+	"id": "spiral_slide",
+	"name": "Spiral Slide",
+	"blurb": "A tower with a slide wrapped around it. Riders sit on mats.",
+	"category": "gentle",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		2,
+		2
+	],
+	"clearance": 10,
+	"build_cost": 250000,
+	"run_cost": 2000,
+	"excitement": 150,
+	"intensity": 120,
+	"nausea": 60,
+	"seats": 8,
+	"cycle_s": 60,
+	"mode": "walkthrough",
+	"duration_min": 0,
+	"duration_max": 0,
+	"duration_default": 0,
+	"reliability": 98,
+	"wear": 1,
+	"covered": false,
+	"breakdowns": [
+		"B2"
+	],
+	"research_tier": 1,
+	"model": "spiral_slide",
+	"model_params": {
+		"gate_look": "garden"
+	},
+	"paint_slots": [
+		"Tower",
+		"Slide",
+		"Trim",
+		"Roof"
+	],
+	"extras": [
+		"lights",
+		"effects"
+	]
+}

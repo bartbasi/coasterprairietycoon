@@ -1,0 +1,49 @@
+{
+	"id": "dock_crane",
+	"name": "Dock Crane",
+	"blurb": "A harbor crane swings an open container of riders over the water.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		6,
+		5
+	],
+	"clearance": 21,
+	"build_cost": 1100000,
+	"run_cost": 8500,
+	"excitement": 500,
+	"intensity": 431,
+	"nausea": 300,
+	"small_riders": false,
+	"seats": 24,
+	"cycle_s": 130,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 150,
+	"duration_default": 90,
+	"reliability": 89,
+	"wear": 3,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "dock_crane",
+	"model_params": {
+		"gate_look": "pirate"
+	},
+	"paint_slots": [
+		"Crane",
+		"Container",
+		"Trim",
+		"Quay"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

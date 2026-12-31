@@ -1,0 +1,49 @@
+{
+	"id": "black_hole",
+	"name": "Star Whirlpool",
+	"blurb": "A tilted glowing disc whirls three rings of riders round a dark ball.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		8,
+		8
+	],
+	"clearance": 26,
+	"build_cost": 4250000,
+	"run_cost": 32000,
+	"excitement": 840,
+	"intensity": 724,
+	"nausea": 450,
+	"small_riders": false,
+	"seats": 40,
+	"cycle_s": 122,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 82,
+	"reliability": 82,
+	"wear": 5,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 4,
+	"model": "black_hole",
+	"model_params": {
+		"gate_look": "space"
+	},
+	"paint_slots": [
+		"Disc",
+		"Seats",
+		"Trim",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"id": "lamp",
+	"name": "Lamp",
+	"kind": "path_item",
+	"role": "lamp",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 4000,
+	"value": 1,
+	"clearance": 3,
+	"model": "lamp",
+	"model_params": {
+		"piece": "lamp",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Post"
+	]
+}

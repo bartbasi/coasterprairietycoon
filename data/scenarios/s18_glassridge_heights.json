@@ -1,0 +1,272 @@
+{
+	"id": "s18_glassridge_heights",
+	"name": "Glassridge Heights",
+	"blurb": "A broad plain between a high ridge and a deep valley, with crystal trees on rocky outcrops. Paths must climb and drop to join it all, and an old lookout waits on the valley floor far below. Draw the biggest crowd yet and keep the rating good.",
+	"difficulty": 5,
+	"map_size": [128, 128],
+	"map": {
+		"base": 24,
+		"hills": [
+			{"x": -6, "y": 96, "r": 20, "h": -64},
+			{"x": 1, "y": 95, "r": 20, "h": -64},
+			{"x": 8, "y": 94, "r": 20, "h": -64},
+			{"x": 16, "y": 94, "r": 20, "h": -64},
+			{"x": 23, "y": 93, "r": 20, "h": -64},
+			{"x": 30, "y": 92, "r": 20, "h": -64},
+			{"x": 39, "y": 94, "r": 20, "h": -64},
+			{"x": 47, "y": 95, "r": 20, "h": -64},
+			{"x": 56, "y": 97, "r": 20, "h": -64},
+			{"x": 64, "y": 98, "r": 20, "h": -64},
+			{"x": 73, "y": 97, "r": 20, "h": -64},
+			{"x": 81, "y": 95, "r": 20, "h": -64},
+			{"x": 90, "y": 94, "r": 20, "h": -64},
+			{"x": 98, "y": 92, "r": 20, "h": -64},
+			{"x": 105, "y": 93, "r": 20, "h": -64},
+			{"x": 112, "y": 94, "r": 20, "h": -64},
+			{"x": 120, "y": 94, "r": 20, "h": -64},
+			{"x": 127, "y": 95, "r": 20, "h": -64},
+			{"x": 134, "y": 96, "r": 20, "h": -64},
+			{"x": -6, "y": 14, "r": 16, "h": 22},
+			{"x": 3, "y": 16, "r": 16, "h": 22},
+			{"x": 12, "y": 17, "r": 16, "h": 22},
+			{"x": 21, "y": 19, "r": 16, "h": 22},
+			{"x": 30, "y": 20, "r": 16, "h": 22},
+			{"x": 39, "y": 18, "r": 16, "h": 22},
+			{"x": 47, "y": 16, "r": 16, "h": 22},
+			{"x": 56, "y": 14, "r": 16, "h": 22},
+			{"x": 64, "y": 12, "r": 16, "h": 22},
+			{"x": 73, "y": 14, "r": 16, "h": 22},
+			{"x": 81, "y": 16, "r": 16, "h": 22},
+			{"x": 90, "y": 18, "r": 16, "h": 22},
+			{"x": 98, "y": 20, "r": 16, "h": 22},
+			{"x": 107, "y": 19, "r": 16, "h": 22},
+			{"x": 116, "y": 17, "r": 16, "h": 22},
+			{"x": 125, "y": 16, "r": 16, "h": 22},
+			{"x": 134, "y": 14, "r": 16, "h": 22},
+			{"x": 46, "y": 58, "r": 3, "h": 6},
+			{"x": 80, "y": 48, "r": 3, "h": 7},
+			{"x": 104, "y": 62, "r": 3, "h": 5}
+		],
+		"owned": [10, 16, 117, 117],
+		"gate": {
+			"x": 10,
+			"y": 50,
+			"dir": 3
+		},
+		"road_from": [0, 50],
+		"trees": [
+			{"def": "tree_birch", "count": 80, "seed": 1801, "inside_owned": false}
+		],
+		"start_path": [
+			[11, 50], [12, 50], [13, 50], [14, 50], [15, 50], [16, 50], [17, 50], [18, 50], [19, 50], [20, 50], [21, 50], [22, 50],
+			[23, 50], [24, 50], [24, 49], [24, 48], [24, 47], [24, 46], [24, 45], [24, 44], [24, 51], [24, 52], [24, 53], [24, 54],
+			[24, 55], [24, 56]
+		],
+		"paint": [
+			{
+				"paint": "rock",
+				"line": [
+					[-6, 87, 10], [30, 86, 12], [64, 88, 10], [98, 86, 12], [134, 87, 10]
+				],
+				"wander": 3
+			},
+			{
+				"paint": "rock",
+				"line": [
+					[-6, 11, 30], [32, 13, 32], [66, 10, 28], [100, 13, 32], [134, 11, 30]
+				],
+				"wander": 4
+			},
+			{"paint": "rock", "ellipse": [46, 58, 2, 2], "wander": 1, "seed": 1886},
+			{"paint": "rock", "ellipse": [80, 48, 2, 2], "wander": 1, "seed": 1920},
+			{"paint": "rock", "ellipse": [104, 62, 2, 2], "wander": 1, "seed": 1944}
+		],
+		"terraces": [
+			{"z": 22, "ellipse": [66, 38, 5, 3], "slope": 2, "wander": 1, "seed": 1830}
+		],
+		"water": [
+			{"level": 23, "ellipse": [66, 38, 5, 3], "wander": 1, "seed": 1830},
+			{"level": 1, "ellipse": [30, 96, 8, 4], "wander": 1, "seed": 1831}
+		],
+		"seed": 1818,
+		"scatter": [
+			{"def": "space_crystal_tree", "area": [0, 48, 9, 48], "density": 45, "path_gap": 1},
+			{"def": "space_crystal_tree", "area": [0, 52, 9, 52], "density": 45, "path_gap": 1},
+			{
+				"mix": [
+					["tree_birch", 3], ["space_glow_fern", 2], ["rock_small", 1]
+				],
+				"ellipse": [3, 40, 5, 7],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 8
+			},
+			{
+				"mix": [
+					["tree_birch", 3], ["space_glow_fern", 2], ["rock_small", 1]
+				],
+				"ellipse": [3, 60, 5, 7],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 6
+			},
+			{
+				"mix": [
+					["space_crystal_tree", 3], ["space_glow_fern", 2], ["rock_small", 1]
+				],
+				"ellipse": [46, 58, 4, 4],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1896
+			},
+			{
+				"mix": [
+					["space_crystal_tree", 3], ["space_glow_fern", 2], ["rock_small", 1]
+				],
+				"ellipse": [80, 48, 4, 4],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1930
+			},
+			{
+				"mix": [
+					["space_crystal_tree", 3], ["space_glow_fern", 2], ["rock_small", 1]
+				],
+				"ellipse": [104, 62, 4, 4],
+				"density": 45,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1954
+			},
+			{
+				"mix": [
+					["tree_pine", 3], ["tree_birch", 1]
+				],
+				"ellipse": [30, 40, 4, 3],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1861
+			},
+			{
+				"mix": [
+					["tree_pine", 3], ["tree_birch", 1]
+				],
+				"ellipse": [92, 40, 5, 3],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1862
+			},
+			{
+				"mix": [
+					["tree_pine", 3], ["tree_birch", 1]
+				],
+				"ellipse": [60, 66, 4, 3],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1863
+			},
+			{
+				"mix": [
+					["tree_pine", 3], ["tree_birch", 1]
+				],
+				"ellipse": [112, 50, 3, 4],
+				"density": 50,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1864
+			},
+			{
+				"mix": [
+					["tree_birch", 2], ["reeds", 2], ["space_glow_fern", 1]
+				],
+				"ellipse": [66, 38, 7, 5],
+				"density": 30,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1865
+			},
+			{
+				"mix": [
+					["tree_birch", 3], ["reeds", 2], ["rock_small", 1]
+				],
+				"ellipse": [30, 96, 10, 6],
+				"density": 30,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1866
+			},
+			{
+				"mix": [
+					["tree_birch", 3], ["bush_round", 1]
+				],
+				"ellipse": [90, 98, 5, 3],
+				"density": 40,
+				"wander": 1,
+				"path_gap": 2,
+				"seed": 1867
+			}
+		]
+	},
+	"start_month": 2,
+	"climate": "temperate",
+	"cash": 15000000,
+	"loan": 3000000,
+	"max_loan": 8000000,
+	"loan_rate": 900,
+	"guest_cash_min": 10000,
+	"guest_cash_max": 24000,
+	"admission": "both",
+	"entrance_fee": 0,
+	"guest_limit": 2000,
+	"park_rating": 500,
+	"live_rating": true,
+	"vandalism": true,
+	"night": true,
+	"gardens": true,
+	"groups": true,
+	"vip": {
+		"months": [10]
+	},
+	"available": ["restroom", "bench", "litter_bin", "lamp", "queue_screen", "fountain_small", "flower_bed", "rose_bed", "planter", "tree_oak", "tree_pine", "tree_birch", "tree_maple", "bush_round", "hedge", "rock_small", "rock_large", "fence_plain", "fence_picket", "statue_plain", "wall_brick", "roof_flat", "lily_pads", "pier_post", "reeds", "tree_blossom", "driftwood", "rowing_boat", "hay_cart", "bunting_line", "hedge_rabbit", "hedge_swan", "hedge_elephant", "roof_path_shelter", "roof_path_pergola", "roof_path_glass", "popcorn_cart_prop", "balloon_arch", "photo_wall", "giant_chair", "chairlift", "monorail", "mini_railway", "looping_coaster", "corkscrew_coaster", "wooden_coaster", "mine_train", "observation_tower", "big_wheel", "swing_tower", "spiral_slide", "carousel", "spinning_cups", "burger_stall", "pizza_stall", "hotdog_stall", "fries_stall", "chicken_stall", "noodle_stall", "taco_stall", "popcorn_stall", "cotton_candy_stall", "ice_cream_stall", "donut_stall", "pretzel_stall", "candy_apple_stall", "soft_drink_stall", "lemonade_stall", "coffee_stall", "hot_chocolate_stall", "info_kiosk", "first_aid", "cash_machine", "theme_space", "theme_fairground", "launch_pad", "picnic_table", "parasol_table", "drinking_fountain", "queue_mister", "text_sign", "signpost", "wall_awning", "poster_fair", "poster_west", "poster_pirate", "poster_space", "poster_jungle", "poster_castle", "poster_spooky", "poster_candy", "neon_star", "neon_arrow", "neon_heart", "neon_bolt", "neon_rocket", "neon_icecream", "neon_note"],
+	"research": ["snow_sleds", "hyper_coaster", "thunder_claw", "inverted_coaster", "moon_hopper", "floorless_coaster", "flying_coaster", "sky_hook", "airship_swing", "standup_coaster", "ice_breaker", "freefall_tower", "story_ride", "black_hole", "orbit_works", "cinema_3d", "giga_coaster", "motion_simulator", "sky_needle", "plush_shop", "cloud_coaster", "tshirt_shop", "storm_king", "helix", "block_brakes", "vertical_loop", "corkscrew", "inline_roll", "half_loop", "theme_candy", "bridge_ruin", "canyon_rock_arch", "sea_serpent", "ice_swan", "stage_small", "windmill_farm", "lighthouse", "clock_tower", "balloon_tethered", "fountain_dancing", "on_ride_photo", "photo_booth"],
+	"objective": {
+		"kind": "guests",
+		"target": 1000,
+		"rating": 650,
+		"deadline_months": 58,
+		"text": "Have 1,000 guests in the park and a park rating of 650 by the end of December, Year 5."
+	},
+	"milestones": [
+		{"kind": "paths_join", "from": [24, 50], "to": [64, 106], "text": "Connect the lookout on the plain to the gate with a path."},
+		{"kind": "guests", "target": 400, "text": "Reach 400 guests in the park."},
+		{"kind": "rating", "target": 540, "text": "Reach a park rating of 540."},
+		{"kind": "open_ride_category", "category": "coaster", "target": 2, "text": "Open 2 coasters."},
+		{"kind": "guests", "target": 600, "text": "Reach 600 guests in the park."}
+	],
+	"existing": {
+		"paths": [
+			{
+				"kind": "path",
+				"tiles": [
+					[60, 104], [61, 104], [62, 104], [63, 104], [64, 104], [64, 105], [64, 106], [65, 104], [66, 104], [67, 104], [68, 104]
+				],
+				"style": "paved"
+			}
+		],
+		"scenery": [
+			{"def": "space_crystal_tree", "x": 13, "y": 45, "rot": 0},
+			{"def": "space_crystal_tree", "x": 16, "y": 46, "rot": 0},
+			{"def": "space_crystal_tree", "x": 12, "y": 47, "rot": 0},
+			{"def": "space_glow_fern", "x": 14, "y": 47, "rot": 0},
+			{"def": "space_glow_fern", "x": 15, "y": 44, "rot": 0},
+			{"def": "rock_small", "x": 17, "y": 47, "rot": 0}
+		]
+	}
+}

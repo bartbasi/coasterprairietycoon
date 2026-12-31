@@ -1,0 +1,49 @@
+{
+	"id": "ice_breaker",
+	"name": "Polar Swing",
+	"blurb": "An icebreaker swings higher and higher until it goes over the top.",
+	"category": "thrill",
+	"kind": "flat",
+	"phase": 4,
+	"footprint": [
+		7,
+		5
+	],
+	"clearance": 26,
+	"build_cost": 3050000,
+	"run_cost": 23000,
+	"excitement": 733,
+	"intensity": 683,
+	"nausea": 376,
+	"small_riders": false,
+	"seats": 40,
+	"cycle_s": 110,
+	"mode": "power",
+	"duration_min": 60,
+	"duration_max": 120,
+	"duration_default": 80,
+	"reliability": 85,
+	"wear": 4,
+	"covered": false,
+	"breakdowns": [
+		"B1",
+		"B2",
+		"B6"
+	],
+	"research_tier": 3,
+	"model": "ice_breaker",
+	"model_params": {
+		"gate_look": "thrill"
+	},
+	"paint_slots": [
+		"Hull",
+		"Trim",
+		"Ice",
+		"Base"
+	],
+	"extras": [
+		"lights",
+		"effects",
+		"seats"
+	]
+}

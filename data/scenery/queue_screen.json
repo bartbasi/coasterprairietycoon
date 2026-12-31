@@ -1,0 +1,16 @@
+{
+	"id": "queue_screen",
+	"name": "Queue Screen",
+	"kind": "path_item",
+	"role": "screen",
+	"theme": "",
+	"phase": 3,
+	"build_cost": 30000,
+	"value": 0,
+	"clearance": 3,
+	"model": "queue_screen",
+	"model_params": {
+		"piece": "screen",
+		"size": "E"
+	}
+}

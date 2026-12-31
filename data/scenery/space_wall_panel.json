@@ -1,0 +1,19 @@
+{
+	"id": "space_wall_panel",
+	"name": "Hull Panel Wall",
+	"kind": "scenery",
+	"role": "",
+	"theme": "space",
+	"phase": 4,
+	"build_cost": 2600,
+	"value": 2,
+	"clearance": 3,
+	"model": "space_wall_panel",
+	"model_params": {
+		"piece": "wall",
+		"size": "E"
+	},
+	"paint_slots": [
+		"Wall"
+	]
+}

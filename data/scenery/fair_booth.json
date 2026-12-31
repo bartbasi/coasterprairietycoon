@@ -1,0 +1,16 @@
+{
+	"id": "fair_booth",
+	"name": "Prize Booth Front",
+	"kind": "scenery",
+	"role": "",
+	"theme": "fairground",
+	"phase": 3,
+	"build_cost": 12000,
+	"value": 6,
+	"clearance": 3,
+	"model": "fair_booth",
+	"model_params": {
+		"piece": "prop",
+		"size": "F"
+	}
+}
