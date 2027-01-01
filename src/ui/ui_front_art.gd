@@ -131,6 +131,8 @@ var _loop_r: float = 0.0
 ## The sun's way across the sky, kept out from behind the name and buttons.
 var _sun_a: float = 0.0
 var _sun_b: float = 0.0
+## The highest the sun goes: under the name where its way passes below it.
+var _sun_top: float = 0.0
 var _moon: Vector2 = Vector2.ZERO
 var _calm_big: Rect2 = Rect2()
 var _trees: Array[Vector3] = []
@@ -276,7 +278,7 @@ func _lit(col: Color, k: float = 1.0) -> Color:
 
 func _sun_pos() -> Vector2:
 	var h: float = size.y
-	return Vector2(lerpf(_sun_a, _sun_b, _arc), _ground - 0.34 * h - sin(_arc * PI) * h * 0.26 + h * 0.04)
+	return Vector2(lerpf(_sun_a, _sun_b, _arc), maxf(_ground - 0.34 * h - sin(_arc * PI) * h * 0.26 + h * 0.04, _sun_top))
 
 
 ## Where the shadow of a point at height above foot falls on the lawn.
@@ -372,6 +374,9 @@ func _sun_range(a: float, b: float, spare_a: float, spare_b: float) -> void:
 		b = spare_b - (spare_b - spare_a) * 0.15
 	_sun_a = a
 	_sun_b = maxf(b, a + 1.0)
+	_sun_top = 0.0
+	if _calm_big.has_area() and _sun_a < _calm_big.end.x + 60.0 * _s and _sun_b > _calm_big.position.x - 60.0 * _s:
+		_sun_top = _calm_big.end.y + 56.0 * _s
 	_moon = Vector2(lerpf(_sun_a, _sun_b, 0.7), size.y * 0.2)
 	if _calm_big.has_area() and _calm_big.grow(60.0 * _s).has_point(_moon):
 		_moon.y = minf(_calm_big.position.y - 70.0 * _s, size.y * 0.2)

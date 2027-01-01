@@ -125,3 +125,31 @@ func test_the_draw_stays_in_a_few_layers() -> void:
 	art._draw()
 	assert_eq(art._rids.size(), UiFrontArt.ITEM_COUNT)
 	assert_true(UiFrontArt.ITEM_COUNT < 60, "a few dozen canvas items at most")
+
+
+func test_the_sun_never_stands_behind_the_name() -> void:
+	# Where the name is on each screen, as parts of the screen: wide and high up on
+	# the open Fold, on the left beside the buttons on the cover screen.
+	var names: Array[Array] = [
+		[FORMS[0], Rect2(0.02, 0.18, 0.47, 0.4)],
+		[FORMS[1], Rect2(0.2, 0.11, 0.61, 0.26)],
+		[FORMS[2], Rect2(0.03, 0.18, 0.47, 0.4)],
+		[FORMS[3], Rect2(0.2, 0.11, 0.61, 0.26)],
+	]
+	for entry: Array in names:
+		var form: Array = entry[0]
+		var px: Vector2 = form[0]
+		var part: Rect2 = entry[1]
+		_make(px, _buttons(px, float(form[1])))
+		var title: Rect2 = Rect2(part.position * px, part.size * px)
+		art.calm = title
+		art.advance(0.1)
+		for step: int in 21:
+			art._arc = float(step) / 20.0
+			var sun: Vector2 = art._sun_pos()
+			var near: Vector2 = sun.clamp(title.position, title.end)
+			assert_true(sun.distance_to(near) >= 56.0 * art._s, "%s: the sun at %s is clear of the name %s" % [str(px), str(sun), str(title)])
+			if sun.distance_to(near) < 56.0 * art._s:
+				break
+		art.free()
+		art = null

@@ -170,7 +170,8 @@ printf '%s' "$want_version" > "$work/android/.build_version"
 # for Gradle to close its output and a daemon keeps it open (this edits the copy only).
 : > "$work/android/.gdignore"
 : > "$work/android/build/.gdignore"
-printf '\norg.gradle.daemon=false\n' >> "$work/android/build/gradle.properties"
+# The template lets Gradle take 4.5 GB. This game needs far less, and the PC has 12 GB for everything.
+printf '\norg.gradle.daemon=false\norg.gradle.jvmargs=-Xmx1536m\norg.gradle.workers.max=2\n' >> "$work/android/build/gradle.properties"
 export GRADLE_OPTS="${GRADLE_OPTS:-} -Dorg.gradle.daemon=false"
 
 # Import and export -------------------------------------------------------------
